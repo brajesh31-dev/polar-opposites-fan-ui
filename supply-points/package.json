@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-supply-points",
+  "version": "0.1.0",
+  "description": "Calculate fictional shared craft supply points with quantity limits and a budget comparison.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-points.css",
+    "supply-points.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "supply-points"
+  }
+}
