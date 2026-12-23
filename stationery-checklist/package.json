@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-stationery-checklist",
+  "version": "0.1.0",
+  "description": "Tick, add and clear sample school stationery checklist entries, with live completion progress.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stationery-checklist.css",
+    "stationery-checklist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "stationery-checklist"
+  }
+}
