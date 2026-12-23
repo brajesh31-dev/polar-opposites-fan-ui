@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-friendly-seat-map",
+  "version": "0.1.0",
+  "description": "Toggle fictional event seat availability without collecting names or personal data.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "friendly-seat-map.css",
+    "friendly-seat-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "friendly-seat-map"
+  }
+}
