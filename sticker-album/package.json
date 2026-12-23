@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-sticker-album",
+  "version": "0.1.0",
+  "description": "Stamp decorative comic stickers onto album cells, erase or undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sticker-album.css",
+    "sticker-album.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "sticker-album"
+  }
+}
