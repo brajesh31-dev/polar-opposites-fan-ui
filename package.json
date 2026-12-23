@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/polar-opposites-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional coral and teal comic scrapbook components inspired by You and I Are Polar Opposites, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "two-voices-planner",
+    "outing-window",
+    "stationery-match",
+    "book-club-ideas",
+    "snack-split",
+    "talk-topic-deck",
+    "friend-invitation",
+    "festival-timetable",
+    "study-session-mix",
+    "stationery-checklist",
+    "supply-points",
+    "friendly-seat-map",
+    "library-return-slip",
+    "sticker-album",
+    "scrapbook-margin",
+    "comic-bubble",
+    "collage-tiles",
+    "photo-frame-proof",
+    "memory-index",
+    "friend-card-pairs",
+    "comic-sequence",
+    "postcard-type",
+    "two-tone-print",
+    "club-badge-maker",
+    "scrapbook-chapter-tabs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "comic-scrapbook",
+    "shared-choices",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
