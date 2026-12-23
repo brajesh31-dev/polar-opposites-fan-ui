@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-scrapbook-chapter-tabs",
+  "version": "0.1.0",
+  "description": "Manage ordered local chapter tabs with adding, active selection and individual removal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scrapbook-chapter-tabs.css",
+    "scrapbook-chapter-tabs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "scrapbook-chapter-tabs"
+  }
+}
