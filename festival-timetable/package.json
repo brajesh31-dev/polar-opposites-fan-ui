@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-festival-timetable",
+  "version": "0.1.0",
+  "description": "Add fictional school festival events and display them chronologically; remove or update event times.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-timetable.css",
+    "festival-timetable.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "festival-timetable"
+  }
+}
