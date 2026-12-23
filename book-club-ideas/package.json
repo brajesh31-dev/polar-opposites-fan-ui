@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-book-club-ideas",
+  "version": "0.1.0",
+  "description": "Create a local list of fictional book-club ideas with optional approval toggles and deletion.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "book-club-ideas.css",
+    "book-club-ideas.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "book-club-ideas"
+  }
+}
