@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-memory-index",
+  "version": "0.1.0",
+  "description": "Add fictional scrapbook memories with dates, sort chronologically, and remove entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "memory-index.css",
+    "memory-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "memory-index"
+  }
+}
