@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-library-return-slip",
+  "version": "0.1.0",
+  "description": "Calculate a fictional library return date from a selected starting date and sample duration.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "library-return-slip.css",
+    "library-return-slip.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "library-return-slip"
+  }
+}
