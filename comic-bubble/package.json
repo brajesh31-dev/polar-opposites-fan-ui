@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-comic-bubble",
+  "version": "0.1.0",
+  "description": "Compose an original fictional comic speech bubble, change rounded or square shape and ink.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "comic-bubble.css",
+    "comic-bubble.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "comic-bubble"
+  }
+}
