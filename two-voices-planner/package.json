@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-two-voices-planner",
+  "version": "0.1.0",
+  "description": "Two fictional participants independently opt into outing ideas. Compare overlap, confirm only shared choices with both explicit approvals and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "two-voices-planner.css",
+    "two-voices-planner.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "two-voices-planner"
+  }
+}
