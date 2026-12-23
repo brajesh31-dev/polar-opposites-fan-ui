@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-comic-sequence",
+  "version": "0.1.0",
+  "description": "Reorder four harmless sample comic caption cards and check sequence.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "comic-sequence.css",
+    "comic-sequence.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "comic-sequence"
+  }
+}
