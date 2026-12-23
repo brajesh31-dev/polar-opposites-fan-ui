@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-photo-frame-proof",
+  "version": "0.1.0",
+  "description": "Preview a fictional geometric scrapbook photo frame with adjustable border width and frame color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "photo-frame-proof.css",
+    "photo-frame-proof.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "photo-frame-proof"
+  }
+}
