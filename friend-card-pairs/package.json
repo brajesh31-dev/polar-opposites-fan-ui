@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-friend-card-pairs",
+  "version": "0.1.0",
+  "description": "Match four pairs of abstract comic sticker motifs in a keyboard-operable memory puzzle.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "friend-card-pairs.css",
+    "friend-card-pairs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "friend-card-pairs"
+  }
+}
