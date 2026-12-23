@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-friend-invitation",
+  "version": "0.1.0",
+  "description": "Draft a fictional friendly invitation, choose activity and time, and export text locally without sending.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "friend-invitation.css",
+    "friend-invitation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "friend-invitation"
+  }
+}
