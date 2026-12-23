@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-snack-split",
+  "version": "0.1.0",
+  "description": "Calculate equal fictional snack portions for a group plus remaining pieces; no dietary advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "snack-split.css",
+    "snack-split.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "snack-split"
+  }
+}
