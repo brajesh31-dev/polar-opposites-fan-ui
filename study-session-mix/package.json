@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-study-session-mix",
+  "version": "0.1.0",
+  "description": "Allocate sample study-session minutes across three subjects and show remaining or excess time.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "study-session-mix.css",
+    "study-session-mix.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "study-session-mix"
+  }
+}
