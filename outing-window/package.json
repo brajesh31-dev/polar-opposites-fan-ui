@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/polaropposites-outing-window",
+  "version": "0.1.0",
+  "description": "Compare two fictional after-school availability windows and show exact shared time.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "outing-window.css",
+    "outing-window.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "outing-window"
+  }
+}
