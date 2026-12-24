@@ -1,5 +1,54 @@
 # Friend Invitation
 
+![Original unofficial Friend Invitation illustration](assets/friend-invitation.webp)
+
 Draft a fictional friendly invitation, choose activity and time, and export text locally without sending.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional comic scrapbook only.
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
+
+Activity, time and message fields directly compose local text preview with newline. Summary counts message characters; export saves exact preview only, never sends. Default message includes a comfortable opt-out.
+
+## Worked practice
+
+Set activity Park walk and time17:30: first line Park walk · 17:30, second retains default invitation with no pressure. Edit body freely; local export is plain text. No recipient or network exists.
+
+The independently executable example applies this sample from a fresh document:
+
+1. Value `#activity` with value `Park walk`.
+2. Value `#time` with value `17:30`.
+
+Expected output: **Park walk · 17:30
+Would you like to join? No worries if not.** from `#invite`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. Existing original runtime and all original test files remain byte-identical; this new fixture augments, not replaces, them.
+
+## Accessibility and boundary
+
+Native fields, rendered text and character count; no hidden send action. Placeholder invitation remains optional and clear.
+
+Wholesome fictional draft, no actual external messaging, booking, targeting or social contact. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `friend-invitation/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./friend-invitation --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-polaropposites-friend-invitation-0.1.0.tgz --ignore-scripts
+```
+
+After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/polaropposites-friend-invitation@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
