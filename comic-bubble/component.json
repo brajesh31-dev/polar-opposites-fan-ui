@@ -1,0 +1,17 @@
+{
+  "slug": "comic-bubble",
+  "title": "Comic Bubble",
+  "category": "Comic scrapbook",
+  "description": "Compose an original fictional comic speech bubble, change rounded or square shape and ink.",
+  "package": "@brajesh31-dev/polaropposites-comic-bubble",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "comic-bubble.css",
+  "script": "comic-bubble.js",
+  "art": "assets/comic-bubble.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
