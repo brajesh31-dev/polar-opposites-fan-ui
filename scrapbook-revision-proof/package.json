@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/polaropposites-scrapbook-revision-proof",
+  "version": "0.1.0",
+  "description": "Compare two fictional school scrapbooking headings by a longest common word subsequence and show added, removed and kept words.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "scrapbook-revision-proof.css",
+    "scrapbook-revision-proof.js",
+    "model.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "tests/model.test.cjs",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "scrapbook-revision-proof"
+  }
+}
