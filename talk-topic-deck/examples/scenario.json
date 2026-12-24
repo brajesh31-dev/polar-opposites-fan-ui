@@ -1,0 +1,23 @@
+{
+  "component": "talk-topic-deck",
+  "title": "Talk Topic Deck",
+  "description": "Save first prompt, Next and Save second for two bookmarks. Save again to retain two, then Clear for zero without changing current prompt. Cycle four prompts to return to initial index.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#save"
+    },
+    {
+      "kind": "click",
+      "selector": "#next"
+    },
+    {
+      "kind": "click",
+      "selector": "#save"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 BOOKMARKS"
+  }
+}
