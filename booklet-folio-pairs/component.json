@@ -1,0 +1,18 @@
+{
+  "slug": "booklet-folio-pairs",
+  "title": "Booklet Folio Pairs",
+  "category": "Play & print",
+  "description": "Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of four.",
+  "package": "@brajesh31-dev/polaropposites-booklet-folio-pairs",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "booklet-folio-pairs.css",
+  "script": "booklet-folio-pairs.js",
+  "art": "assets/booklet-folio-pairs.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs",
+  "model": "model.js"
+}
