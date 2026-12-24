@@ -1,0 +1,21 @@
+{
+  "component": "postcard-type",
+  "title": "Postcard Type",
+  "description": "Choose size30 and center, obtaining 30 PX · CENTER; change card text to harmless note and inspect wrapping at narrow size. Select left/right independently.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#size",
+      "value": "30"
+    },
+    {
+      "kind": "value",
+      "selector": "#align",
+      "value": "center"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "30 PX · CENTER"
+  }
+}
