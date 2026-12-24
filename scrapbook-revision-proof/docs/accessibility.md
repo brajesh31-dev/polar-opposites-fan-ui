@@ -1,0 +1,17 @@
+# Scrapbook Revision Proof: keyboard and feedback review
+
+Native textareas are labeled; token category appears as written text, not just style.
+
+Use native Tab/Shift+Tab and standard Enter/Space/button activation or arrow keys for native selects and ranges. Ensure focus rings, accessible names, status and disabled boundaries remain visible even with the illustration hidden. When a handler rebuilds dynamic nodes, track whether focus returns; do not claim universal focus retention.
+
+Actual practice: Replace revised heading with the original Paper club reading day to inspect 0 ADDED · 0 REMOVED · 4 KEPT.
+
+### Control inventory
+
+- `#before` — textarea ; declared attributes {"maxlength": "120"}
+- `#after` — textarea ; declared attributes {"maxlength": "120"}
+- `#reset` — button ; declared attributes {}
+
+### Output feedback
+
+The fixture expects 0 ADDED · 0 REMOVED · 4 KEPT at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
