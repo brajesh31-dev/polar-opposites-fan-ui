@@ -1,0 +1,5 @@
+{
+  "component": "snack-split",
+  "selector": "#remainder",
+  "text": "3 left over"
+}
