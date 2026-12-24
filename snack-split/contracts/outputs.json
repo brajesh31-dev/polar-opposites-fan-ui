@@ -1,0 +1,27 @@
+{
+  "component": "snack-split",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "portions",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "remainder",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
