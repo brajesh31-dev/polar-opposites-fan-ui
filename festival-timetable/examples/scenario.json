@@ -1,0 +1,29 @@
+{
+  "component": "festival-timetable",
+  "title": "Festival Timetable",
+  "description": "Add initial event, add Music at 13:00 and it precedes later original activity; count two. Re-add Music at another time to update rather than duplicate. Remove exact event to reduce count.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#name",
+      "value": "Music"
+    },
+    {
+      "kind": "value",
+      "selector": "#time",
+      "value": "13:00"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 EVENTS"
+  }
+}
