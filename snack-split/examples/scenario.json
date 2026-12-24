@@ -1,0 +1,21 @@
+{
+  "component": "snack-split",
+  "title": "Snack Split",
+  "description": "Enter 23 pieces and five friends for four each and three left. Change to twenty for zero remainder. Increase friend count to observe integer quotient change.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#pieces",
+      "value": "23"
+    },
+    {
+      "kind": "value",
+      "selector": "#friends",
+      "value": "5"
+    }
+  ],
+  "expected": {
+    "selector": "#remainder",
+    "text": "3 left over"
+  }
+}
