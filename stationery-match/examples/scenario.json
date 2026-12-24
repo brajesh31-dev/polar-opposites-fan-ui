@@ -1,0 +1,16 @@
+{
+  "component": "stationery-match",
+  "title": "Stationery Match",
+  "description": "Initial colors differ, TWO SHADES. Choose Coral for second and SAME SHADE appears; select another color again to restore two, while first remains independent.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "Coral"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "SAME SHADE"
+  }
+}
