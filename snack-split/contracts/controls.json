@@ -1,0 +1,25 @@
+{
+  "component": "snack-split",
+  "controls": [
+    {
+      "id": "pieces",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "40",
+        "value": "17"
+      }
+    },
+    {
+      "id": "friends",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "4"
+      }
+    }
+  ]
+}
