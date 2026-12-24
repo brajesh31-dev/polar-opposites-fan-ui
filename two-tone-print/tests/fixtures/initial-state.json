@@ -1,0 +1,20 @@
+{
+  "component": "two-tone-print",
+  "controlDefaults": {
+    "a": {
+      "type": "color",
+      "value": "#ee988e"
+    },
+    "b": {
+      "type": "color",
+      "value": "#7fc7bc"
+    },
+    "angle": {
+      "type": "range",
+      "min": "0",
+      "max": "360",
+      "value": "90"
+    }
+  },
+  "stateDescription": "Two native color inputs and angle compose CSS linear-gradient(angledeg, first, second) as actual displayed CSS text and applied swatch background. Values are digital sRGB choices; no interpolation claims beyond browser rendering."
+}
