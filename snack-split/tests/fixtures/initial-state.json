@@ -1,0 +1,18 @@
+{
+  "component": "snack-split",
+  "controlDefaults": {
+    "pieces": {
+      "type": "range",
+      "min": "0",
+      "max": "40",
+      "value": "17"
+    },
+    "friends": {
+      "type": "range",
+      "min": "2",
+      "max": "8",
+      "value": "4"
+    }
+  },
+  "stateDescription": "Integer model piece count divided by friend count yields floor quotient and remainder. Every sample place has same quotient; leftovers stay outside, and no diet, preference or consumption model is included."
+}
