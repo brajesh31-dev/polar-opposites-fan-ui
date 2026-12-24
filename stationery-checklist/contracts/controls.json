@@ -1,0 +1,25 @@
+{
+  "component": "stationery-checklist",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "input",
+      "attributes": {
+        "value": "Notebook",
+        "maxlength": "40"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add item"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Uncheck all"
+    }
+  ]
+}
