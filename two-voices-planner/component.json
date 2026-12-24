@@ -1,0 +1,17 @@
+{
+  "slug": "two-voices-planner",
+  "title": "Two Voices Planner",
+  "category": "Shared choices",
+  "description": "Two fictional participants independently opt into outing ideas. Compare overlap, confirm only shared choices with both explicit approvals and undo.",
+  "package": "@brajesh31-dev/polaropposites-two-voices-planner",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "two-voices-planner.css",
+  "script": "two-voices-planner.js",
+  "art": "assets/two-voices-planner.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
