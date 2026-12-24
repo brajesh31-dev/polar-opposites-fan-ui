@@ -1,0 +1,17 @@
+{
+  "slug": "outing-window",
+  "title": "Outing Window",
+  "category": "Shared choices",
+  "description": "Compare two fictional after-school availability windows and show exact shared time.",
+  "package": "@brajesh31-dev/polaropposites-outing-window",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "outing-window.css",
+  "script": "outing-window.js",
+  "art": "assets/outing-window.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
