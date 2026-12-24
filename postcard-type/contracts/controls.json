@@ -1,0 +1,45 @@
+{
+  "component": "postcard-type",
+  "controls": [
+    {
+      "id": "text",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "80",
+        "value": "Hello, friend!"
+      }
+    },
+    {
+      "id": "size",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "14",
+        "max": "36",
+        "value": "22"
+      }
+    },
+    {
+      "id": "align",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "left",
+          "label": "left",
+          "selected": false
+        },
+        {
+          "value": "center",
+          "label": "center",
+          "selected": false
+        },
+        {
+          "value": "right",
+          "label": "right",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
