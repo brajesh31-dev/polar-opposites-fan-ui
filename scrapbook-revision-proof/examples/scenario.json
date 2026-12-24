@@ -1,0 +1,16 @@
+{
+  "component": "scrapbook-revision-proof",
+  "title": "Scrapbook Revision Proof",
+  "description": "Replace revised heading with the original Paper club reading day to inspect 0 ADDED · 0 REMOVED · 4 KEPT.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#after",
+      "value": "Paper club reading day"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0 ADDED · 0 REMOVED · 4 KEPT"
+  }
+}
