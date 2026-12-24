@@ -1,0 +1,8 @@
+{
+  "component": "comic-sequence",
+  "controlDefaults": {
+    "check": {},
+    "reset": {}
+  },
+  "stateDescription": "Four initial captions Choose book, Hello, Goodbye, Read can move up adjacent positions. Only Up controls are implemented and disabled at first. Check compares full sequence against Hello,Choose book,Read,Goodbye, Reset restores original order."
+}
