@@ -1,0 +1,43 @@
+{
+  "component": "two-voices-planner",
+  "controls": [
+    {
+      "id": "choice",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "",
+          "label": "Select a mutual idea",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "agreeA",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    {
+      "id": "agreeB",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    {
+      "id": "confirm",
+      "tag": "button",
+      "attributes": {},
+      "label": "Confirm shared choice locally"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo last preference or choice"
+    }
+  ]
+}
