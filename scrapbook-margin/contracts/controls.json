@@ -1,0 +1,25 @@
+{
+  "component": "scrapbook-margin",
+  "controls": [
+    {
+      "id": "x",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "40",
+        "value": "12"
+      }
+    },
+    {
+      "id": "y",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "40",
+        "value": "18"
+      }
+    }
+  ]
+}
