@@ -1,0 +1,23 @@
+{
+  "component": "talk-topic-deck",
+  "controls": [
+    {
+      "id": "next",
+      "tag": "button",
+      "attributes": {},
+      "label": "Next topic"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Bookmark topic"
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear bookmarks"
+    }
+  ]
+}
