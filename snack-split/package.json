@@ -9,11 +9,20 @@
     "snack-split.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
     "directory": "snack-split"
-  }
+  },
+  "private": true
 }
