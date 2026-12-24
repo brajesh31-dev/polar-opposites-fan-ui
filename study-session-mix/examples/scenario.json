@@ -1,0 +1,16 @@
+{
+  "component": "study-session-mix",
+  "title": "Study Session Mix",
+  "description": "Default total75 and 15 MIN LEFT. Set Math75 to raise total120, yielding 30 MIN OVER. Adjust values to exactly ninety and see 0 MIN LEFT. Zero inputs produce ninety remaining.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "75"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "30 MIN OVER"
+  }
+}
