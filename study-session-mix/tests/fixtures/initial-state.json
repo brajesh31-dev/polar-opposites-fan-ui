@@ -1,0 +1,27 @@
+{
+  "component": "study-session-mix",
+  "controlDefaults": {
+    "a": {
+      "type": "range",
+      "min": "0",
+      "max": "90",
+      "step": "15",
+      "value": "30"
+    },
+    "b": {
+      "type": "range",
+      "min": "0",
+      "max": "90",
+      "step": "15",
+      "value": "30"
+    },
+    "c": {
+      "type": "range",
+      "min": "0",
+      "max": "90",
+      "step": "15",
+      "value": "15"
+    }
+  },
+  "stateDescription": "Three subjects each hold selected minutes; model cap ninety. Sum determines remaining 90−total or over total−90. Each progress bar has same max ninety; no automatic redistribution."
+}
