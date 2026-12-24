@@ -1,0 +1,8 @@
+{
+  "component": "sticker-album",
+  "controlDefaults": {
+    "sticker": {},
+    "undo": {}
+  },
+  "stateDescription": "Twelve empty cells store selected motif Star, Flower, Smile or erase. Click writes selected value, history snapshots entire album. Undo restores prior board, focus follows clicked cell on stamping."
+}
