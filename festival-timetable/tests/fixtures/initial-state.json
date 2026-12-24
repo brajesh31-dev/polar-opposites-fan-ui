@@ -1,0 +1,15 @@
+{
+  "component": "festival-timetable",
+  "controlDefaults": {
+    "name": {
+      "value": "Art display",
+      "maxlength": "40"
+    },
+    "time": {
+      "type": "time",
+      "value": "15:00"
+    },
+    "add": {}
+  },
+  "stateDescription": "Local events store trimmed name and time. Adding existing exact name replaces that record with chosen time; display sorts ISO-like time strings ascending. Remove deletes exact record. Blank names/time rejected by no addition."
+}
