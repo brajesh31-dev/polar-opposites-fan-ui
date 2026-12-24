@@ -1,0 +1,36 @@
+{
+  "component": "two-voices-planner",
+  "title": "Two Voices Planner",
+  "description": "Activate Suzuki prefers Bookshop: zero shared. Activate Tani prefers Bookshop: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Suzuki prefers Bookshop"
+    },
+    {
+      "kind": "named",
+      "selector": "Tani prefers Bookshop"
+    },
+    {
+      "kind": "value",
+      "selector": "#choice",
+      "value": "Bookshop"
+    },
+    {
+      "kind": "click",
+      "selector": "#agreeA"
+    },
+    {
+      "kind": "click",
+      "selector": "#agreeB"
+    },
+    {
+      "kind": "click",
+      "selector": "#confirm"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "CONFIRMED · Bookshop"
+  }
+}
