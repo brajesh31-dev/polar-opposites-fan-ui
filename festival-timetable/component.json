@@ -1,0 +1,17 @@
+{
+  "slug": "festival-timetable",
+  "title": "Festival Timetable",
+  "category": "School day",
+  "description": "Add fictional school festival events and display them chronologically; remove or update event times.",
+  "package": "@brajesh31-dev/polaropposites-festival-timetable",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "festival-timetable.css",
+  "script": "festival-timetable.js",
+  "art": "assets/festival-timetable.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
