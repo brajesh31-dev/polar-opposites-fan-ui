@@ -1,0 +1,16 @@
+{
+  "component": "reading-column-balance",
+  "title": "Reading Column Balance",
+  "description": "Set number of reading cards to 12 while columns stay three; inspect 4 · 4 · 4 CARDS.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "12"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "4 · 4 · 4 CARDS"
+  }
+}
