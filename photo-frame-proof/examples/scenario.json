@@ -1,0 +1,16 @@
+{
+  "component": "photo-frame-proof",
+  "title": "Photo Frame Proof",
+  "description": "Set border fifteen for 15 PX BORDER and CSS width 15px. Change color independently and width again. Compare narrow viewport actual layout without extrapolating print scale.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "15"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "15 PX BORDER"
+  }
+}
