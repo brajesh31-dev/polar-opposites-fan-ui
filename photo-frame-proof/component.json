@@ -1,0 +1,17 @@
+{
+  "slug": "photo-frame-proof",
+  "title": "Photo Frame Proof",
+  "category": "Comic scrapbook",
+  "description": "Preview a fictional geometric scrapbook photo frame with adjustable border width and frame color.",
+  "package": "@brajesh31-dev/polaropposites-photo-frame-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-frame-proof.css",
+  "script": "photo-frame-proof.js",
+  "art": "assets/photo-frame-proof.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
