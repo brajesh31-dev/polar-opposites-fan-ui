@@ -1,0 +1,9 @@
+{
+  "component": "talk-topic-deck",
+  "controlDefaults": {
+    "next": {},
+    "save": {},
+    "clear": {}
+  },
+  "stateDescription": "Four fixed harmless prompts indexed cyclically; Next advances modulo four. Save adds current index to Set, duplicate bookmark no new record; Clear removes bookmarked set only. Display does not infer interests."
+}
