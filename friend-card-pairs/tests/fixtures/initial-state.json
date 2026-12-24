@@ -1,0 +1,8 @@
+{
+  "component": "friend-card-pairs",
+  "controlDefaults": {
+    "hide": {},
+    "reset": {}
+  },
+  "stateDescription": "Eight fixed decorative symbols make four pairs. Selecting unmatched reveals; matching two move to done array, mismatches remain until Hide. Reset clears all; count done/2. Hide can conceal a single open card."
+}
