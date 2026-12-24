@@ -1,0 +1,12 @@
+{
+  "component": "stationery-checklist",
+  "controlDefaults": {
+    "item": {
+      "value": "Notebook",
+      "maxlength": "40"
+    },
+    "add": {},
+    "reset": {}
+  },
+  "stateDescription": "Three initial sample labels and bool done flags. Add trimmed label appends unchecked item, duplicates allowed. Clicking native checkbox updates only that item's bool/progress without rerender. Reset clears checks but retains items."
+}
