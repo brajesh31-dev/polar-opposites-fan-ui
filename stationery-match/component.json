@@ -1,0 +1,17 @@
+{
+  "slug": "stationery-match",
+  "title": "Stationery Match",
+  "category": "Shared choices",
+  "description": "Compare independently selected paper colors and display the combined pair without judging preferences.",
+  "package": "@brajesh31-dev/polaropposites-stationery-match",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "stationery-match.css",
+  "script": "stationery-match.js",
+  "art": "assets/stationery-match.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
