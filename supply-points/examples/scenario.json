@@ -1,0 +1,16 @@
+{
+  "component": "supply-points",
+  "title": "Supply Points",
+  "description": "Initial configuration yields 12 LEFT. Set paper ten and see 6 OVER. Set budget to exact cost for zero remaining; invalid values reject numeric calculation. Itemized totals match arithmetic.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "10"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "6 OVER"
+  }
+}
