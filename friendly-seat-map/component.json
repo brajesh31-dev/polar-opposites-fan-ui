@@ -1,0 +1,17 @@
+{
+  "slug": "friendly-seat-map",
+  "title": "Friendly Seat Map",
+  "category": "School day",
+  "description": "Toggle fictional event seat availability without collecting names or personal data.",
+  "package": "@brajesh31-dev/polaropposites-friendly-seat-map",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "friendly-seat-map.css",
+  "script": "friendly-seat-map.js",
+  "art": "assets/friendly-seat-map.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
