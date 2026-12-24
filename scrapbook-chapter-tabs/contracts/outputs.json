@@ -1,0 +1,27 @@
+{
+  "component": "scrapbook-chapter-tabs",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "tabs",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "active",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
