@@ -1,0 +1,18 @@
+# Postcard Type: design and responsive state
+
+The fictional school scrapbook uses warm ivory paper, coral accents, turquoise and charcoal ink. The original illustration supplies peaceful scene context; the live model is separate and remains meaningful in the neutral package. The palette tokens below reflect actual source CSS rather than invented design values.
+
+- `--ink`: `#263f46`
+- `--jade`: `#25817f`
+- `--paper`: `#fff5e1`
+- `--cream`: `#fffdf4`
+- `--red`: `#c55361`
+- `--gold`: `#f1a34c`
+
+### Local model and visual caveat
+
+Text, font size and alignment fields update separate rendered text node and CSS properties. Summary reports px and uppercased alignment. No local export or actual sending in original.
+
+Native text/range/select and visible specimen provide text feedback. Size and alignment explicit.
+
+Modify style only after inspecting [tokens](../design/tokens.json); preserve active states, focus, labels, disabled and status feedback. The base geometry collapses to a narrow layout on mobile; verify actual scroll width and artwork decoding at each supported viewport. Do not create official logo copies or use real anime assets. If replacing decorative assets, keep neutral distribution separate from fan-inspired source.
