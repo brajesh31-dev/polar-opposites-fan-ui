@@ -1,0 +1,27 @@
+{
+  "component": "paper-contrast-proof",
+  "controls": [
+    {
+      "id": "ink",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#263f46"
+      }
+    },
+    {
+      "id": "paper",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#fff5e1"
+      }
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Swap sample colors"
+    }
+  ]
+}
