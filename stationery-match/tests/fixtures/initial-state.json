@@ -1,0 +1,8 @@
+{
+  "component": "stationery-match",
+  "controlDefaults": {
+    "a": {},
+    "b": {}
+  },
+  "stateDescription": "Two independent selects choose one of three named palette entries each. Display renders both color names/swatches and summary tests exact equality. No preference ranking or inference exists."
+}
