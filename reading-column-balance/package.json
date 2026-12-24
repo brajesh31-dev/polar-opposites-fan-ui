@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/polaropposites-reading-column-balance",
+  "version": "0.1.0",
+  "description": "Allocate numbered fictional reading-card slips across one to four columns, preserving each identity and balancing counts.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "reading-column-balance.css",
+    "reading-column-balance.js",
+    "model.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "tests/model.test.cjs",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "reading-column-balance"
+  }
+}
