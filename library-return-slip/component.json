@@ -1,0 +1,17 @@
+{
+  "slug": "library-return-slip",
+  "title": "Library Return Slip",
+  "category": "School day",
+  "description": "Calculate a fictional library return date from a selected starting date and sample duration.",
+  "package": "@brajesh31-dev/polaropposites-library-return-slip",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "library-return-slip.css",
+  "script": "library-return-slip.js",
+  "art": "assets/library-return-slip.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
