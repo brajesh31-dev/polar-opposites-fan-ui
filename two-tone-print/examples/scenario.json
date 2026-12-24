@@ -1,0 +1,21 @@
+{
+  "component": "two-tone-print",
+  "title": "Two Tone Print",
+  "description": "Set angle180, first #112233, leaving second #7fc7bc: generated CSS linear-gradient(180deg, #112233, #7fc7bc). Change either color or angle independently.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#angle",
+      "value": "180"
+    },
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "#112233"
+    }
+  ],
+  "expected": {
+    "selector": "#code",
+    "text": "linear-gradient(180deg, #112233, #7fc7bc)"
+  }
+}
