@@ -1,0 +1,38 @@
+{
+  "component": "study-session-mix",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    {
+      "id": "c",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "15"
+      }
+    }
+  ]
+}
