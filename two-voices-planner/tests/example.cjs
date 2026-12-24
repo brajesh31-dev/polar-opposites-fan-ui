@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"two-voices-planner",run:async(page,base)=>{await page.goto(base+'/two-voices-planner/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: CONFIRMED \u00b7 Bookshop");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
