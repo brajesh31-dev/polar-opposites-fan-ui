@@ -1,0 +1,18 @@
+{
+  "slug": "reading-column-balance",
+  "title": "Reading Column Balance",
+  "category": "School day",
+  "description": "Allocate numbered fictional reading-card slips across one to four columns, preserving each identity and balancing counts.",
+  "package": "@brajesh31-dev/polaropposites-reading-column-balance",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-column-balance.css",
+  "script": "reading-column-balance.js",
+  "art": "assets/reading-column-balance.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs",
+  "model": "model.js"
+}
