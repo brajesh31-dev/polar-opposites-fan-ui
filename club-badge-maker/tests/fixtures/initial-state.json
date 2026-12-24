@@ -1,0 +1,15 @@
+{
+  "component": "club-badge-maker",
+  "controlDefaults": {
+    "shape": {},
+    "color": {
+      "type": "color",
+      "value": "#25817f"
+    },
+    "text": {
+      "maxlength": "3",
+      "value": "BC"
+    }
+  },
+  "stateDescription": "Three fixed circle, square, diamond SVG shapes set fill from native selected color. Input initials uppercase and project as text; summary combines motif and label. No export control in original."
+}
