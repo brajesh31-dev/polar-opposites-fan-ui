@@ -1,0 +1,17 @@
+{
+  "slug": "study-session-mix",
+  "title": "Study Session Mix",
+  "category": "School day",
+  "description": "Allocate sample study-session minutes across three subjects and show remaining or excess time.",
+  "package": "@brajesh31-dev/polaropposites-study-session-mix",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "study-session-mix.css",
+  "script": "study-session-mix.js",
+  "art": "assets/study-session-mix.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
