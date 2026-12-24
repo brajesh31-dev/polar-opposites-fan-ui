@@ -1,0 +1,27 @@
+{
+  "component": "talk-topic-deck",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "prompt",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "saved",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
