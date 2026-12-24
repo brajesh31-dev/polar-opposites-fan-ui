@@ -1,0 +1,19 @@
+{
+  "component": "reading-column-balance",
+  "outputs": [
+    {
+      "id": "columns-view",
+      "tag": "div",
+      "attributes": {
+        "aria-label": "Numbered fictional reading card columns"
+      }
+    },
+    {
+      "id": "summary",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
