@@ -1,0 +1,49 @@
+{
+  "component": "stationery-match",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Coral",
+          "label": "Coral",
+          "selected": false
+        },
+        {
+          "value": "Teal",
+          "label": "Teal",
+          "selected": false
+        },
+        {
+          "value": "Orange",
+          "label": "Orange",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Teal",
+          "label": "Teal",
+          "selected": false
+        },
+        {
+          "value": "Coral",
+          "label": "Coral",
+          "selected": false
+        },
+        {
+          "value": "Orange",
+          "label": "Orange",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
