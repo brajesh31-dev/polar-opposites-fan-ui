@@ -1,0 +1,15 @@
+{
+  "component": "sticker-album",
+  "title": "Sticker Album",
+  "description": "Activate Sticker cell1 blank with default sticker for one sticker. Select Erase and same cell for zero; Undo restores sticker, second Undo restores blank. Different cell supports independent motif.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Sticker cell 1 blank"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 STICKERS"
+  }
+}
