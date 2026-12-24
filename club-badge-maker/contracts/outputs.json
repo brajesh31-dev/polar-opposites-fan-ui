@@ -1,0 +1,24 @@
+{
+  "component": "club-badge-maker",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "badge",
+      "tag": "svg",
+      "attributes": {
+        "aria-label": "Custom decorative club badge"
+      }
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
