@@ -1,0 +1,35 @@
+{
+  "component": "supply-points",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "20",
+        "value": "4"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "20",
+        "value": "3"
+      }
+    },
+    {
+      "id": "budget",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "100",
+        "value": "30"
+      }
+    }
+  ]
+}
