@@ -1,0 +1,27 @@
+{
+  "component": "two-voices-planner",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "voices",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "overlap",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
