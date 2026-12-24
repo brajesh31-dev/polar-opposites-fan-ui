@@ -1,0 +1,25 @@
+{
+  "component": "scrapbook-revision-proof",
+  "controls": [
+    {
+      "id": "before",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "120"
+      }
+    },
+    {
+      "id": "after",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "120"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore sample"
+    }
+  ]
+}
