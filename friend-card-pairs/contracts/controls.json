@@ -1,0 +1,17 @@
+{
+  "component": "friend-card-pairs",
+  "controls": [
+    {
+      "id": "hide",
+      "tag": "button",
+      "attributes": {},
+      "label": "Hide unmatched"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset puzzle"
+    }
+  ]
+}
