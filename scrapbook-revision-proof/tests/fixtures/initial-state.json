@@ -1,0 +1,13 @@
+{
+  "component": "scrapbook-revision-proof",
+  "controlDefaults": {
+    "before": {
+      "maxlength": "120"
+    },
+    "after": {
+      "maxlength": "120"
+    },
+    "reset": {}
+  },
+  "stateDescription": "A longest-common-word-subsequence model emits ordered added, removed and kept tokens under local artificial text only."
+}
