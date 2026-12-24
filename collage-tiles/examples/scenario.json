@@ -1,0 +1,24 @@
+{
+  "component": "collage-tiles",
+  "title": "Collage Tiles",
+  "description": "Paint Tile1 blank with Coral, choose Teal and paint Tile2 blank. Summary Coral1,Teal1,Orange0. Recolor Tile1 to Teal for coral zero and teal two. Clear resets all counts.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Tile 1 blank"
+    },
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "Teal"
+    },
+    {
+      "kind": "named",
+      "selector": "Tile 2 blank"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "Coral: 1 / Teal: 1 / Orange: 0"
+  }
+}
