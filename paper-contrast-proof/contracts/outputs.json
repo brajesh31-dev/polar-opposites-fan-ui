@@ -1,0 +1,22 @@
+{
+  "component": "paper-contrast-proof",
+  "outputs": [
+    {
+      "id": "sample",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "detail",
+      "tag": "p",
+      "attributes": {}
+    }
+  ]
+}
