@@ -1,0 +1,17 @@
+{
+  "slug": "scrapbook-chapter-tabs",
+  "title": "Scrapbook Chapter Tabs",
+  "category": "Play & print",
+  "description": "Manage ordered local chapter tabs with adding, active selection and individual removal.",
+  "package": "@brajesh31-dev/polaropposites-scrapbook-chapter-tabs",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scrapbook-chapter-tabs.css",
+  "script": "scrapbook-chapter-tabs.js",
+  "art": "assets/scrapbook-chapter-tabs.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
