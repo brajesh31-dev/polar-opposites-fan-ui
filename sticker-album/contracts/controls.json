@@ -1,0 +1,38 @@
+{
+  "component": "sticker-album",
+  "controls": [
+    {
+      "id": "sticker",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Star",
+          "label": "Star",
+          "selected": false
+        },
+        {
+          "value": "Flower",
+          "label": "Flower",
+          "selected": false
+        },
+        {
+          "value": "Smile",
+          "label": "Smile",
+          "selected": false
+        },
+        {
+          "value": "Erase",
+          "label": "Erase",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo stamp"
+    }
+  ]
+}
