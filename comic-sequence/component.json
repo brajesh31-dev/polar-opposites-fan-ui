@@ -1,0 +1,17 @@
+{
+  "slug": "comic-sequence",
+  "title": "Comic Sequence",
+  "category": "Play & print",
+  "description": "Reorder four harmless sample comic caption cards and check sequence.",
+  "package": "@brajesh31-dev/polaropposites-comic-sequence",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "comic-sequence.css",
+  "script": "comic-sequence.js",
+  "art": "assets/comic-sequence.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
