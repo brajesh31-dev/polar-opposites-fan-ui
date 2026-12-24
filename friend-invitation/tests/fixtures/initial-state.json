@@ -1,0 +1,18 @@
+{
+  "component": "friend-invitation",
+  "controlDefaults": {
+    "activity": {
+      "maxlength": "40",
+      "value": "Bookshop visit"
+    },
+    "time": {
+      "type": "time",
+      "value": "16:00"
+    },
+    "message": {
+      "maxlength": "150"
+    },
+    "export": {}
+  },
+  "stateDescription": "Activity, time and message fields directly compose local text preview with newline. Summary counts message characters; export saves exact preview only, never sends. Default message includes a comfortable opt-out."
+}
