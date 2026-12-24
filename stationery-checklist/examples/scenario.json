@@ -1,0 +1,19 @@
+{
+  "component": "stationery-checklist",
+  "title": "Stationery Checklist",
+  "description": "Check Pencil, add default fourth item: 1/4 READY. Reset to 0/4 READY, keeping the added item. Check two remaining items and compare progress.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Pencil"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 READY"
+  }
+}
