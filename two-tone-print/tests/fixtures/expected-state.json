@@ -1,0 +1,5 @@
+{
+  "component": "two-tone-print",
+  "selector": "#code",
+  "text": "linear-gradient(180deg, #112233, #7fc7bc)"
+}
