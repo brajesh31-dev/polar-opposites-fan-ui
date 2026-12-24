@@ -1,0 +1,18 @@
+{
+  "component": "scrapbook-margin",
+  "controlDefaults": {
+    "x": {
+      "type": "range",
+      "min": "0",
+      "max": "40",
+      "value": "12"
+    },
+    "y": {
+      "type": "range",
+      "min": "0",
+      "max": "40",
+      "value": "18"
+    }
+  },
+  "stateDescription": "Two sliders set horizontal and vertical CSS padding separately. CSS shorthand uses y then x; summary reports x × y pixels. Inner specimen changes spacing without altering content."
+}
