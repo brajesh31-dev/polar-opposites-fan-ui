@@ -1,0 +1,33 @@
+{
+  "component": "collage-tiles",
+  "controls": [
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Coral",
+          "label": "Coral",
+          "selected": false
+        },
+        {
+          "value": "Teal",
+          "label": "Teal",
+          "selected": false
+        },
+        {
+          "value": "Orange",
+          "label": "Orange",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear collage"
+    }
+  ]
+}
