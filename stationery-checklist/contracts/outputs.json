@@ -1,0 +1,30 @@
+{
+  "component": "stationery-checklist",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "list",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "progress",
+      "tag": "progress",
+      "attributes": {
+        "max": "1",
+        "value": "0"
+      }
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
