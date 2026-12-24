@@ -1,0 +1,37 @@
+{
+  "component": "outing-window",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "15:00"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "16:30"
+      }
+    },
+    {
+      "id": "c",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "16:00"
+      }
+    },
+    {
+      "id": "d",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "17:00"
+      }
+    }
+  ]
+}
