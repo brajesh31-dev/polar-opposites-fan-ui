@@ -1,0 +1,34 @@
+{
+  "component": "friend-invitation",
+  "controls": [
+    {
+      "id": "activity",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "Bookshop visit"
+      }
+    },
+    {
+      "id": "time",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "16:00"
+      }
+    },
+    {
+      "id": "message",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "150"
+      }
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download draft"
+    }
+  ]
+}
