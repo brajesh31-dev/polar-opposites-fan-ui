@@ -1,0 +1,27 @@
+{
+  "component": "two-tone-print",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "swatch",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "code",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
