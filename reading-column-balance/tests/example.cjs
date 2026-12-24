@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"reading-column-balance",run:async(page,base)=>{await page.goto(base+'/reading-column-balance/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: 4 \u00b7 4 \u00b7 4 CARDS");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
