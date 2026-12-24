@@ -1,0 +1,19 @@
+{
+  "component": "book-club-ideas",
+  "controls": [
+    {
+      "id": "idea",
+      "tag": "input",
+      "attributes": {
+        "value": "Read a comic",
+        "maxlength": "50"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add idea"
+    }
+  ]
+}
