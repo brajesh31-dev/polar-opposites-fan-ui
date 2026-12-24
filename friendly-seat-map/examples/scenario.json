@@ -1,0 +1,20 @@
+{
+  "component": "friendly-seat-map",
+  "title": "Friendly Seat Map",
+  "description": "Toggle Seat 1 open to held, initially five open out of six. Select three rows to obtain eight open out of nine; earlier held seat remains. Toggle it back to open; shrinking drops excess tail.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Seat 1 open"
+    },
+    {
+      "kind": "value",
+      "selector": "#rows",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "8 OPEN"
+  }
+}
