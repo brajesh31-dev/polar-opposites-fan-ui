@@ -18,4 +18,4 @@ const dev=require('./test-runtime/package.json');
 assert.equal(dev.private,true);
 assert.equal(lock.packages['node_modules/playwright'].version,dev.devDependencies.playwright);
 assert.ok(lock.packages['node_modules/playwright'].integrity&&lock.packages['node_modules/playwright-core'].integrity);
-console.log('26 production manifests have zero runtime dependencies; no direct illustrated package publication or flagged runtime network/script sinks; dev runtime locked.');
+console.log('30 production manifests have zero runtime dependencies; no direct illustrated package publication or flagged runtime network/script sinks; dev runtime locked.');
