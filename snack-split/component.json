@@ -1,0 +1,17 @@
+{
+  "slug": "snack-split",
+  "title": "Snack Split",
+  "category": "Shared choices",
+  "description": "Calculate equal fictional snack portions for a group plus remaining pieces; no dietary advice.",
+  "package": "@brajesh31-dev/polaropposites-snack-split",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "snack-split.css",
+  "script": "snack-split.js",
+  "art": "assets/snack-split.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
