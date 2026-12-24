@@ -1,0 +1,17 @@
+{
+  "component": "comic-sequence",
+  "controls": [
+    {
+      "id": "check",
+      "tag": "button",
+      "attributes": {},
+      "label": "Check sequence"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore puzzle"
+    }
+  ]
+}
