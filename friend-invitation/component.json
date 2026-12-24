@@ -1,0 +1,17 @@
+{
+  "slug": "friend-invitation",
+  "title": "Friend Invitation",
+  "category": "Shared choices",
+  "description": "Draft a fictional friendly invitation, choose activity and time, and export text locally without sending.",
+  "package": "@brajesh31-dev/polaropposites-friend-invitation",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "friend-invitation.css",
+  "script": "friend-invitation.js",
+  "art": "assets/friend-invitation.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
