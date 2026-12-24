@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"friend-invitation",run:async(page,base)=>{await page.goto(base+'/friend-invitation/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: Park walk \u00b7 17:30\nWould you like to join? No worries if not.");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
