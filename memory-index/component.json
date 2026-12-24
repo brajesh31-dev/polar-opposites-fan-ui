@@ -1,0 +1,17 @@
+{
+  "slug": "memory-index",
+  "title": "Memory Index",
+  "category": "Comic scrapbook",
+  "description": "Add fictional scrapbook memories with dates, sort chronologically, and remove entries.",
+  "package": "@brajesh31-dev/polaropposites-memory-index",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "memory-index.css",
+  "script": "memory-index.js",
+  "art": "assets/memory-index.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
