@@ -1,0 +1,27 @@
+{
+  "component": "scrapbook-margin",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sheet",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "inside",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
