@@ -1,0 +1,31 @@
+{
+  "component": "two-tone-print",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#ee988e"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#7fc7bc"
+      }
+    },
+    {
+      "id": "angle",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "360",
+        "value": "90"
+      }
+    }
+  ]
+}
