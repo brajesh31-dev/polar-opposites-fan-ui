@@ -1,0 +1,43 @@
+{
+  "component": "club-badge-maker",
+  "controls": [
+    {
+      "id": "shape",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Circle",
+          "label": "Circle",
+          "selected": false
+        },
+        {
+          "value": "Square",
+          "label": "Square",
+          "selected": false
+        },
+        {
+          "value": "Diamond",
+          "label": "Diamond",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#25817f"
+      }
+    },
+    {
+      "id": "text",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "3",
+        "value": "BC"
+      }
+    }
+  ]
+}
