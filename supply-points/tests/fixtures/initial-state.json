@@ -1,0 +1,24 @@
+{
+  "component": "supply-points",
+  "controlDefaults": {
+    "a": {
+      "type": "number",
+      "min": "0",
+      "max": "20",
+      "value": "4"
+    },
+    "b": {
+      "type": "number",
+      "min": "0",
+      "max": "20",
+      "value": "3"
+    },
+    "budget": {
+      "type": "number",
+      "min": "0",
+      "max": "100",
+      "value": "30"
+    }
+  },
+  "stateDescription": "Quantities Paper/Stickers integers 0–20, budget integer0–100. Mock cost 3 per Paper plus2 per Sticker; summary compares against chosen budget. Invalid quantity displays Check quantities and leaves prior summary projection."
+}
