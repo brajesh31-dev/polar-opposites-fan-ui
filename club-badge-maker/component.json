@@ -1,0 +1,17 @@
+{
+  "slug": "club-badge-maker",
+  "title": "Club Badge Maker",
+  "category": "Play & print",
+  "description": "Design a fictional club badge using sample initials, abstract geometry and a color.",
+  "package": "@brajesh31-dev/polaropposites-club-badge-maker",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "club-badge-maker.css",
+  "script": "club-badge-maker.js",
+  "art": "assets/club-badge-maker.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
