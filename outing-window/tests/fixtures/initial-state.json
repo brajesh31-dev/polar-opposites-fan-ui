@@ -1,0 +1,22 @@
+{
+  "component": "outing-window",
+  "controlDefaults": {
+    "a": {
+      "type": "time",
+      "value": "15:00"
+    },
+    "b": {
+      "type": "time",
+      "value": "16:30"
+    },
+    "c": {
+      "type": "time",
+      "value": "16:00"
+    },
+    "d": {
+      "type": "time",
+      "value": "17:00"
+    }
+  },
+  "stateDescription": "Four time inputs convert hour/minute pairs to minutes. Each end must be at least start; strict intersection length is max(0,min(endA,endB)−max(startA,startB)). Invalid windows display Check time windows."
+}
