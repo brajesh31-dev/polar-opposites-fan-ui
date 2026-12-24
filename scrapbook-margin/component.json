@@ -1,0 +1,17 @@
+{
+  "slug": "scrapbook-margin",
+  "title": "Scrapbook Margin",
+  "category": "Comic scrapbook",
+  "description": "Preview actual printed scrapbook page margins with adjustable horizontal and vertical padding.",
+  "package": "@brajesh31-dev/polaropposites-scrapbook-margin",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scrapbook-margin.css",
+  "script": "scrapbook-margin.js",
+  "art": "assets/scrapbook-margin.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
