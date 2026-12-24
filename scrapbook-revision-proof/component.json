@@ -1,0 +1,18 @@
+{
+  "slug": "scrapbook-revision-proof",
+  "title": "Scrapbook Revision Proof",
+  "category": "Comic scrapbook",
+  "description": "Compare two fictional school scrapbooking headings by a longest common word subsequence and show added, removed and kept words.",
+  "package": "@brajesh31-dev/polaropposites-scrapbook-revision-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scrapbook-revision-proof.css",
+  "script": "scrapbook-revision-proof.js",
+  "art": "assets/scrapbook-revision-proof.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs",
+  "model": "model.js"
+}
