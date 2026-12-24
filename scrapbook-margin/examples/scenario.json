@@ -1,0 +1,21 @@
+{
+  "component": "scrapbook-margin",
+  "title": "Scrapbook Margin",
+  "description": "Set horizontal25 and vertical30 for 25 × 30 PX and padding 30px 25px. Change horizontal only to inspect independent axis. Verify actual mobile overflow when browser available.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#x",
+      "value": "25"
+    },
+    {
+      "kind": "value",
+      "selector": "#y",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "25 × 30 PX"
+  }
+}
