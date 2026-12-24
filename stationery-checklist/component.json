@@ -1,0 +1,17 @@
+{
+  "slug": "stationery-checklist",
+  "title": "Stationery Checklist",
+  "category": "School day",
+  "description": "Tick, add and clear sample school stationery checklist entries, with live completion progress.",
+  "package": "@brajesh31-dev/polaropposites-stationery-checklist",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "stationery-checklist.css",
+  "script": "stationery-checklist.js",
+  "art": "assets/stationery-checklist.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
