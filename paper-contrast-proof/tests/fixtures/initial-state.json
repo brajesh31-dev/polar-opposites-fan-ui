@@ -1,0 +1,15 @@
+{
+  "component": "paper-contrast-proof",
+  "controlDefaults": {
+    "ink": {
+      "type": "color",
+      "value": "#263f46"
+    },
+    "paper": {
+      "type": "color",
+      "value": "#fff5e1"
+    },
+    "swap": {}
+  },
+  "stateDescription": "Encoded digital RGB colors convert to relative luminance; the symmetric contrast ratio compares two values and updates the same actual sample."
+}
