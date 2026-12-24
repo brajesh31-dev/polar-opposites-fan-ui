@@ -1,0 +1,27 @@
+{
+  "component": "supply-points",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "items",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "total",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
