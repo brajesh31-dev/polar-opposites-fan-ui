@@ -1,0 +1,17 @@
+{
+  "slug": "collage-tiles",
+  "title": "Collage Tiles",
+  "category": "Comic scrapbook",
+  "description": "Arrange colorful comic collage tiles on a small grid, count colors and clear.",
+  "package": "@brajesh31-dev/polaropposites-collage-tiles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "collage-tiles.css",
+  "script": "collage-tiles.js",
+  "art": "assets/collage-tiles.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
