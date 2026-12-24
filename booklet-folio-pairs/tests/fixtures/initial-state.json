@@ -1,0 +1,7 @@
+{
+  "component": "booklet-folio-pairs",
+  "controlDefaults": {
+    "pages": {}
+  },
+  "stateDescription": "The new pure model assigns front/back pairs to symbolic folded scrapbook booklets using an integer multiple-of-four page count. Each page number appears exactly once."
+}
