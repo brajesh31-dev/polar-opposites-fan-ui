@@ -1,0 +1,17 @@
+{
+  "component": "postcard-type",
+  "controlDefaults": {
+    "text": {
+      "maxlength": "80",
+      "value": "Hello, friend!"
+    },
+    "size": {
+      "type": "range",
+      "min": "14",
+      "max": "36",
+      "value": "22"
+    },
+    "align": {}
+  },
+  "stateDescription": "Text, font size and alignment fields update separate rendered text node and CSS properties. Summary reports px and uppercased alignment. No local export or actual sending in original."
+}
