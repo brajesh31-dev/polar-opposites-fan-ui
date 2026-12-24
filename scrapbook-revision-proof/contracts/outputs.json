@@ -1,0 +1,19 @@
+{
+  "component": "scrapbook-revision-proof",
+  "outputs": [
+    {
+      "id": "diff",
+      "tag": "div",
+      "attributes": {
+        "aria-label": "Word-level revision comparison"
+      }
+    },
+    {
+      "id": "summary",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
