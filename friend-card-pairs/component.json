@@ -1,0 +1,17 @@
+{
+  "slug": "friend-card-pairs",
+  "title": "Friend Card Pairs",
+  "category": "Play & print",
+  "description": "Match four pairs of abstract comic sticker motifs in a keyboard-operable memory puzzle.",
+  "package": "@brajesh31-dev/polaropposites-friend-card-pairs",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "friend-card-pairs.css",
+  "script": "friend-card-pairs.js",
+  "art": "assets/friend-card-pairs.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
