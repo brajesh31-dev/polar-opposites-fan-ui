@@ -1,0 +1,17 @@
+{
+  "slug": "sticker-album",
+  "title": "Sticker Album",
+  "category": "Comic scrapbook",
+  "description": "Stamp decorative comic stickers onto album cells, erase or undo.",
+  "package": "@brajesh31-dev/polaropposites-sticker-album",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "sticker-album.css",
+  "script": "sticker-album.js",
+  "art": "assets/sticker-album.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
