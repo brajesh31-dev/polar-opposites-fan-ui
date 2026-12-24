@@ -1,0 +1,16 @@
+{
+  "component": "booklet-folio-pairs",
+  "title": "Booklet Folio Pairs",
+  "description": "Choose 12 pages to inspect 3 SHEETS · 12 PAGES.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#pages",
+      "value": "12"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "3 SHEETS · 12 PAGES"
+  }
+}
