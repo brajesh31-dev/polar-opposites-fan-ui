@@ -1,0 +1,19 @@
+{
+  "component": "friend-card-pairs",
+  "title": "Friend Card Pairs",
+  "description": "Reveal Card1 and Card6 to match stars, one of four. Reveal different symbols then Hide to retry; Reset restores zero. Matched/open cards disabled prevents duplicate selection.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Card 1"
+    },
+    {
+      "kind": "named",
+      "selector": "Card 6"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 MATCHED"
+  }
+}
