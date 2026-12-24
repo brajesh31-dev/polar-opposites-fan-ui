@@ -2,7 +2,7 @@
 
 ![Original unofficial illustrated school scrapbook cover](art/diary-cover.webp)
 
-**25 independently functioning browser controls · 26 original generated fan-inspired illustrations · static local software with no runtime dependencies**
+**29 independently implemented local controls · 30 original generated fan-inspired illustrations · static local software with no runtime dependencies**
 
 [Live gallery](https://brajesh31-dev.github.io/polar-opposites-fan-ui/) · [Source repository](https://github.com/brajesh31-dev/polar-opposites-fan-ui) · [Anime Trending December 20 2026 reference](https://www.animetrending.com/charts/top-anime/2026-12-20)
 
@@ -320,6 +320,50 @@ Manage ordered local chapter tabs with adding, active selection and individual r
 
 `npm install @brajesh31-dev/polaropposites-scrapbook-chapter-tabs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
 
+### Newly added paper studies
+
+Four original paper-and-library studies extend the previous twenty-five controls, whose premium baseline is now verified live, without changing their original runtime or artwork. The local 29-control candidate includes the verified SVG MIME correction and declares/publishes each new pure model as part of its Pages artifact. All new artwork is original generated, wholesome fictional adult college-club art; the expanded source and native models are verified locally, while newly expanded browser/package/hosted checks remain pending.
+
+#### Booklet Folio Pairs
+
+<img src="booklet-folio-pairs/assets/booklet-folio-pairs.webp" width="225" alt="Original wholesome paper study illustration">
+
+Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of four. The new pure model assigns front/back pairs to symbolic folded scrapbook booklets using an integer multiple-of-four page count. Each page number appears exactly once. Choose 12 pages to inspect 3 SHEETS · 12 PAGES. Expected: **3 SHEETS · 12 PAGES**. Native select exposes only valid discrete counts. Read actual sheet headings and front/back labels, not illustration. Fictional model only, not actual print manufacturing or submission.
+
+[Standalone](booklet-folio-pairs/index.html) · [Complete guide](booklet-folio-pairs/README.md) · [Example](booklet-folio-pairs/examples/index.html) · [API](booklet-folio-pairs/API.md)
+
+Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-booklet-folio-pairs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+
+#### Reading Column Balance
+
+<img src="reading-column-balance/assets/reading-column-balance.webp" width="225" alt="Original wholesome paper study illustration">
+
+Allocate numbered fictional reading-card slips across one to four columns, preserving each identity and balancing counts. A bounded numbered list allocates cards across columns by quotient and remainder. Counts differ by no more than one, and each identity appears exactly once. Set number of reading cards to 12 while columns stay three; inspect 4 · 4 · 4 CARDS. Expected: **4 · 4 · 4 CARDS**. Native labeled sliders and written counts complement actual card labels; verify reflow at narrow widths. Invented library-club stationery only, no actual reading records or personal details.
+
+[Standalone](reading-column-balance/index.html) · [Complete guide](reading-column-balance/README.md) · [Example](reading-column-balance/examples/index.html) · [API](reading-column-balance/API.md)
+
+Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-reading-column-balance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+
+#### Scrapbook Revision Proof
+
+<img src="scrapbook-revision-proof/assets/scrapbook-revision-proof.webp" width="225" alt="Original wholesome paper study illustration">
+
+Compare two fictional school scrapbooking headings by a longest common word subsequence and show added, removed and kept words. A longest-common-word-subsequence model emits ordered added, removed and kept tokens under local artificial text only. Replace revised heading with the original Paper club reading day to inspect 0 ADDED · 0 REMOVED · 4 KEPT. Expected: **0 ADDED · 0 REMOVED · 4 KEPT**. Native textareas are labeled; token category appears as written text, not just style. Fictional headings only, no personal notes, official dialogue, copyrighted lyrics or remote processing.
+
+[Standalone](scrapbook-revision-proof/index.html) · [Complete guide](scrapbook-revision-proof/README.md) · [Example](scrapbook-revision-proof/examples/index.html) · [API](scrapbook-revision-proof/API.md)
+
+Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-scrapbook-revision-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+
+#### Paper Contrast Proof
+
+<img src="paper-contrast-proof/assets/paper-contrast-proof.webp" width="225" alt="Original wholesome paper study illustration">
+
+Compare encoded digital ink and paper RGB colors with numeric relative-luminance contrast and a text sample. Encoded digital RGB colors convert to relative luminance; the symmetric contrast ratio compares two values and updates the same actual sample. Set ink black and paper white, then inspect 21.00:1 CONTRAST. Expected: **21.00:1 CONTRAST**. Labeled native color controls and the written ratio remain visible independent of color. A ratio alone is not an accessibility conformance claim. Digital graphics only, no material formulation or actual certification.
+
+[Standalone](paper-contrast-proof/index.html) · [Complete guide](paper-contrast-proof/README.md) · [Example](paper-contrast-proof/examples/index.html) · [API](paper-contrast-proof/API.md)
+
+Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-paper-contrast-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+
 ## Architecture and verification
 
 Each component folder retains the original standalone HTML, stylesheet, script and illustration bytes. The script uses a local closure and the companion DOM, so the component itself is not a global framework API. The machine-readable catalog lists entrypoints, assets, packages, scenarios and tests. The new independent contracts capture source-declared control attributes and output selectors. New example fixtures specify concrete actions and exact expected text. Original browser tests and original runtime code remain unchanged.
@@ -347,7 +391,7 @@ npm run test:pack
 node tools/stage-code-packages.cjs dist/code-only
 ```
 
-The original actual browser suite tests 25 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite checks each real iframe at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The expanded browser suite is configured to verify 29 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite is configured to check each of 29 real iframes at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. The expanded candidate has not executed the browser, npm, registry, advisory or package steps; actual full QA remains pending. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
