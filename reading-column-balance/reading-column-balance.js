@@ -1,0 +1,4 @@
+'use strict';
+(()=>{const M=globalThis.PolarModel,q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],text=(s,v)=>{q(s).textContent=String(v)},el=(tag,value='',cls='')=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e},button=(name,fn)=>{const b=el('button',name);b.type='button';b.addEventListener('click',fn);return b};
+function draw(){const a=M.split(Number(q('#count').value),Number(q('#columns').value));q('#columns-view').style.gridTemplateColumns='repeat('+a.length+',minmax(0,1fr))';q('#columns-view').replaceChildren(...a.map((col,i)=>{const p=el('article','','reading-column');p.append(el('h3','Col '+(i+1)),...col.map(n=>el('span','Card '+n)));return p}));text('#summary',a.map(x=>x.length).join(' · ')+' CARDS')}all('input').forEach(i=>i.oninput=draw);draw();
+})();
