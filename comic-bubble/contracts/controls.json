@@ -1,0 +1,37 @@
+{
+  "component": "comic-bubble",
+  "controls": [
+    {
+      "id": "text",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "100"
+      }
+    },
+    {
+      "id": "shape",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Rounded",
+          "label": "Rounded",
+          "selected": false
+        },
+        {
+          "value": "Square",
+          "label": "Square",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#263f46"
+      }
+    }
+  ]
+}
