@@ -1,0 +1,21 @@
+{
+  "component": "paper-contrast-proof",
+  "title": "Paper Contrast Proof",
+  "description": "Set ink black and paper white, then inspect 21.00:1 CONTRAST.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#ink",
+      "value": "#000000"
+    },
+    {
+      "kind": "value",
+      "selector": "#paper",
+      "value": "#ffffff"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "21.00:1 CONTRAST"
+  }
+}
