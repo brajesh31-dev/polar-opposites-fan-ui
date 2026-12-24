@@ -1,0 +1,17 @@
+{
+  "slug": "talk-topic-deck",
+  "title": "Talk Topic Deck",
+  "category": "Shared choices",
+  "description": "Choose, skip or bookmark low-pressure fictional conversation prompts; no preference inference.",
+  "package": "@brajesh31-dev/polaropposites-talk-topic-deck",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "talk-topic-deck.css",
+  "script": "talk-topic-deck.js",
+  "art": "assets/talk-topic-deck.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
