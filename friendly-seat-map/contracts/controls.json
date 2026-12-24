@@ -1,0 +1,33 @@
+{
+  "component": "friendly-seat-map",
+  "controls": [
+    {
+      "id": "rows",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "2",
+          "label": "2",
+          "selected": false
+        },
+        {
+          "value": "3",
+          "label": "3",
+          "selected": false
+        },
+        {
+          "value": "4",
+          "label": "4",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Open all seats"
+    }
+  ]
+}
