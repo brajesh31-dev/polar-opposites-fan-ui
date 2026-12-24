@@ -1,0 +1,4 @@
+'use strict';
+(()=>{const M=globalThis.PolarModel,q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],text=(s,v)=>{q(s).textContent=String(v)},el=(tag,value='',cls='')=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e},button=(name,fn)=>{const b=el('button',name);b.type='button';b.addEventListener('click',fn);return b};
+function draw(){const a=M.diff(q('#before').value,q('#after').value);q('#diff').replaceChildren(...a.map(x=>el('span',x.kind.toUpperCase()+' '+x.word,'word '+x.kind)));text('#summary',['added','removed','kept'].map(k=>a.filter(x=>x.kind===k).length+' '+k.toUpperCase()).join(' · '))}all('textarea').forEach(i=>i.oninput=draw);q('#reset').onclick=()=>{q('#before').value='Paper club reading day';q('#after').value='Paper club cheerful craft day';draw()};draw();
+})();
