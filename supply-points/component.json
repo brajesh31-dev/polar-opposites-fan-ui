@@ -1,0 +1,17 @@
+{
+  "slug": "supply-points",
+  "title": "Supply Points",
+  "category": "School day",
+  "description": "Calculate fictional shared craft supply points with quantity limits and a budget comparison.",
+  "package": "@brajesh31-dev/polaropposites-supply-points",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "supply-points.css",
+  "script": "supply-points.js",
+  "art": "assets/supply-points.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
