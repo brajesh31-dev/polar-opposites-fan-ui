@@ -1,0 +1,25 @@
+{
+  "component": "scrapbook-chapter-tabs",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "30",
+        "value": "Festival"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add chapter"
+    },
+    {
+      "id": "remove",
+      "tag": "button",
+      "attributes": {},
+      "label": "Remove active"
+    }
+  ]
+}
