@@ -1,0 +1,21 @@
+{
+  "component": "comic-bubble",
+  "title": "Comic Bubble",
+  "description": "Type Hello there (eleven chars) and choose Square. Text unchanged, summary 11 CHARS, square radius zero. Change ink separately. Rounded restores 25px corners.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#text",
+      "value": "Hello there"
+    },
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "Square"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "11 CHARS"
+  }
+}
