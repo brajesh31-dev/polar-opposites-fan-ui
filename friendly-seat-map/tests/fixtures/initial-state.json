@@ -1,0 +1,8 @@
+{
+  "component": "friendly-seat-map",
+  "controlDefaults": {
+    "rows": {},
+    "reset": {}
+  },
+  "stateDescription": "Selected row count times three sets anonymous seat array length. Each bool marks held or open; resize truncates tail on smaller size, growing adds empty positions. Reset clears all current holds; focus restores toggled button."
+}
