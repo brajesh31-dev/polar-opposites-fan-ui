@@ -1,0 +1,29 @@
+{
+  "component": "memory-index",
+  "title": "Memory Index",
+  "description": "Add initial sample memory. Add Book club at2026-07-01, which sorts first against later initial date. Remove Book club to restore one record; count and dates remain clear.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Book club"
+    },
+    {
+      "kind": "value",
+      "selector": "#date",
+      "value": "2026-07-01"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 MEMORIES"
+  }
+}
