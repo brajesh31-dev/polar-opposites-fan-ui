@@ -1,0 +1,17 @@
+{
+  "slug": "two-tone-print",
+  "title": "Two Tone Print",
+  "category": "Play & print",
+  "description": "Create a decorative comic print gradient with adjustable colors and angle; view the generated CSS text.",
+  "package": "@brajesh31-dev/polaropposites-two-tone-print",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "two-tone-print.css",
+  "script": "two-tone-print.js",
+  "art": "assets/two-tone-print.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
