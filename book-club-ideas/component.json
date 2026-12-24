@@ -1,0 +1,17 @@
+{
+  "slug": "book-club-ideas",
+  "title": "Book Club Ideas",
+  "category": "Shared choices",
+  "description": "Create a local list of fictional book-club ideas with optional approval toggles and deletion.",
+  "package": "@brajesh31-dev/polaropposites-book-club-ideas",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "book-club-ideas.css",
+  "script": "book-club-ideas.js",
+  "art": "assets/book-club-ideas.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
