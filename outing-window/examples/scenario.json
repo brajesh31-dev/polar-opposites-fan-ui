@@ -1,0 +1,16 @@
+{
+  "component": "outing-window",
+  "title": "Outing Window",
+  "description": "Initial overlap is thirty shared minutes. Move second start to 17:00 to reach zero; touch boundaries to see zero duration. Set end earlier than start to report invalid.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#c",
+      "value": "17:00"
+    }
+  ],
+  "expected": {
+    "selector": "#overlap",
+    "text": "0 min shared"
+  }
+}
