@@ -1,0 +1,11 @@
+{
+  "component": "book-club-ideas",
+  "controlDefaults": {
+    "idea": {
+      "value": "Read a comic",
+      "maxlength": "50"
+    },
+    "add": {}
+  },
+  "stateDescription": "Local list begins empty and accepts trimmed nonempty ideas, each with independent bool approval marker. Named Like/Unmark toggles one row, Remove deletes exact item index. Summary counts marked and all ideas."
+}
