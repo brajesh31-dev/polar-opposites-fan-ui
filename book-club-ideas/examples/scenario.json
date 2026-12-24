@@ -1,0 +1,19 @@
+{
+  "component": "book-club-ideas",
+  "title": "Book Club Ideas",
+  "description": "Add default Read a comic, mark Like and read 1/1 LIKED. Unmark to 0/1, remove to 0/0. Duplicate titles are permitted and index distinguishes them; empty label contributes nothing.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "named",
+      "selector": "Like Read a comic"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/1 LIKED"
+  }
+}
