@@ -1,0 +1,16 @@
+{
+  "component": "photo-frame-proof",
+  "controlDefaults": {
+    "width": {
+      "type": "range",
+      "min": "2",
+      "max": "20",
+      "value": "8"
+    },
+    "color": {
+      "type": "color",
+      "value": "#c55361"
+    }
+  },
+  "stateDescription": "A decorative frame specimen uses CSS border width input and selected color. Summary prints exact width in pixels; changing border does not modify underlying fixed geometric picture."
+}
