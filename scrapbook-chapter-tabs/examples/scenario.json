@@ -1,0 +1,15 @@
+{
+  "component": "scrapbook-chapter-tabs",
+  "title": "Scrapbook Chapter Tabs",
+  "description": "Add default Festival to create fourth chapter and active Festival. Remove returns three; select Books, active label updates and focus follows. Add Books again rejects duplicate. Remove all gives No chapters.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#active",
+    "text": "Festival"
+  }
+}
