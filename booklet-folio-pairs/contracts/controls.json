@@ -1,0 +1,52 @@
+{
+  "component": "booklet-folio-pairs",
+  "controls": [
+    {
+      "id": "pages",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "4",
+          "label": "4 pages",
+          "selected": false
+        },
+        {
+          "value": "8",
+          "label": "8 pages",
+          "selected": true
+        },
+        {
+          "value": "12",
+          "label": "12 pages",
+          "selected": false
+        },
+        {
+          "value": "16",
+          "label": "16 pages",
+          "selected": false
+        },
+        {
+          "value": "20",
+          "label": "20 pages",
+          "selected": false
+        },
+        {
+          "value": "24",
+          "label": "24 pages",
+          "selected": false
+        },
+        {
+          "value": "28",
+          "label": "28 pages",
+          "selected": false
+        },
+        {
+          "value": "32",
+          "label": "32 pages",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
