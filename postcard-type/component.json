@@ -1,0 +1,17 @@
+{
+  "slug": "postcard-type",
+  "title": "Postcard Type",
+  "category": "Play & print",
+  "description": "Compose sample postcard typography and adjust size, alignment and sample text.",
+  "package": "@brajesh31-dev/polaropposites-postcard-type",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "postcard-type.css",
+  "script": "postcard-type.js",
+  "art": "assets/postcard-type.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
