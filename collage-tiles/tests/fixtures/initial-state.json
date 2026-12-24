@@ -1,0 +1,8 @@
+{
+  "component": "collage-tiles",
+  "controlDefaults": {
+    "color": {},
+    "clear": {}
+  },
+  "stateDescription": "Twelve local cells hold selected named color. Click always assigns selected color, not toggles. Count for each color recomputes across array; clear resets all. Focus restores selected cell."
+}
