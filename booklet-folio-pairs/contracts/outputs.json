@@ -1,0 +1,19 @@
+{
+  "component": "booklet-folio-pairs",
+  "outputs": [
+    {
+      "id": "sheets",
+      "tag": "div",
+      "attributes": {
+        "aria-label": "Symbolic booklet page pairs"
+      }
+    },
+    {
+      "id": "summary",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
