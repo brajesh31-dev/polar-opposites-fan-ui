@@ -1,0 +1,18 @@
+{
+  "slug": "paper-contrast-proof",
+  "title": "Paper Contrast Proof",
+  "category": "Play & print",
+  "description": "Compare encoded digital ink and paper RGB colors with numeric relative-luminance contrast and a text sample.",
+  "package": "@brajesh31-dev/polaropposites-paper-contrast-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "paper-contrast-proof.css",
+  "script": "paper-contrast-proof.js",
+  "art": "assets/paper-contrast-proof.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs",
+  "model": "model.js"
+}
