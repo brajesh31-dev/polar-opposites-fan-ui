@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/polaropposites-paper-contrast-proof",
+  "version": "0.1.0",
+  "description": "Compare encoded digital ink and paper RGB colors with numeric relative-luminance contrast and a text sample.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "paper-contrast-proof.css",
+    "paper-contrast-proof.js",
+    "model.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "tests/model.test.cjs",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "paper-contrast-proof"
+  }
+}
