@@ -1,0 +1,25 @@
+{
+  "component": "reading-column-balance",
+  "controls": [
+    {
+      "id": "count",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "24",
+        "value": "10"
+      }
+    },
+    {
+      "id": "columns",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "4",
+        "value": "3"
+      }
+    }
+  ]
+}
