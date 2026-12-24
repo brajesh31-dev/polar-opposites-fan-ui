@@ -1,0 +1,27 @@
+{
+  "component": "festival-timetable",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "value": "Art display",
+        "maxlength": "40"
+      }
+    },
+    {
+      "id": "time",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "15:00"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Save event"
+    }
+  ]
+}
