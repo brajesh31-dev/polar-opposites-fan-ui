@@ -1,0 +1,12 @@
+{
+  "component": "scrapbook-chapter-tabs",
+  "controlDefaults": {
+    "name": {
+      "maxlength": "30",
+      "value": "Festival"
+    },
+    "add": {},
+    "remove": {}
+  },
+  "stateDescription": "Ordered array of chapter names starts School,Books,Park and active index zero. Add trimmed unique label appends and selects; clicking existing tab selects with aria-pressed/focus. Remove deletes active and clamps index to neighboring valid record."
+}
