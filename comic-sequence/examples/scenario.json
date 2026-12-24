@@ -1,0 +1,23 @@
+{
+  "component": "comic-sequence",
+  "title": "Comic Sequence",
+  "description": "Check baseline: TRY AGAIN. Move Hello up and Read up, then Check for CORRECT. A later reorder needs Check again to recompute feedback. Reset clears verdict.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Up Hello"
+    },
+    {
+      "kind": "named",
+      "selector": "Up Read"
+    },
+    {
+      "kind": "click",
+      "selector": "#check"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "CORRECT"
+  }
+}
