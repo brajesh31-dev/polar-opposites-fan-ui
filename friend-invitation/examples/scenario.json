@@ -1,0 +1,21 @@
+{
+  "component": "friend-invitation",
+  "title": "Friend Invitation",
+  "description": "Set activity Park walk and time17:30: first line Park walk · 17:30, second retains default invitation with no pressure. Edit body freely; local export is plain text. No recipient or network exists.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#activity",
+      "value": "Park walk"
+    },
+    {
+      "kind": "value",
+      "selector": "#time",
+      "value": "17:30"
+    }
+  ],
+  "expected": {
+    "selector": "#invite",
+    "text": "Park walk · 17:30\nWould you like to join? No worries if not."
+  }
+}
