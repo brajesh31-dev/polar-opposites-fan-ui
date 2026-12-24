@@ -1,0 +1,21 @@
+{
+  "component": "club-badge-maker",
+  "title": "Club Badge Maker",
+  "description": "Select Diamond and type ART. Summary DIAMOND · ART and one polygon appears. Color change updates fill while retaining initials. Inspect read-only specimen.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "Diamond"
+    },
+    {
+      "kind": "value",
+      "selector": "#text",
+      "value": "ART"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "DIAMOND · ART"
+  }
+}
