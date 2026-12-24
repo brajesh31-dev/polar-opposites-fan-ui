@@ -1,0 +1,14 @@
+{
+  "component": "comic-bubble",
+  "controlDefaults": {
+    "text": {
+      "maxlength": "100"
+    },
+    "shape": {},
+    "ink": {
+      "type": "color",
+      "value": "#263f46"
+    }
+  },
+  "stateDescription": "Text field supplies safe text content; shape selects rounded 25px or square zero border radius; ink changes color and summary counts JavaScript string units. No image/audio generation from text."
+}
