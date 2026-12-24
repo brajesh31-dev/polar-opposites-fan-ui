@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/polaropposites-booklet-folio-pairs",
+  "version": "0.1.0",
+  "description": "Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of four.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "booklet-folio-pairs.css",
+    "booklet-folio-pairs.js",
+    "model.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "tests/model.test.cjs",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/polar-opposites-fan-ui.git",
+    "directory": "booklet-folio-pairs"
+  }
+}
