@@ -76,3 +76,7 @@ Ordered array of chapter names starts School,Books,Park and active index zero. A
 ## Strict test evidence
 
 Keep source browser fixtures, installed individual and umbrella response paths, model.js loading order, byte equality and archive allowlists independent. Do not use host source fallback. Evidence should name exact SHA, archive digest, assertions, viewport, browser/runtime version and skipped tests. No actual exported file, real communication, booking or sound playback required for this documentation audit. Source legacy checks are not new registry evidence.
+
+## Observed strict-edition CI evidence
+
+[Source contracts](https://github.com/brajesh31-dev/polar-opposites-fan-ui/actions/runs/52122899313): 29 original type declarations, 87 native edge browser cases (363 actions, 564 assertions). [Installed archives](https://github.com/brajesh31-dev/polar-opposites-fan-ui/actions/runs/52122899303): 168 native browser cases, 360 exact installed JS/CSS/model HTTP response bytes. [Pages](https://github.com/brajesh31-dev/polar-opposites-fan-ui/actions/runs/52122899314) preserved the four original models; [security audit](https://github.com/brajesh31-dev/polar-opposites-fan-ui/actions/runs/52122899284) and [CodeQL](https://github.com/brajesh31-dev/polar-opposites-fan-ui/actions/runs/52122899186) both languages passed.
