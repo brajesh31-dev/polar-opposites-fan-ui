@@ -27,4 +27,4 @@ Digital color comparison without value judgment, real relationships or communica
 
 ### Additional native edge-state boundary
 
-Both native shades map to fixed swatch colors, equality based on selected enum, not perceptual color distance. Matching does not hide either card. No real materials, purchase or export. Native labels and shade names/count text supplement color; use change event for select. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
+Both native shades map to fixed swatch colors, equality based on selected enum, not perceptual color distance. Matching does not hide either card. No real materials, purchase or export. Native labels and shade names/count text supplement color; use change event for select. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; hosted source edge verification passed at all three widths.
