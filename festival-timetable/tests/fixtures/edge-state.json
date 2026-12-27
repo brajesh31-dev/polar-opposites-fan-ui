@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "festival-timetable",
+  "sourceSha256": "9fe059043dd09a42607750f6aec25e049d7e25ea637afbd4ee90cb964770bd05",
+  "scenario": "Add trims name and requires time; existing exact-case name removed and replacement appended, duplicate exact title becomes update rather than extra event. Distinct titles may share time, no conflict validation. Display sorted by time string, Remove object identity. No actual event scheduling/reservation/reminder.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 EVENTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 EVENTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": "16:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 EVENTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#events .card:first-child strong",
+          "expected": "16:00 · Art display"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Art display"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 EVENTS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
