@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Low-pressure fictional prompts only, not real advice on persuading, contacting or profiling a person. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Four fixed benign prompt cards, Next wraps. Bookmark adds current index to Set, repeat no duplicate. Clear empties Set but current prompt unchanged; bookmark rows insertion order. No responses recorded or sent, no personal conversation or audio. Native buttons and prompt/count text; Clear is not reset of current topic. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
