@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "supply-points",
+  "sourceSha256": "80f657a738c138fd0ba597072dd7b7c1af6f508100fca7fae18b9c53845a2c57",
+  "scenario": "Integer paper/sticker counts0–20 and mock budget0–100; blank coerces 0, no explicit blank rejection. Invalid total text Check quantities returns before updating item cards/summary, leaving prior valid outputs stale. Valid arithmetic 3×paper+2×stickers compared to budget. Fictional points, not prices, finances or purchase.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "18 mock points"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "21"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "Check quantities"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "6 mock points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#budget",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 OVER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 OVER"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
