@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "photo-frame-proof",
+  "scenario": "Decorative CSS border width and color, no original image changes.",
+  "sourceSha256": "e2124397babf66f3c37a14f5c9fce72849e09d5ca4bd6c3f9c4192ae73630407",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 PX BORDER"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PX BORDER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#color",
+        "value": "#25817f"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PX BORDER"
+        },
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "#25817f"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 PX BORDER"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
