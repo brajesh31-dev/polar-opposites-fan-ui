@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "two-tone-print",
+  "scenario": "Literal CSS string including angle endpoint and equal colors.",
+  "sourceSha256": "cbd9e555b7de66d1500fefbd43e9e60633369da98932e35eef7c207582f17cba",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#code",
+      "expected": "linear-gradient(90deg, #ee988e, #7fc7bc)"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "360"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "linear-gradient(360deg, #ee988e, #7fc7bc)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#7fc7bc"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "linear-gradient(360deg, #7fc7bc, #7fc7bc)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#code",
+          "expected": "linear-gradient(0deg, #7fc7bc, #7fc7bc)"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
