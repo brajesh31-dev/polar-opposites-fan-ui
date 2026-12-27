@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "club-badge-maker",
+  "scenario": "Neutral initials and decorative geometric shape, not credential.",
+  "sourceSha256": "528d6a04663bc50e70b3658d56c03bfcf05d1ee2842a8f94dd90b6bebfe577a4",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CIRCLE · BC"
+    },
+    {
+      "kind": "count",
+      "selector": "#badge circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "ab"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CIRCLE · AB"
+        },
+        {
+          "kind": "text",
+          "selector": "#badge text",
+          "expected": "AB"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Diamond"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DIAMOND · AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#badge polygon",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Square"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SQUARE · AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#badge rect",
+          "expected": 1
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
