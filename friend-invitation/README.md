@@ -51,16 +51,20 @@ Preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availa
 npm install @brajesh31-dev/polaropposites-friend-invitation@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-Historical command is distinct from the new strict candidate. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical v0.1.0 neutral decoration remains separate from original source. Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
+Historical command is distinct from the new verified strict GitHub edition. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical v0.1.0 neutral decoration remains separate from original source. Verified strict GitHub v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual GitHub version and named prerelease verified; public npm deferred.
 
 ## New strict distribution and native edge behavior
 
-Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
+Verified strict GitHub v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual GitHub version and named prerelease verified; public npm deferred.
 
-Only after actual verified publication/visibility and authorized authentication:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/polaropposites-friend-invitation@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
 [Advanced source integration](docs/advanced-integration.md) and [edge fixture](tests/fixtures/edge-state.json) add independently reproducible checks without changing existing runtime.
+
+## Verified strict preview release download
+
+[Versioned v0.2.0 original-code archive](https://github.com/brajesh31-dev/polar-opposites-fan-ui/releases/download/friend-invitation-v0.2.0/brajesh31-dev-polaropposites-friend-invitation-0.2.0.tgz). Verify its SHA-256 against the [distribution inventory](../docs/STAGING-GITHUB.md), then install the local archive with scripts disabled. GitHub Packages authentication is separate from public release archives. Historical v0.1.0 release assets remain unchanged; its registry versions were not observed, and public npm remains deferred.
