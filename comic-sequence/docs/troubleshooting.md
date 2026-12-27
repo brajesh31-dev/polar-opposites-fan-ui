@@ -6,6 +6,6 @@ The expected independent fixture result is CORRECT; inspect `#summary` after nat
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Named Up actions identify cards and disabled boundary; captions text and status make sequence understandable. Rerender may replace focus.
+**Visual issue:** verify decode of the component WebP in the historical illustrated source and actual scroll width. The proposed exact v0.2.0 code-only artifact contains no HTML, raster art or neutral SVG; supply compatible host markup and authorized decoration separately. Do not remove labels, disabled states or focus outlines just to fit a layout. Named Up actions identify cards and disabled boundary; captions text and status make sequence understandable. Rerender may replace focus.
 
 **Local export limit:** Wholesome fictional dialogue order puzzle, not real scripts, communication or social profiling. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
