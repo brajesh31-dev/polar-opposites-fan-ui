@@ -11,3 +11,8 @@ Activity, time and message fields directly compose local text preview with newli
 **Accessibility:** Native fields, rendered text and character count; no hidden send action. Placeholder invitation remains optional and clear.
 
 **Boundary:** Wholesome fictional draft, no actual external messaging, booking, targeting or social contact. Review [source guide](../friend-invitation/README.md), [fixture](../friend-invitation/examples/scenario.json) and [actual selector contract](../friend-invitation/API.md).
+
+
+## Strict consumer context
+
+Compatible markup belongs to the host; do not place real names, student records, relationship preferences, memories, correspondence or URL/location records into fixtures. No real profiling, relationship inference, medical or service actions. Model state is local toy state; changing a two-voice preference clears symbolic approvals and cannot affect actual consent. Friend Invitation previews text only in this audit; no actual export or sending. Source controls have local page state, but embedding hosts/extensions may observe DOM. Clear/reload fictional data and avoid publishing captured input or browser traces.
