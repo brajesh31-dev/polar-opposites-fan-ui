@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "component": "two-voices-planner",
+  "sourceSha256": "8b222a3d97198838dc97ad1831d2d933d067f0405146d31714e6636f383d4488",
+  "scenario": "Two local fictional participants maintain independent preference sets. Only shared option can be chosen; changing preference or choice resets both approvals and confirmation. Approval checkbox changes clear confirmation but do not themselves snapshot. Confirm requires selected shared option and both flags; accepted Confirm snapshots. Undo restores prior preference/choice/confirmation/flags; if restored choice no longer shared draw resets it. No real consent, scheduling, reservations or communication. Named franchise runtime and fixed portrait sprite held source-only.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SHARED IDEAS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#voices .voice:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SHARED IDEAS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#voices .voice:nth-child(2) button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHARED IDEAS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#choice",
+        "value": "Bookshop"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#confirm",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#agreeA",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#confirm",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#agreeB",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#confirm",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#confirm"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CONFIRMED · Bookshop"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHARED IDEAS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#voices .voice:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#confirm",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
