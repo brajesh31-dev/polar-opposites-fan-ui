@@ -14,3 +14,10 @@ Actual practice: Set number of reading cards to 12 while columns stay three; ins
 ### Output feedback
 
 The fixture expects 4 · 4 · 4 CARDS at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Persistent native ranges and textual per-column counts with numbered slips; verify narrow widths, empty columns still shown. No actual reader records.
+
+Static review is not proof of current browser or assistive-technology behavior.
