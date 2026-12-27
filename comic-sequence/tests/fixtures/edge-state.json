@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "component": "comic-sequence",
+  "scenario": "Stale Check verdict remains after later swap; reset fixed toy order.",
+  "sourceSha256": "cf42d0688954745479479c313b90b937a5515b545622bbde698c07b517c6b033",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": ""
+    },
+    {
+      "kind": "count",
+      "selector": "#sequence .row",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sequence .row:nth-child(2) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sequence .row:nth-child(4) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CORRECT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#sequence .row:nth-child(2) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CORRECT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": ""
+        },
+        {
+          "kind": "disabled",
+          "selector": "#sequence .row:first-child button",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
