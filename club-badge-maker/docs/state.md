@@ -12,6 +12,12 @@ Select Diamond and type ART. Summary DIAMOND · ART and one polygon appears. Col
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exactly one chosen SVG shape and text. Native uppercase may expand some Unicode despite maxlength3; blank accepted, no trim. Summary shape and text. Decorative fictional badge only, not identity, official emblem, credential or validation. No export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#shape` — select ; options Circle, Square, Diamond
