@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "component": "scrapbook-chapter-tabs",
+  "scenario": "Duplicate title rejected, remove all then add neutral label; no personal data.",
+  "sourceSha256": "e7dac1a129e84e0cf075bbdb580101acaa9de83faaefb5b900706abb7d89d946",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 CHAPTERS"
+    },
+    {
+      "kind": "text",
+      "selector": "#active",
+      "expected": "School"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": " School "
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 CHAPTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 CHAPTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 CHAPTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#active",
+          "expected": "Books"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 CHAPTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#active",
+          "expected": "Park"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHAPTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#active",
+          "expected": "No chapters"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#remove",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHAPTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 CHAPTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#active",
+          "expected": "Paper note"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#remove",
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
