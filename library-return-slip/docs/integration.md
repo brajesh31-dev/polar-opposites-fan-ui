@@ -13,13 +13,13 @@ npm pack ./library-return-slip --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-polaropposites-library-return-slip-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+Preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availability and authenticated access:
 
 ```sh
 npm install @brajesh31-dev/polaropposites-library-return-slip@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Historical command is distinct from the new strict candidate. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical v0.1.0 neutral decoration remains separate from original source. Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
 
 ### Real interaction integration
 
@@ -28,3 +28,15 @@ Date parsed at UTC midnight and integer loan days 1–60 validated. Adds 8640000
 The example is a same-origin iframe loading the actual browser page. It reads local scenario JSON, dispatches native input/change or click events, and compares `#due` against 2026-08-09. Reload the panel before repeating, because controls hold local state. Its script is not an exported library function. A cross-origin host cannot inspect the component DOM; copy the folder or use the public standalone link rather than assuming a messaging API.
 
 Fictional library arithmetic, not actual loans, penalties or legal deadlines. Do not enter personal information into example records. Preserve relative asset paths and rights notices. [Component selectors](../API.md) describe public entrypoints.
+
+## New strict distribution and native edge behavior
+
+Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
+
+Only after actual verified publication/visibility and authorized authentication:
+
+```sh
+npm install @brajesh31-dev/polaropposites-library-return-slip@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Native date/number inputs and textual due/invalid output, no automatic scheduling. [Advanced source integration](advanced-integration.md) documents additional native boundaries.
