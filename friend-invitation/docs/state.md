@@ -27,3 +27,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Wholesome fictional draft, no actual external messaging, booking, targeting or social contact. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Native activity/time/message mirrored literally as activity · time newline message. Summary JS string length of message only (including spaces/code units), not all preview text. Empty fields allowed, no validation/readiness or actually sending. Export explicit local invitation.txt handler exists but fixture never invokes it. No real invitation, booking, delivery or contacts. Keep readable labels and preview; length summary is not consent or readiness. Export control means local draft only, not communication. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
