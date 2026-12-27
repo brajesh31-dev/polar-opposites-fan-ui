@@ -1,0 +1,42 @@
+name: Distribution or installed consumer issue
+description: Report a reproducible archive or consumer problem without secrets.
+title: "[Distribution]: "
+labels: []
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Source gallery
+        - Historical neutral v0.1.0
+        - Strict local candidate
+        - Verified published package
+    validations:
+      required: true
+  - type: input
+    id: identity
+    attributes:
+      label: Exact package identity, version and archive digest
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source revision and browser
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction with synthetic inputs
+      description: Include actual installed script paths, model loading order, expected/observed behavior, and relevant check results. No credentials or personal records.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Safe report
+      options:
+        - label: This report has no personal data, credentials, protected files, or private vulnerability details.
+          required: true
