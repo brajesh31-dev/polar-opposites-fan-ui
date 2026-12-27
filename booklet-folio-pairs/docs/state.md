@@ -12,6 +12,12 @@ Choose 12 pages to inspect 3 SHEETS · 12 PAGES.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exact helper model.js validates integer choice4–32 divisible by4 and returns ordered symbolic page pairs; native options give those discrete counts. It throws on unsupported inputs rather than silently correcting. Every abstract page appears once; no file export, printing, manufacturing or physical binding instructions. Browser UI uses globalThis.PolarModel.pairs in isolated document, not an importable runtime SDK.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#pages` — select ; options 4, 8, 12, 16, 20, 24, 28, 32
