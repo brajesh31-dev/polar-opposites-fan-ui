@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-contrast-proof",
+  "scenario": "Symmetry and equal colors in encoded digital model, not accessibility certification.",
+  "sourceSha256": "a2c81c4c71db7e6db47dd49dcb5cf3dfce905d2169f8e46dd505fa10546d521f",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#sample",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "#000000 on #fff5e1 · digital sample only"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#paper",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "21.00:1 CONTRAST"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "21.00:1 CONTRAST"
+        },
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "#ffffff on #000000 · digital sample only"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1.00:1 CONTRAST"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged",
+  "modelSha256": "4d56e22854713a74d48de1d83b2910dca7c34c19c30431c0fb443ff46151ab17"
+}
