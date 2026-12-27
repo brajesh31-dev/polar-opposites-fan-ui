@@ -43,10 +43,22 @@ npm pack ./supply-points --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-polaropposites-supply-points-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+Preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availability and authenticated access:
 
 ```sh
 npm install @brajesh31-dev/polaropposites-supply-points@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Historical command is distinct from the new strict candidate. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical v0.1.0 neutral decoration remains separate from original source. Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
+
+## New strict distribution and native edge behavior
+
+Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
+
+Only after actual verified publication/visibility and authorized authentication:
+
+```sh
+npm install @brajesh31-dev/polaropposites-supply-points@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Advanced source integration](docs/advanced-integration.md) and [edge fixture](tests/fixtures/edge-state.json) add independently reproducible checks without changing existing runtime.
