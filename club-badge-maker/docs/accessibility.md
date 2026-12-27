@@ -15,3 +15,10 @@ Actual practice: Select Diamond and type ART. Summary DIAMOND · ART and one pol
 ### Output feedback
 
 The fixture expects DIAMOND · ART at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Native shape/color/text inputs, labeled decorative SVG and summary. Keep text contrast and accessible native labels; no identity or endorsement.
+
+Static review is not proof of current browser or assistive-technology behavior.
