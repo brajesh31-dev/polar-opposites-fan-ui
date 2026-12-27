@@ -24,3 +24,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Decorative digital scrapbook only, no real images, official logo or personal data. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Twelve decorative sticker cells, every click snapshots including same-value write or Erase empty. Selected motif/Erase sets cell only. Undo restores previous snapshot, disabled empty. No official stickers, exported art or physical production. Generated named buttons include cell and motif/blank, click redraw restores focus. Text count independent icon. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
