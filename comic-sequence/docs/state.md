@@ -12,6 +12,12 @@ Check baseline: TRY AGAIN. Move Hello up and Read up, then Check for CORRECT. A 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Up moves one row by adjacent swap, first-row Up disabled. Check writes CORRECT/TRY AGAIN from exact fixed goal; later moves redraw rows but do not refresh verdict, so previous result may be stale. Reset fixed sample and blank summary. No actual narrative generation or sending/recording.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#check` — button ; declared attributes {}
