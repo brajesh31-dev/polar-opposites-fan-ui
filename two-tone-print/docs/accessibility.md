@@ -15,3 +15,10 @@ Actual practice: Set angle180, first #112233, leaving second #7fc7bc: generated 
 ### Output feedback
 
 The fixture expects linear-gradient(180deg, #112233, #7fc7bc) at `#code`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Native range/color controls persist, literal CSS readout conveys choices independently of gradient. #summary unmodified. No actual image generation.
+
+Static review is not proof of current browser or assistive-technology behavior.
