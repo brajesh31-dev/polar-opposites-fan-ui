@@ -1,6 +1,6 @@
 # Performance and local verification limits
 
-The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Artwork and neutral placeholder paths must remain correct.
+The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Source art and historical neutral placeholder paths remain separate. Strict installed consumers supply their own cleared presentation and exact JS/CSS/model load order; measure that context independently.
 
 ## Two Voices Planner
 
