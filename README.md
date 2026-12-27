@@ -15,6 +15,8 @@ The underlying anime property and character names remain with their rights holde
 - [Explore the school scrapbook](#explore-the-school-scrapbook)
 - [Run locally and integrate](#run-locally-and-integrate)
 - [Component catalog](#component-catalog)
+- [Native worked recipes](#native-worked-recipes)
+- [Strict package inventory](docs/PACKAGES.md)
 - [Architecture and verification](#architecture-and-verification)
 - [Accessibility and design](#accessibility-and-design)
 - [Security and release boundaries](#security-and-release-boundaries)
@@ -24,7 +26,7 @@ The underlying anime property and character names remain with their rights holde
 
 ![Original illustrated shared-choices scene](two-voices-planner/assets/two-voices-planner.webp)
 
-Begin with **Two Voices Planner**, a local fictional learning exercise about independent preferences. Activate Suzuki prefers Bookshop and see zero shared ideas. Independently activate Tani prefers Bookshop and see one shared idea. Choose Bookshop; the program enables Confirm only after two explicit separate native approvals. Changing either preference or selected idea clears approvals, and undo returns the prior working state. This does not represent any real person's permission, does not send messages and makes no relationship inference. Compare Outing Window for exact interval intersection, Stationery Match for same/different colors without judging tastes, and Comic Sequence for ordinary ordered cards. The illustrated school scrapbook is wholesome, fully clothed and artificial.
+Begin with **Two Voices Planner**, a local fictional learning exercise about independent preferences. Activate first fictional participant’s Bookshop option and see zero shared ideas. Independently activate Tani prefers Bookshop and see one shared idea. Choose Bookshop; the program enables Confirm only after two explicit separate native approvals. Changing either preference or selected idea clears approvals, and undo returns the prior working state. This does not represent any real person's permission, does not send messages and makes no relationship inference. Compare Outing Window for exact interval intersection, Stationery Match for same/different colors without judging tastes, and Comic Sequence for ordinary ordered cards. The illustrated school scrapbook is wholesome, fully clothed and artificial.
 
 Four categories group independent interactions. The gallery supports native category buttons, search text, counts and a same-origin embedded preview. Select a card's Try chapter action to load its real standalone page, or open the standalone link in a separate browser. Every page can be used independently. No cross-component record store or account is required.
 
@@ -42,20 +44,15 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open http://127.0.0.1:8080/ and select a chapter. Standalone component HTML can also be opened from disk. Fixture-backed examples need same-origin HTTP to load the local scenario JSON. Press Run sample when Ready appears; it applies native events into the actual component iframe and checks the specified live model. Reload panel before repeating. Each independent component provides a local operating guide, state contract, keyboard review, integration directions, design token inventory, QA check, API selector documentation and troubleshooting case.
 
-Illustrated source packages are private npm manifests to avoid accidental registry publication. Pack and install a local archive using:
+The original illustrated manifests remain private. The historical [v0.1.0 release](https://github.com/brajesh31-dev/polar-opposites-fan-ui/releases/tag/v0.1.0) contains 32 explicit assets, including archives and integrity inventories; historical neutral HTML/SVG distribution remains preserved and is not the new edition.
 
-```sh
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-polar-opposites-fan-ui-0.1.0.tgz --ignore-scripts
-```
+Proposed **strict v0.2.0** uses exact eligible original JavaScript/CSS (including separate original model.js for four paper studies) and existing reviewed generic type-only declarations, approved code-focused documents, license and necessary metadata. No HTML, original fan images, neutral replacement artwork, examples, new declarations, media or audio. Exactly 28 eligible controls plus umbrella, 29 candidate identities × three authorized destination/scope forms = 87 offline archive variants, conditional upon build and verification. Owner package searches returned no existing package names; historical release assets do not establish registry publication. Two Voices Planner remains fully available in the source gallery but is held from new packaging for fixed WebP in CSS and named runtime data. The illustration and source files stay unchanged; never modify runtime merely to force inclusion.
 
-For original-software distribution, a separately staged candidate substitutes neutral SVG decoration for fan WebP, retains underlying IP exclusions, and validates exact archives offline. Once an authorized maintainer actually publishes the corresponding code-only version to GitHub Packages and you authenticate for that registry:
+For an actual verified local strict archive, use a separate consumer:
 
-```sh
-npm install @brajesh31-dev/polar-opposites-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-This is a conditional command, not a claim of publication. Each component below has an independent package name and exact local install directions in its guide. No public npm registry publication is instructed.
+Strict packages require compatible labeled markup in an isolated document; they do not ship source pages or illustrations. For four paper studies, load original model.js before the corresponding DOM adapter and isolate each document because they use the same browser model global. [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release process](docs/RELEASE.md) describe verification and naming. Personal and organization npm forms remain offline preparation only; no staging or new registry availability is claimed.
 
 ## Component catalog
 
@@ -67,11 +64,11 @@ Each entry below links the illustration, actual standalone implementation, sourc
 
 <img src="two-voices-planner/assets/two-voices-planner.webp" width="225" alt="Original unofficial Two Voices Planner school scrapbook scene">
 
-Two fictional participants independently opt into outing ideas. Compare overlap, confirm only shared choices with both explicit approvals and undo. Two distinct fictional preference arrays hold optional ideas. Intersection alone populates a local choice selector; selecting any idea or changing either preference clears both approvals and confirmation. Both independently controlled checkboxes must be checked before confirming shared idea. History snapshots preferences, selected idea and approvals on relevant operations; undo restores prior model state, not real consent. Activate Suzuki prefers Bookshop: zero shared. Activate Tani prefers Bookshop: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals. Expected representative result: **CONFIRMED · Bookshop**. Wholesome invented independent-choice teaching exercise, not a real relationship assessment, communication, permission or consent mechanism.
+Two fictional participants independently opt into outing ideas. Compare overlap, confirm only shared choices with both explicit approvals and undo. Two distinct fictional preference arrays hold optional ideas. Intersection alone populates a local choice selector; selecting any idea or changing either preference clears both approvals and confirmation. Both independently controlled checkboxes must be checked before confirming shared idea. History snapshots preferences, selected idea and approvals on relevant operations; undo restores prior model state, not real consent. Activate first fictional participant’s Bookshop option: zero shared. Activate second fictional participant’s Bookshop option: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals. Expected representative result: **CONFIRMED · Bookshop**. Wholesome invented independent-choice teaching exercise, not a real relationship assessment, communication, permission or consent mechanism.
 
 [Standalone](two-voices-planner/index.html) · [Complete guide](two-voices-planner/README.md) · [Example](two-voices-planner/examples/index.html) · [API](two-voices-planner/API.md)
 
-`npm install @brajesh31-dev/polaropposites-two-voices-planner@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Strict v0.2.0: source-only hold (historic v0.1.0 release preserved).
 
 #### Outing Window
 
@@ -81,7 +78,7 @@ Compare two fictional after-school availability windows and show exact shared ti
 
 [Standalone](outing-window/index.html) · [Complete guide](outing-window/README.md) · [Example](outing-window/examples/index.html) · [API](outing-window/API.md)
 
-`npm install @brajesh31-dev/polaropposites-outing-window@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-outing-window@0.2.0` (not a new availability claim).
 
 #### Stationery Match
 
@@ -91,7 +88,7 @@ Compare independently selected paper colors and display the combined pair withou
 
 [Standalone](stationery-match/index.html) · [Complete guide](stationery-match/README.md) · [Example](stationery-match/examples/index.html) · [API](stationery-match/API.md)
 
-`npm install @brajesh31-dev/polaropposites-stationery-match@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-stationery-match@0.2.0` (not a new availability claim).
 
 #### Book Club Ideas
 
@@ -101,7 +98,7 @@ Create a local list of fictional book-club ideas with optional approval toggles 
 
 [Standalone](book-club-ideas/index.html) · [Complete guide](book-club-ideas/README.md) · [Example](book-club-ideas/examples/index.html) · [API](book-club-ideas/API.md)
 
-`npm install @brajesh31-dev/polaropposites-book-club-ideas@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-book-club-ideas@0.2.0` (not a new availability claim).
 
 #### Snack Split
 
@@ -111,7 +108,7 @@ Calculate equal fictional snack portions for a group plus remaining pieces; no d
 
 [Standalone](snack-split/index.html) · [Complete guide](snack-split/README.md) · [Example](snack-split/examples/index.html) · [API](snack-split/API.md)
 
-`npm install @brajesh31-dev/polaropposites-snack-split@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-snack-split@0.2.0` (not a new availability claim).
 
 #### Talk Topic Deck
 
@@ -121,7 +118,7 @@ Choose, skip or bookmark low-pressure fictional conversation prompts; no prefere
 
 [Standalone](talk-topic-deck/index.html) · [Complete guide](talk-topic-deck/README.md) · [Example](talk-topic-deck/examples/index.html) · [API](talk-topic-deck/API.md)
 
-`npm install @brajesh31-dev/polaropposites-talk-topic-deck@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-talk-topic-deck@0.2.0` (not a new availability claim).
 
 #### Friend Invitation
 
@@ -132,7 +129,7 @@ Would you like to join? No worries if not.**. Wholesome fictional draft, no actu
 
 [Standalone](friend-invitation/index.html) · [Complete guide](friend-invitation/README.md) · [Example](friend-invitation/examples/index.html) · [API](friend-invitation/API.md)
 
-`npm install @brajesh31-dev/polaropposites-friend-invitation@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-friend-invitation@0.2.0` (not a new availability claim).
 
 ### School day
 
@@ -144,7 +141,7 @@ Add fictional school festival events and display them chronologically; remove or
 
 [Standalone](festival-timetable/index.html) · [Complete guide](festival-timetable/README.md) · [Example](festival-timetable/examples/index.html) · [API](festival-timetable/API.md)
 
-`npm install @brajesh31-dev/polaropposites-festival-timetable@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-festival-timetable@0.2.0` (not a new availability claim).
 
 #### Study Session Mix
 
@@ -154,7 +151,7 @@ Allocate sample study-session minutes across three subjects and show remaining o
 
 [Standalone](study-session-mix/index.html) · [Complete guide](study-session-mix/README.md) · [Example](study-session-mix/examples/index.html) · [API](study-session-mix/API.md)
 
-`npm install @brajesh31-dev/polaropposites-study-session-mix@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-study-session-mix@0.2.0` (not a new availability claim).
 
 #### Stationery Checklist
 
@@ -164,7 +161,7 @@ Tick, add and clear sample school stationery checklist entries, with live comple
 
 [Standalone](stationery-checklist/index.html) · [Complete guide](stationery-checklist/README.md) · [Example](stationery-checklist/examples/index.html) · [API](stationery-checklist/API.md)
 
-`npm install @brajesh31-dev/polaropposites-stationery-checklist@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-stationery-checklist@0.2.0` (not a new availability claim).
 
 #### Supply Points
 
@@ -174,7 +171,7 @@ Calculate fictional shared craft supply points with quantity limits and a budget
 
 [Standalone](supply-points/index.html) · [Complete guide](supply-points/README.md) · [Example](supply-points/examples/index.html) · [API](supply-points/API.md)
 
-`npm install @brajesh31-dev/polaropposites-supply-points@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-supply-points@0.2.0` (not a new availability claim).
 
 #### Friendly Seat Map
 
@@ -184,7 +181,7 @@ Toggle fictional event seat availability without collecting names or personal da
 
 [Standalone](friendly-seat-map/index.html) · [Complete guide](friendly-seat-map/README.md) · [Example](friendly-seat-map/examples/index.html) · [API](friendly-seat-map/API.md)
 
-`npm install @brajesh31-dev/polaropposites-friendly-seat-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-friendly-seat-map@0.2.0` (not a new availability claim).
 
 #### Library Return Slip
 
@@ -194,7 +191,7 @@ Calculate a fictional library return date from a selected starting date and samp
 
 [Standalone](library-return-slip/index.html) · [Complete guide](library-return-slip/README.md) · [Example](library-return-slip/examples/index.html) · [API](library-return-slip/API.md)
 
-`npm install @brajesh31-dev/polaropposites-library-return-slip@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-library-return-slip@0.2.0` (not a new availability claim).
 
 ### Comic scrapbook
 
@@ -206,7 +203,7 @@ Stamp decorative comic stickers onto album cells, erase or undo. Twelve empty ce
 
 [Standalone](sticker-album/index.html) · [Complete guide](sticker-album/README.md) · [Example](sticker-album/examples/index.html) · [API](sticker-album/API.md)
 
-`npm install @brajesh31-dev/polaropposites-sticker-album@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-sticker-album@0.2.0` (not a new availability claim).
 
 #### Scrapbook Margin
 
@@ -216,7 +213,7 @@ Preview actual printed scrapbook page margins with adjustable horizontal and ver
 
 [Standalone](scrapbook-margin/index.html) · [Complete guide](scrapbook-margin/README.md) · [Example](scrapbook-margin/examples/index.html) · [API](scrapbook-margin/API.md)
 
-`npm install @brajesh31-dev/polaropposites-scrapbook-margin@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-margin@0.2.0` (not a new availability claim).
 
 #### Comic Bubble
 
@@ -226,7 +223,7 @@ Compose an original fictional comic speech bubble, change rounded or square shap
 
 [Standalone](comic-bubble/index.html) · [Complete guide](comic-bubble/README.md) · [Example](comic-bubble/examples/index.html) · [API](comic-bubble/API.md)
 
-`npm install @brajesh31-dev/polaropposites-comic-bubble@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-comic-bubble@0.2.0` (not a new availability claim).
 
 #### Collage Tiles
 
@@ -236,7 +233,7 @@ Arrange colorful comic collage tiles on a small grid, count colors and clear. Tw
 
 [Standalone](collage-tiles/index.html) · [Complete guide](collage-tiles/README.md) · [Example](collage-tiles/examples/index.html) · [API](collage-tiles/API.md)
 
-`npm install @brajesh31-dev/polaropposites-collage-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-collage-tiles@0.2.0` (not a new availability claim).
 
 #### Photo Frame Proof
 
@@ -246,7 +243,7 @@ Preview a fictional geometric scrapbook photo frame with adjustable border width
 
 [Standalone](photo-frame-proof/index.html) · [Complete guide](photo-frame-proof/README.md) · [Example](photo-frame-proof/examples/index.html) · [API](photo-frame-proof/API.md)
 
-`npm install @brajesh31-dev/polaropposites-photo-frame-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-photo-frame-proof@0.2.0` (not a new availability claim).
 
 #### Memory Index
 
@@ -256,7 +253,7 @@ Add fictional scrapbook memories with dates, sort chronologically, and remove en
 
 [Standalone](memory-index/index.html) · [Complete guide](memory-index/README.md) · [Example](memory-index/examples/index.html) · [API](memory-index/API.md)
 
-`npm install @brajesh31-dev/polaropposites-memory-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-memory-index@0.2.0` (not a new availability claim).
 
 ### Play & print
 
@@ -268,7 +265,7 @@ Match four pairs of abstract comic sticker motifs in a keyboard-operable memory 
 
 [Standalone](friend-card-pairs/index.html) · [Complete guide](friend-card-pairs/README.md) · [Example](friend-card-pairs/examples/index.html) · [API](friend-card-pairs/API.md)
 
-`npm install @brajesh31-dev/polaropposites-friend-card-pairs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-friend-card-pairs@0.2.0` (not a new availability claim).
 
 #### Comic Sequence
 
@@ -278,7 +275,7 @@ Reorder four harmless sample comic caption cards and check sequence. Four initia
 
 [Standalone](comic-sequence/index.html) · [Complete guide](comic-sequence/README.md) · [Example](comic-sequence/examples/index.html) · [API](comic-sequence/API.md)
 
-`npm install @brajesh31-dev/polaropposites-comic-sequence@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-comic-sequence@0.2.0` (not a new availability claim).
 
 #### Postcard Type
 
@@ -288,7 +285,7 @@ Compose sample postcard typography and adjust size, alignment and sample text. T
 
 [Standalone](postcard-type/index.html) · [Complete guide](postcard-type/README.md) · [Example](postcard-type/examples/index.html) · [API](postcard-type/API.md)
 
-`npm install @brajesh31-dev/polaropposites-postcard-type@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-postcard-type@0.2.0` (not a new availability claim).
 
 #### Two Tone Print
 
@@ -298,7 +295,7 @@ Create a decorative comic print gradient with adjustable colors and angle; view 
 
 [Standalone](two-tone-print/index.html) · [Complete guide](two-tone-print/README.md) · [Example](two-tone-print/examples/index.html) · [API](two-tone-print/API.md)
 
-`npm install @brajesh31-dev/polaropposites-two-tone-print@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-two-tone-print@0.2.0` (not a new availability claim).
 
 #### Club Badge Maker
 
@@ -308,7 +305,7 @@ Design a fictional club badge using sample initials, abstract geometry and a col
 
 [Standalone](club-badge-maker/index.html) · [Complete guide](club-badge-maker/README.md) · [Example](club-badge-maker/examples/index.html) · [API](club-badge-maker/API.md)
 
-`npm install @brajesh31-dev/polaropposites-club-badge-maker@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-club-badge-maker@0.2.0` (not a new availability claim).
 
 #### Scrapbook Chapter Tabs
 
@@ -318,11 +315,11 @@ Manage ordered local chapter tabs with adding, active selection and individual r
 
 [Standalone](scrapbook-chapter-tabs/index.html) · [Complete guide](scrapbook-chapter-tabs/README.md) · [Example](scrapbook-chapter-tabs/examples/index.html) · [API](scrapbook-chapter-tabs/API.md)
 
-`npm install @brajesh31-dev/polaropposites-scrapbook-chapter-tabs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
+Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-chapter-tabs@0.2.0` (not a new availability claim).
 
 ### Newly added paper studies
 
-Four original paper-and-library studies extend the previous twenty-five controls, whose premium baseline is now verified live, without changing their original runtime or artwork. The local 29-control candidate includes the verified SVG MIME correction and declares/publishes each new pure model as part of its Pages artifact. All new artwork is original generated, wholesome fictional adult college-club art; the expanded source and native models are verified locally, while newly expanded browser/package/hosted checks remain pending.
+Four original paper-and-library studies extend the previous twenty-five controls, whose premium baseline is now verified live, without changing their original runtime or artwork. The earlier 29-control expansion recorded an SVG MIME correction and model entries in its Pages artifact. The original generated art, source and recorded historical verification remain preserved. New strict archive/browser/hosted verification is distinct from any earlier evidence.
 
 #### Booklet Folio Pairs
 
@@ -332,7 +329,7 @@ Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of f
 
 [Standalone](booklet-folio-pairs/index.html) · [Complete guide](booklet-folio-pairs/README.md) · [Example](booklet-folio-pairs/examples/index.html) · [API](booklet-folio-pairs/API.md)
 
-Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-booklet-folio-pairs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+Proposed strict candidate: `@brajesh31-dev/polaropposites-booklet-folio-pairs@0.2.0` (not a new availability claim).
 
 #### Reading Column Balance
 
@@ -342,7 +339,7 @@ Allocate numbered fictional reading-card slips across one to four columns, prese
 
 [Standalone](reading-column-balance/index.html) · [Complete guide](reading-column-balance/README.md) · [Example](reading-column-balance/examples/index.html) · [API](reading-column-balance/API.md)
 
-Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-reading-column-balance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+Proposed strict candidate: `@brajesh31-dev/polaropposites-reading-column-balance@0.2.0` (not a new availability claim).
 
 #### Scrapbook Revision Proof
 
@@ -352,7 +349,7 @@ Compare two fictional school scrapbooking headings by a longest common word subs
 
 [Standalone](scrapbook-revision-proof/index.html) · [Complete guide](scrapbook-revision-proof/README.md) · [Example](scrapbook-revision-proof/examples/index.html) · [API](scrapbook-revision-proof/API.md)
 
-Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-scrapbook-revision-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-revision-proof@0.2.0` (not a new availability claim).
 
 #### Paper Contrast Proof
 
@@ -362,7 +359,43 @@ Compare encoded digital ink and paper RGB colors with numeric relative-luminance
 
 [Standalone](paper-contrast-proof/index.html) · [Complete guide](paper-contrast-proof/README.md) · [Example](paper-contrast-proof/examples/index.html) · [API](paper-contrast-proof/API.md)
 
-Conditional future code-only install after actual authorized publication: `npm install @brajesh31-dev/polaropposites-paper-contrast-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`.
+Proposed strict candidate: `@brajesh31-dev/polaropposites-paper-contrast-proof@0.2.0` (not a new availability claim).
+
+## Native worked recipes
+
+These 29 synthetic source-grounded cases describe expected behaviors from existing fixture JSON and implementation, not newly observed browser passes. No outputs are sent, booked or downloaded here; all inputs are fictional.
+
+| Control | Try | Expected | Edge and integration |
+|---|---|---|---|
+| [Two Voices Planner](two-voices-planner/index.html) | Choose Bookshop in both independent preference sets, select shared idea and explicitly check both model approvals, then Confirm | CONFIRMED · Bookshop | Two independent toggle arrays; one overlap alone does not enable Confirm. Changing either preference or selected choice clears both checks. Undo restores an earlier model, never real permission. Held fixed CSS WebP and named JS. |
+| [Outing Window](outing-window/index.html) | Move second start to 17:00 | 0 min shared | Adjacent equal endpoints have zero shared duration; reversed end/start invalid. No real event coordination or booking. |
+| [Stationery Match](stationery-match/index.html) | Select Coral for second color | SAME SHADE | Compare equality of the two selected values, not a similarity ranking or participant preference inference. |
+| [Book Club Ideas](book-club-ideas/index.html) | Add default Read a comic, mark Like and read 1/1 LIKED | 1/1 LIKED | Duplicate titles permitted; remove by row index, not matching label. Blank trimmed labels ignored. Focus may be replaced by redraw. |
+| [Snack Split](snack-split/index.html) | Enter 23 pieces and five friends for four each and three left | 3 left over | Integer quotient and remainder only; fictional arithmetic, not actual food portions or dietary guidance. |
+| [Talk Topic Deck](talk-topic-deck/index.html) | Save, Next, Save | 2 BOOKMARKS | Save idempotently by prompt index; Clear empties bookmarks and leaves current prompt. Four Next actions cycle back. |
+| [Friend Invitation](friend-invitation/index.html) | Set activity Park walk and time 17:30 | Park walk · 17:30 / Would you like to join? No worries if not. | Text-only preview joins activity and time plus message. No actual file export, delivery or booking needed; never send. |
+| [Festival Timetable](festival-timetable/index.html) | Add initial event, then add synthetic Paper club at 13:00 | 2 EVENTS | Adding same exact title updates its time; chronological projection and removal preserve local state. Music, if present in historical fixtures, is only a text label; no sound. |
+| [Study Session Mix](study-session-mix/index.html) | Set Math slider to 75 | 30 MIN OVER | Over-cap values remain valid and report OVER, not rejected or automatically redistributed. Fictional arithmetic, not personalized advice. |
+| [Stationery Checklist](stationery-checklist/index.html) | Check Pencil, add default fourth item: 1/4 READY | 1/4 READY | Reset clears completion but retains added labels. Add redraws checkbox list; native Space toggles. |
+| [Supply Points](supply-points/index.html) | Set paper quantity to ten | 6 OVER | Paper points (3 per unit) and sticker points (2 per unit) fictional; invalid inputs must not claim calculated totals. |
+| [Friendly Seat Map](friendly-seat-map/index.html) | Hold Seat 1 then select three rows | 8 OPEN | Native seat button toggles held/open; shrinking discards tail beyond new capacity. No actual reservations or people. |
+| [Library Return Slip](library-return-slip/index.html) | Set loan duration to 30 days on initial synthetic date | 2026-08-09 | Date arithmetic uses UTC midnight and validates integer 1–60 days. Synthetic record only, not legal deadlines or actual library data. |
+| [Sticker Album](sticker-album/index.html) | Activate Sticker cell1 blank with default sticker for one sticker | 1 STICKERS | Painting and erasing are separate operations; Undo restores prior cell snapshot, no personal images. |
+| [Scrapbook Margin](scrapbook-margin/index.html) | Set horizontal25 and vertical30 for 25 × 30 PX and padding 30px 25px | 25 × 30 PX | Independent horizontal/vertical padding values map to CSS; verify wrapping and overflow separately. |
+| [Comic Bubble](comic-bubble/index.html) | Type Hello there (eleven chars) and choose Square | 11 CHARS | Text uses safe textContent and JavaScript string units, not Unicode grapheme count. Color/shape independent. |
+| [Collage Tiles](collage-tiles/index.html) | Paint Tile1 blank with Coral, choose Teal and paint Tile2 blank | Coral: 1 / Teal: 1 / Orange: 0 | Color always overwrites cell, not a toggle; recount all colors, Clear empties grid and focus follows cell. |
+| [Photo Frame Proof](photo-frame-proof/index.html) | Set border fifteen for 15 PX BORDER and CSS width 15px | 15 PX BORDER | CSS border width and color independent; px is digital preview, not physical print scale. |
+| [Memory Index](memory-index/index.html) | Add initial sample, then Book club at 2026-07-01 | 2 MEMORIES | Display date sort and remove exact object; duplicate titles allowed. Synthetic record only, no actual private diary. |
+| [Friend Card Pairs](friend-card-pairs/index.html) | Reveal Card1 and Card6 to match stars, one of four | 1/4 MATCHED | Matched/revealed cards disabled; mismatch requires Hide. Reset restores zero matched; no gambling. |
+| [Comic Sequence](comic-sequence/index.html) | Move Hello up once and Read up once, then Check | CORRECT | Up-only neighbor movement, first item disabled. Check explicitly recomputes verdict; Reset clears. |
+| [Postcard Type](postcard-type/index.html) | Choose size30 and center, obtaining 30 PX · CENTER; change card text to harmless note and inspect wrapping at narrow size | 30 PX · CENTER | Separate font size and alignment, visible text specimen; no actual postcard delivery. |
+| [Two Tone Print](two-tone-print/index.html) | Set angle180, first #112233, leaving second #7fc7bc: generated CSS linear-gradient(180deg, #112233, #7fc7bc) | linear-gradient(180deg, #112233, #7fc7bc) | Rotation and both RGB values independent; CSS gradient text, not physical print instructions. |
+| [Club Badge Maker](club-badge-maker/index.html) | Select Diamond and type ART | DIAMOND · ART | Decorative SVG polygon, letters and fill. No credential, trademark imitation or actual export. |
+| [Scrapbook Chapter Tabs](scrapbook-chapter-tabs/index.html) | Add default Festival to create fourth chapter and active Festival | Festival | Unique trimmed chapter labels, remove active and clamp index. Empty model reports No chapters; no web navigation. |
+| [Booklet Folio Pairs](booklet-folio-pairs/index.html) | Choose 12 pages to inspect 3 SHEETS · 12 PAGES. | 3 SHEETS · 12 PAGES | Model accepts multiples of four from 4–32, unique symbolic page numbers. Load original model.js before adapter; no print manufacturing. |
+| [Reading Column Balance](reading-column-balance/index.html) | Set number of reading cards to 12 while columns stay three; inspect 4 · 4 · 4 CARDS. | 4 · 4 · 4 CARDS | Quotient/remainder distributes identities by column; counts differ by at most one. Load original model.js first; no actual reading records. |
+| [Scrapbook Revision Proof](scrapbook-revision-proof/index.html) | Replace revised heading with the original Paper club reading day to inspect 0 ADDED · 0 REMOVED · 4 KEPT. | 0 ADDED · 0 REMOVED · 4 KEPT | Word-level longest common subsequence, counts added/removed/kept and text labels. Load original model.js first; no personal/copyrighted text. |
+| [Paper Contrast Proof](paper-contrast-proof/index.html) | Set ink black and paper white, then inspect 21.00:1 CONTRAST. | 21.00:1 CONTRAST | Encoded RGB conversion, symmetric numeric relative-luminance ratio. Load original model.js first; ratio alone not accessibility certification. |
 
 ## Architecture and verification
 
@@ -372,6 +405,17 @@ For integration, retain relative paths and use a separate iframe:
 
 ```html
 <iframe src="two-voices-planner/index.html" title="Two Voices Planner demonstration"></iframe>
+```
+
+```mermaid
+flowchart TD
+  G[Gallery search and category] --> F[Independent iframe]
+  F --> D[Native labels and inputs]
+  D --> M[Local model and validation]
+  M --> R[Text, CSS and SVG projection]
+  M --> H[History where present]
+  C[Consumer supplied markup] --> D
+  P[Four paper study model.js] --> M
 ```
 
 The gallery adjusts its actual preview height. An embedded instance is independent of other component documents. Do not inject multiple standalone scripts into one host DOM, because the IDs in each panel are intentionally local.
@@ -388,10 +432,10 @@ npm run test:security
 npm run test:browser
 npm run test:examples
 npm run test:pack
-node tools/stage-code-packages.cjs dist/code-only
+# Historical neutral archive stage is separate; see docs/PACKAGES.md
 ```
 
-The expanded browser suite is configured to verify 29 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite is configured to check each of 29 real iframes at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. The expanded candidate has not executed the browser, npm, registry, advisory or package steps; actual full QA remains pending. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The expanded browser suite is configured to verify 29 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite is configured to check each of 29 real iframes at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. Historical neutral edition verification remains separate. Strict v0.2.0 source, isolated installed archive runtime and exact Pages artifact need their own evidence; no new browser, advisory or registry result is asserted by this documentation. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -399,11 +443,11 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 ## Security and release boundaries
 
-All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real navigation information or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and neutral archive boundary.
+All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real navigation information or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and strict no-art/HTML archive boundary.
 
 The development-only browser runtime is integrity-locked; an advisory audit must be run against current data before release. No current audit result is claimed by local documentation. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+Historical Pages evidence remains separate from source and strict installed/archive/browser verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
 
 ## Developer documentation
 
