@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional local supply list, not actual inventory or tracking personal information. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Initial three items incomplete; Add trimmed title, duplicates permitted, fields retained. Checkbox toggles record and updates progress/summary without reconstructing list on toggle. Reset clears completion flags but retains added items. No purchase, inventory or actual school records. Generated labelled checkboxes keep focus on ordinary toggles because update only changes meter/text; Add/Reset redraw. Duplicate text requires row context. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
