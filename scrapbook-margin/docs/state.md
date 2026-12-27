@@ -28,4 +28,4 @@ Toy page spacing, not actual printing manufacture or production measurements. Th
 
 ### Additional native edge-state boundary
 
-Horizontal/vertical ranges independently set CSS padding shorthand vertical first horizontal second. Summary displays horizontal × vertical in px; zero allowed. No real print dimensions, layout export or manufacturing. Native range labels and numeric text; verify actual CSS side mapping, not relying on decorative spacing alone. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
+Horizontal/vertical ranges independently set CSS padding shorthand vertical first horizontal second. Summary displays horizontal × vertical in px; zero allowed. No real print dimensions, layout export or manufacturing. Native range labels and numeric text; verify actual CSS side mapping, not relying on decorative spacing alone. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; hosted source edge verification passed at all three widths.
