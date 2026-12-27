@@ -15,3 +15,10 @@ Actual practice: Add default Festival to create fourth chapter and active Festiv
 ### Output feedback
 
 The fixture expects Festival at `#active`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Choice buttons labeled by chapter and aria-pressed, not ARIA tabs. Clicking existing chapter explicitly refocuses replacement, Add/Remove redraw without per-button focus restoration. Remove disabled empty.
+
+Static review is not proof of current browser or assistive-technology behavior.
