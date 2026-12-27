@@ -24,3 +24,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional library arithmetic, not actual loans, penalties or legal deadlines. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+UTC midnight start + integer 1–60 days; blank date/invalid days shows Check date and days, no persistent loan record. Fictional date math only, not actual library due notice, reminder or booking. Native date/number inputs and textual due/invalid output, no automatic scheduling. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
