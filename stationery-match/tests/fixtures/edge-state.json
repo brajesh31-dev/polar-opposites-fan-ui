@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "stationery-match",
+  "sourceSha256": "525d6cadc8315763a0bb85f96faad60d5f49406a9bbbfcf6e7ad0f911107cd96",
+  "scenario": "Both native shades map to fixed swatch colors, equality based on selected enum, not perceptual color distance. Matching does not hide either card. No real materials, purchase or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "TWO SHADES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#b",
+        "value": "Coral"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SAME SHADE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#a",
+        "value": "Orange"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TWO SHADES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#b",
+        "value": "Orange"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SAME SHADE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
