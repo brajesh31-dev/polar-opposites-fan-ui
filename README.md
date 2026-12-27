@@ -46,13 +46,13 @@ Open http://127.0.0.1:8080/ and select a chapter. Standalone component HTML can 
 
 The original illustrated manifests remain private. The historical [v0.1.0 release](https://github.com/brajesh31-dev/polar-opposites-fan-ui/releases/tag/v0.1.0) contains 32 explicit assets, including archives and integrity inventories; historical neutral HTML/SVG distribution remains preserved and is not the new edition.
 
-Proposed **strict v0.2.0** uses exact eligible original JavaScript/CSS (including separate original model.js for four paper studies) and existing reviewed generic type-only declarations, approved code-focused documents, license and necessary metadata. No HTML, original fan images, neutral replacement artwork, examples, new declarations, media or audio. Exactly 28 eligible controls plus umbrella, 29 candidate identities × three authorized destination/scope forms = 87 offline archive variants, conditional upon build and verification. Owner package searches returned no existing package names; historical release assets do not establish registry publication. Two Voices Planner remains fully available in the source gallery but is held from new packaging for fixed WebP in CSS and named runtime data. The illustration and source files stay unchanged; never modify runtime merely to force inclusion.
+Verified GitHub **strict v0.2.0** uses exact eligible original JavaScript/CSS (including separate original model.js for four paper studies) and existing reviewed generic type-only declarations, approved code-focused documents, license and necessary metadata. No HTML, original fan images, neutral replacement artwork, examples, new declarations, media or audio. Exactly 28 eligible controls plus umbrella, 29 identities × three authorized destination/scope forms = 87 independently verified offline archive variants. At the baseline, owner package searches returned no existing package names; historical release assets do not establish registry publication. Two Voices Planner remains fully available in the source gallery but is held from new packaging for fixed WebP in CSS and named runtime data. The illustration and source files stay unchanged; never modify runtime merely to force inclusion.
 
 For an actual verified local strict archive, use a separate consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-Strict packages require compatible labeled markup in an isolated document; they do not ship source pages or illustrations. For four paper studies, load original model.js before the corresponding DOM adapter and isolate each document because they use the same browser model global. [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release process](docs/RELEASE.md) describe verification and naming. Personal and organization npm forms remain offline preparation only; no staging or new registry availability is claimed.
+Strict packages require compatible labeled markup in an isolated document; they do not ship source pages or illustrations. For four paper studies, load original model.js before the corresponding DOM adapter and isolate each document because they use the same browser model global. [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release process](docs/RELEASE.md) describe verification and naming. Personal and organization npm forms remain offline preparation only; no public npm staging; 29 new GitHub versions are verified.
 
 ## Component catalog
 
@@ -78,7 +78,7 @@ Compare two fictional after-school availability windows and show exact shared ti
 
 [Standalone](outing-window/index.html) · [Complete guide](outing-window/README.md) · [Example](outing-window/examples/index.html) · [API](outing-window/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-outing-window@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-outing-window@0.2.0` (public GitHub Packages preview verified).
 
 #### Stationery Match
 
@@ -88,7 +88,7 @@ Compare independently selected paper colors and display the combined pair withou
 
 [Standalone](stationery-match/index.html) · [Complete guide](stationery-match/README.md) · [Example](stationery-match/examples/index.html) · [API](stationery-match/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-stationery-match@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-stationery-match@0.2.0` (public GitHub Packages preview verified).
 
 #### Book Club Ideas
 
@@ -98,7 +98,7 @@ Create a local list of fictional book-club ideas with optional approval toggles 
 
 [Standalone](book-club-ideas/index.html) · [Complete guide](book-club-ideas/README.md) · [Example](book-club-ideas/examples/index.html) · [API](book-club-ideas/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-book-club-ideas@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-book-club-ideas@0.2.0` (public GitHub Packages preview verified).
 
 #### Snack Split
 
@@ -108,7 +108,7 @@ Calculate equal fictional snack portions for a group plus remaining pieces; no d
 
 [Standalone](snack-split/index.html) · [Complete guide](snack-split/README.md) · [Example](snack-split/examples/index.html) · [API](snack-split/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-snack-split@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-snack-split@0.2.0` (public GitHub Packages preview verified).
 
 #### Talk Topic Deck
 
@@ -118,7 +118,7 @@ Choose, skip or bookmark low-pressure fictional conversation prompts; no prefere
 
 [Standalone](talk-topic-deck/index.html) · [Complete guide](talk-topic-deck/README.md) · [Example](talk-topic-deck/examples/index.html) · [API](talk-topic-deck/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-talk-topic-deck@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-talk-topic-deck@0.2.0` (public GitHub Packages preview verified).
 
 #### Friend Invitation
 
@@ -129,7 +129,7 @@ Would you like to join? No worries if not.**. Wholesome fictional draft, no actu
 
 [Standalone](friend-invitation/index.html) · [Complete guide](friend-invitation/README.md) · [Example](friend-invitation/examples/index.html) · [API](friend-invitation/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-friend-invitation@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-friend-invitation@0.2.0` (public GitHub Packages preview verified).
 
 ### School day
 
@@ -141,7 +141,7 @@ Add fictional school festival events and display them chronologically; remove or
 
 [Standalone](festival-timetable/index.html) · [Complete guide](festival-timetable/README.md) · [Example](festival-timetable/examples/index.html) · [API](festival-timetable/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-festival-timetable@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-festival-timetable@0.2.0` (public GitHub Packages preview verified).
 
 #### Study Session Mix
 
@@ -151,7 +151,7 @@ Allocate sample study-session minutes across three subjects and show remaining o
 
 [Standalone](study-session-mix/index.html) · [Complete guide](study-session-mix/README.md) · [Example](study-session-mix/examples/index.html) · [API](study-session-mix/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-study-session-mix@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-study-session-mix@0.2.0` (public GitHub Packages preview verified).
 
 #### Stationery Checklist
 
@@ -161,7 +161,7 @@ Tick, add and clear sample school stationery checklist entries, with live comple
 
 [Standalone](stationery-checklist/index.html) · [Complete guide](stationery-checklist/README.md) · [Example](stationery-checklist/examples/index.html) · [API](stationery-checklist/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-stationery-checklist@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-stationery-checklist@0.2.0` (public GitHub Packages preview verified).
 
 #### Supply Points
 
@@ -171,7 +171,7 @@ Calculate fictional shared craft supply points with quantity limits and a budget
 
 [Standalone](supply-points/index.html) · [Complete guide](supply-points/README.md) · [Example](supply-points/examples/index.html) · [API](supply-points/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-supply-points@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-supply-points@0.2.0` (public GitHub Packages preview verified).
 
 #### Friendly Seat Map
 
@@ -181,7 +181,7 @@ Toggle fictional event seat availability without collecting names or personal da
 
 [Standalone](friendly-seat-map/index.html) · [Complete guide](friendly-seat-map/README.md) · [Example](friendly-seat-map/examples/index.html) · [API](friendly-seat-map/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-friendly-seat-map@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-friendly-seat-map@0.2.0` (public GitHub Packages preview verified).
 
 #### Library Return Slip
 
@@ -191,7 +191,7 @@ Calculate a fictional library return date from a selected starting date and samp
 
 [Standalone](library-return-slip/index.html) · [Complete guide](library-return-slip/README.md) · [Example](library-return-slip/examples/index.html) · [API](library-return-slip/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-library-return-slip@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-library-return-slip@0.2.0` (public GitHub Packages preview verified).
 
 ### Comic scrapbook
 
@@ -203,7 +203,7 @@ Stamp decorative comic stickers onto album cells, erase or undo. Twelve empty ce
 
 [Standalone](sticker-album/index.html) · [Complete guide](sticker-album/README.md) · [Example](sticker-album/examples/index.html) · [API](sticker-album/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-sticker-album@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-sticker-album@0.2.0` (public GitHub Packages preview verified).
 
 #### Scrapbook Margin
 
@@ -213,7 +213,7 @@ Preview actual printed scrapbook page margins with adjustable horizontal and ver
 
 [Standalone](scrapbook-margin/index.html) · [Complete guide](scrapbook-margin/README.md) · [Example](scrapbook-margin/examples/index.html) · [API](scrapbook-margin/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-margin@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-scrapbook-margin@0.2.0` (public GitHub Packages preview verified).
 
 #### Comic Bubble
 
@@ -223,7 +223,7 @@ Compose an original fictional comic speech bubble, change rounded or square shap
 
 [Standalone](comic-bubble/index.html) · [Complete guide](comic-bubble/README.md) · [Example](comic-bubble/examples/index.html) · [API](comic-bubble/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-comic-bubble@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-comic-bubble@0.2.0` (public GitHub Packages preview verified).
 
 #### Collage Tiles
 
@@ -233,7 +233,7 @@ Arrange colorful comic collage tiles on a small grid, count colors and clear. Tw
 
 [Standalone](collage-tiles/index.html) · [Complete guide](collage-tiles/README.md) · [Example](collage-tiles/examples/index.html) · [API](collage-tiles/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-collage-tiles@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-collage-tiles@0.2.0` (public GitHub Packages preview verified).
 
 #### Photo Frame Proof
 
@@ -243,7 +243,7 @@ Preview a fictional geometric scrapbook photo frame with adjustable border width
 
 [Standalone](photo-frame-proof/index.html) · [Complete guide](photo-frame-proof/README.md) · [Example](photo-frame-proof/examples/index.html) · [API](photo-frame-proof/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-photo-frame-proof@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-photo-frame-proof@0.2.0` (public GitHub Packages preview verified).
 
 #### Memory Index
 
@@ -253,7 +253,7 @@ Add fictional scrapbook memories with dates, sort chronologically, and remove en
 
 [Standalone](memory-index/index.html) · [Complete guide](memory-index/README.md) · [Example](memory-index/examples/index.html) · [API](memory-index/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-memory-index@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-memory-index@0.2.0` (public GitHub Packages preview verified).
 
 ### Play & print
 
@@ -265,7 +265,7 @@ Match four pairs of abstract comic sticker motifs in a keyboard-operable memory 
 
 [Standalone](friend-card-pairs/index.html) · [Complete guide](friend-card-pairs/README.md) · [Example](friend-card-pairs/examples/index.html) · [API](friend-card-pairs/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-friend-card-pairs@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-friend-card-pairs@0.2.0` (public GitHub Packages preview verified).
 
 #### Comic Sequence
 
@@ -275,7 +275,7 @@ Reorder four harmless sample comic caption cards and check sequence. Four initia
 
 [Standalone](comic-sequence/index.html) · [Complete guide](comic-sequence/README.md) · [Example](comic-sequence/examples/index.html) · [API](comic-sequence/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-comic-sequence@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-comic-sequence@0.2.0` (public GitHub Packages preview verified).
 
 #### Postcard Type
 
@@ -285,7 +285,7 @@ Compose sample postcard typography and adjust size, alignment and sample text. T
 
 [Standalone](postcard-type/index.html) · [Complete guide](postcard-type/README.md) · [Example](postcard-type/examples/index.html) · [API](postcard-type/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-postcard-type@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-postcard-type@0.2.0` (public GitHub Packages preview verified).
 
 #### Two Tone Print
 
@@ -295,7 +295,7 @@ Create a decorative comic print gradient with adjustable colors and angle; view 
 
 [Standalone](two-tone-print/index.html) · [Complete guide](two-tone-print/README.md) · [Example](two-tone-print/examples/index.html) · [API](two-tone-print/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-two-tone-print@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-two-tone-print@0.2.0` (public GitHub Packages preview verified).
 
 #### Club Badge Maker
 
@@ -305,7 +305,7 @@ Design a fictional club badge using sample initials, abstract geometry and a col
 
 [Standalone](club-badge-maker/index.html) · [Complete guide](club-badge-maker/README.md) · [Example](club-badge-maker/examples/index.html) · [API](club-badge-maker/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-club-badge-maker@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-club-badge-maker@0.2.0` (public GitHub Packages preview verified).
 
 #### Scrapbook Chapter Tabs
 
@@ -315,7 +315,7 @@ Manage ordered local chapter tabs with adding, active selection and individual r
 
 [Standalone](scrapbook-chapter-tabs/index.html) · [Complete guide](scrapbook-chapter-tabs/README.md) · [Example](scrapbook-chapter-tabs/examples/index.html) · [API](scrapbook-chapter-tabs/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-chapter-tabs@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-scrapbook-chapter-tabs@0.2.0` (public GitHub Packages preview verified).
 
 ### Newly added paper studies
 
@@ -329,7 +329,7 @@ Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of f
 
 [Standalone](booklet-folio-pairs/index.html) · [Complete guide](booklet-folio-pairs/README.md) · [Example](booklet-folio-pairs/examples/index.html) · [API](booklet-folio-pairs/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-booklet-folio-pairs@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-booklet-folio-pairs@0.2.0` (public GitHub Packages preview verified).
 
 #### Reading Column Balance
 
@@ -339,7 +339,7 @@ Allocate numbered fictional reading-card slips across one to four columns, prese
 
 [Standalone](reading-column-balance/index.html) · [Complete guide](reading-column-balance/README.md) · [Example](reading-column-balance/examples/index.html) · [API](reading-column-balance/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-reading-column-balance@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-reading-column-balance@0.2.0` (public GitHub Packages preview verified).
 
 #### Scrapbook Revision Proof
 
@@ -349,7 +349,7 @@ Compare two fictional school scrapbooking headings by a longest common word subs
 
 [Standalone](scrapbook-revision-proof/index.html) · [Complete guide](scrapbook-revision-proof/README.md) · [Example](scrapbook-revision-proof/examples/index.html) · [API](scrapbook-revision-proof/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-scrapbook-revision-proof@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-scrapbook-revision-proof@0.2.0` (public GitHub Packages preview verified).
 
 #### Paper Contrast Proof
 
@@ -359,7 +359,7 @@ Compare encoded digital ink and paper RGB colors with numeric relative-luminance
 
 [Standalone](paper-contrast-proof/index.html) · [Complete guide](paper-contrast-proof/README.md) · [Example](paper-contrast-proof/examples/index.html) · [API](paper-contrast-proof/API.md)
 
-Proposed strict candidate: `@brajesh31-dev/polaropposites-paper-contrast-proof@0.2.0` (not a new availability claim).
+Verified strict GitHub version: `@brajesh31-dev/polaropposites-paper-contrast-proof@0.2.0` (public GitHub Packages preview verified).
 
 ## Native worked recipes
 
@@ -435,7 +435,7 @@ npm run test:pack
 # Historical neutral archive stage is separate; see docs/PACKAGES.md
 ```
 
-The expanded browser suite is configured to verify 29 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite is configured to check each of 29 real iframes at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. Historical neutral edition verification remains separate. Strict v0.2.0 source, isolated installed archive runtime and exact Pages artifact need their own evidence; no new browser, advisory or registry result is asserted by this documentation. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The expanded browser suite is configured to verify 29 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite is configured to check each of 29 real iframes at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. Historical neutral edition verification remains separate. Strict v0.2.0 source, isolated installed archive runtime and exact Pages artifact need their own evidence; new hosted browser, advisory and GitHub publication results are recorded in the verified inventory. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -445,7 +445,7 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real navigation information or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and strict no-art/HTML archive boundary.
 
-The development-only browser runtime is integrity-locked; an advisory audit must be run against current data before release. No current audit result is claimed by local documentation. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
+The development-only browser runtime is integrity-locked; an advisory audit must be run against current data before release. The pre-release hosted advisory audit passed. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
 Historical Pages evidence remains separate from source and strict installed/archive/browser verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
 
@@ -456,3 +456,13 @@ Historical Pages evidence remains separate from source and strict installed/arch
 - [Install and packages](docs/INSTALLATION.md) · [Testing](docs/TESTING.md) · [Performance](docs/PERFORMANCE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Privacy](docs/PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Security](SECURITY.md) · [Dependency policy](docs/DEPENDENCIES.md)
 - [Release](docs/RELEASE.md) · [Maintenance](docs/MAINTAINERS.md) · [Contribution](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
+
+## Verified strict v0.2.0 distribution
+
+The [verified inventory](docs/STAGING-INVENTORY.md) records 29 new public GitHub Package versions and named prereleases, 87 exact release attachments, and 58 public npm variants prepared offline only. Historic v0.1.0 release and 32 explicit assets preserved; no historical registry package versions were visible at baseline. All 59 canonical Pages routes, sitemap and robots.txt returned HTTP 200.
+
+    npm install @brajesh31-dev/polar-opposites-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+## Verified public release-file download
+
+[Umbrella v0.2.0 archive](https://github.com/brajesh31-dev/polar-opposites-fan-ui/releases/download/v0.2.0/brajesh31-dev-polar-opposites-fan-ui-0.2.0.tgz) · [Booklet Folio Pairs v0.2.0 archive](https://github.com/brajesh31-dev/polar-opposites-fan-ui/releases/download/booklet-folio-pairs-v0.2.0/brajesh31-dev-polaropposites-booklet-folio-pairs-0.2.0.tgz). Both actual signed-out downloads matched recorded SHA-256 and independently installed in clean offline consumers with scripts disabled. Booklet Folio Pairs includes the exact original model.js and separate UI adapter; load the model first. GitHub Packages registry authentication is separate from public release files. Use the exact versioned preview release link, not the Latest shortcut. Public npm staging remains deferred.
