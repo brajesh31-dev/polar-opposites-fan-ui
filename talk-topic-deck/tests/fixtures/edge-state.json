@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "talk-topic-deck",
+  "sourceSha256": "25a0c3e0091d40100b01a040a215ec0f9aad9ff9088d003b81ebc32663538ffe",
+  "scenario": "Four fixed benign prompt cards, Next wraps. Bookmark adds current index to Set, repeat no duplicate. Clear empties Set but current prompt unchanged; bookmark rows insertion order. No responses recorded or sent, no personal conversation or audio.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 BOOKMARKS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#prompt",
+          "expected": "A good book?"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#prompt",
+          "expected": "A good book?"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
