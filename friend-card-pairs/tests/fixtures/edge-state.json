@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "component": "friend-card-pairs",
+  "scenario": "Mismatch disables all until Hide; fixed original deck.",
+  "sourceSha256": "b8cabba6576e8d0ed5e19460b72463ea718fdf8d9b2f302a241bad88b59144de",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 MATCHED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#hide",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(6)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 MATCHED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pairs button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 MATCHED"
+        },
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 MATCHED"
+        },
+        {
+          "kind": "count",
+          "selector": "#pairs button:disabled",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
