@@ -12,6 +12,12 @@ Add initial sample memory. Add Book club at2026-07-01, which sorts first against
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Add trims title, requires nonempty title/date, then appends object; duplicate date/title pairs are allowed and fields stay. Display sorted date ascending copy, equal-date records retain order. Removal compares object identity, and count all. Invalid Add redraws unchanged, no explicit status. Fictional local notes only, no actual personal memories, records or export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#title` — input ; declared attributes {"value": "School fair", "maxlength": "40"}
