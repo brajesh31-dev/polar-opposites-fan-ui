@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "sticker-album",
+  "sourceSha256": "4ae8c396218f22594b2a74f3e25ef046e0e3d36487a664c1a05d6ff51ace552e",
+  "scenario": "Twelve decorative sticker cells, every click snapshots including same-value write or Erase empty. Selected motif/Erase sets cell only. Undo restores previous snapshot, disabled empty. No official stickers, exported art or physical production.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STICKERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Sticker cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STICKERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sticker",
+        "value": "Erase"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STICKERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Sticker cell 1 Star"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STICKERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STICKERS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
