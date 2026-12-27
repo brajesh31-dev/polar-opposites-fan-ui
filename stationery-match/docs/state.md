@@ -24,3 +24,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Digital color comparison without value judgment, real relationships or communication. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Both native shades map to fixed swatch colors, equality based on selected enum, not perceptual color distance. Matching does not hide either card. No real materials, purchase or export. Native labels and shade names/count text supplement color; use change event for select. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
