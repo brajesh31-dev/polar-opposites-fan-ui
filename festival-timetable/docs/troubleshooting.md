@@ -6,6 +6,10 @@ The expected independent fixture result is 2 EVENTS; inspect `#summary` after na
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Text time/name and named remove operate independently of visual order. Native time input and text control support keyboard.
+**Visual issue:** verify decode of the component WebP in source or neutral SVG replacement in historical edition and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Text time/name and named remove operate independently of visual order. Native time input and text control support keyboard.
 
 **Local export limit:** Artificial school-day schedule, not actual student data, events or reservations. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
+
+### Additional native edge diagnosis
+
+Add trims name and requires time; existing exact-case name removed and replacement appended, duplicate exact title becomes update rather than extra event. Distinct titles may share time, no conflict validation. Display sorted by time string, Remove object identity. No actual event scheduling/reservation/reminder. Native labels and named Remove buttons; same-title overwrite differs from adding a new record. Redraw may lose focus. [Independent fixture](../tests/fixtures/edge-state.json). Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
