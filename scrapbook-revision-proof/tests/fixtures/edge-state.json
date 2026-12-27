@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "component": "scrapbook-revision-proof",
+  "scenario": "Synthetic local whitespace/case-sensitive comparison and tie handling, no actual shared text.",
+  "sourceSha256": "d6d3e5a8a24bd2a6ef2ba0d11d3ec7f61f445763ab63da5d3b04bc798b3dad96",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 ADDED · 1 REMOVED · 3 KEPT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#before",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 ADDED · 0 REMOVED · 0 KEPT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#after",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ADDED · 0 REMOVED · 0 KEPT"
+        },
+        {
+          "kind": "count",
+          "selector": "#diff span",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#before",
+        "value": "Paper Card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ADDED · 2 REMOVED · 0 KEPT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#after",
+        "value": "Card Paper"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ADDED · 1 REMOVED · 1 KEPT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ADDED · 1 REMOVED · 3 KEPT"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged",
+  "modelSha256": "50f9c21b01777ae5f400b6259c2ed344c0ee62e1ffb76b2047dd22f547f82d46"
+}
