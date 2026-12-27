@@ -24,3 +24,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Invented club list, not actual voting, social feedback or preference profiling. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Trim nonempty name, append incomplete-like record; duplicates allowed (same idea text has separate objects). Like toggles selected record, Remove splices index, no input clearing. Blank does nothing. No actual club vote, external communication or records. Generated Like/Unmark and Remove names can repeat for duplicate text; use row context. Redraw does not explicitly restore focus. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
