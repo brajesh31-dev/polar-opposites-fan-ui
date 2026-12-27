@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "outing-window",
+  "sourceSha256": "26aa52df203af33570ae67498185b6757a250ce9b284fa2639d24f2411381244",
+  "scenario": "Four native times same-day; invalid blank or reversed end sets Check time windows before updating duration cards, so old cards can remain stale. Equal endpoints valid zero-duration, touching intervals no overlap. No actual meeting/timezone/calendar or coordination.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#overlap",
+      "expected": "30 min shared"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "16:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "0 min shared"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "16:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "Check time windows"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "16:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "0 min shared"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "Check time windows"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
