@@ -1,9 +1,14 @@
-# Code-only release and registry process
+# Release process and strict candidate gate
 
-Original illustrated source is private in npm package manifests. Use the staging tool in a fresh output directory; it produces independently installable neutral code-only archives, SHA256SUMS and packages.json including SHA512 integrity. Each archive must omit fan raster artwork. The original source and neutral staged UI both require actual browser checks before release.
+Historical v0.1.0 neutral HTML/SVG edition has one existing release with 32 explicit assets. Preserve exact historical release archives and version history. Original illustrated source remains private. Proposed v0.2.0 new edition includes exact audited eligible original JS/CSS, four paper models where applicable, existing reviewed generic declarations, approved code docs/license/metadata. No HTML/art, neutral replacements, examples or media/audio. Two Voices Planner held intact in source/gallery.
 
-The explicit manual GitHub Release workflow requires confirmation release-code-only on main, gates source contracts, security, locked audit and runtime/package QA, then creates a version tag without overwrite and uploads the 30 code-only tarballs plus checksums and manifest. GitHub automatically generated source archives may contain the existing fan artwork; only the explicit tarball attachments are the code-only distributions.
+## Evidence before publication
 
-GitHub Packages publication requires manual confirmation publish-github-packages on main and user-approved scope, account quota and visibility. Publisher verifies exact archive integrity, refuses mismatching existing versions and targets only https://npm.pkg.github.com. Standard public runner use and actual billing must be verified. Never publish to npmjs.org, expose credentials or authorize purchases. Local packages and a passing static suite are not proof of publication.
+1. Record exact main SHA, real source inventory and per-file rights audit. Verify original artifacts unmodified and all held entries absent.
+2. Run locked source contract, model, browser, fixture, link, security and applicable advisory checks. Record actual result separately, including browser installation errors.
+3. Build deterministic strict archives for each eligible independent identity and umbrella, per authorized form. Compare tar entry allowlist, actual runtime/model/types hashes, manifest name/version/export maps and integrity. Clean offline consumer installs without lifecycle scripts.
+4. Validate actual installed browser paths and bytes, not source fallback; test native states, focus, small viewport and reduced motion. Test source gallery and deployed Pages artifact separately.
+5. Review authorized GitHub package visibility, exact version and release assets individually. Never overwrite incompatible existing versions. Source auto-generated archives may include original illustrations; only explicit audited strict assets qualify.
+6. Keep personal and organization npm candidates offline until user approves staging and normal owner authorization/quota permits. No new registry availability asserted by docs or local prepare.
 
-Review [installation](INSTALLATION.md), [dependency policy](DEPENDENCIES.md) and [test procedure](TESTING.md). Keep security protections intact.
+Do not invoke historical publisher for strict preparation. Preserve protections, never expose credentials, bypass authentication or accept surprise charges. See [package inventory](PACKAGES.md), [installation](INSTALLATION.md), [dependency policy](DEPENDENCIES.md) and [test procedure](TESTING.md).
