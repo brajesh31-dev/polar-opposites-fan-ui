@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Synthetic mock points only, no actual finance, shopping or payments. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Integer paper/sticker counts0–20 and mock budget0–100; blank coerces 0, no explicit blank rejection. Invalid total text Check quantities returns before updating item cards/summary, leaving prior valid outputs stale. Valid arithmetic 3×paper+2×stickers compared to budget. Fictional points, not prices, finances or purchase. Read total validity before secondary summary, and native number labels. Do not assume invalid input clears old cards. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
