@@ -12,6 +12,12 @@ Choose size30 and center, obtaining 30 PX · CENTER; change card text to harmles
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Text mirrors raw value; fontSize in selected CSS px and textAlign selected keyword. Summary reports size/alignment unchanged for empty text, not readiness or legibility. CSS size is not physical print dimension. No actual postcard sent, printed or exported.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#text` — input ; declared attributes {"maxlength": "80", "value": "Hello, friend!"}
