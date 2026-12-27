@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "2e453ac6520cd87127538ef2d0879210dc5ec337",
+  "repo": "brajesh31-dev/polar-opposites-fan-ui",
+  "version": "0.2.0",
+  "licenseSha256": "86612c88212ce35efa4f526195c4a99a3510820e5236d3f43c385506f9b2ee6f",
+  "umbrellaBaseName": "polar-opposites-fan-ui",
+  "currentControls": 29,
+  "held": [
+    {
+      "slug": "two-voices-planner",
+      "reasons": [
+        "CSS references excluded fan artwork assets/two-voices-planner.webp; JS hardcodes named franchise characters. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "two-voices-planner/two-voices-planner.js": "8b222a3d97198838dc97ad1831d2d933d067f0405146d31714e6636f383d4488",
+        "two-voices-planner/two-voices-planner.css": "edd9ea1f93f9723c7158d687d46a9b3aae4f5d03bb1649b00977d8ec46059df2",
+        "two-voices-planner/types/component.d.ts": "b6934eafcfaa67f5b297301afc76e489358db8214cce6b46262369996deb8ef6"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "outing-window",
+      "baseName": "polaropposites-outing-window",
+      "description": "Compare two fictional after-school availability windows and show exact shared time.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "overlap",
+          "element": "p"
+        },
+        {
+          "id": "windows",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "time",
+          "value": "16:30"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "time",
+          "value": "16:00"
+        },
+        {
+          "id": "d",
+          "element": "input",
+          "type": "time",
+          "value": "17:00"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "outing-window/outing-window.js": "26aa52df203af33570ae67498185b6757a250ce9b284fa2639d24f2411381244",
+        "outing-window/outing-window.css": "fdeaf6b08ebe14159be7fbfbda10626263c8bc6775b676096354dcb161443a68",
+        "outing-window/types/component.d.ts": "c2dfac949febf02b2f6344a58d6bbbf870871c7018bab7cf6c8c3b9d0884b798"
+      }
+    },
+    {
+      "slug": "stationery-match",
+      "baseName": "polaropposites-stationery-match",
+      "description": "Compare independently selected paper colors and display the combined pair without judging preferences.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pair",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "select",
+          "options": [
+            {
+              "value": "Coral"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Orange"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "element": "select",
+          "options": [
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Coral"
+            },
+            {
+              "value": "Orange"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-match/stationery-match.js": "525d6cadc8315763a0bb85f96faad60d5f49406a9bbbfcf6e7ad0f911107cd96",
+        "stationery-match/stationery-match.css": "7293395fb61ba7fe33a91194ba3b11410aa8f9c10f774e7c2c531bc7d13cf0fe",
+        "stationery-match/types/component.d.ts": "db8528a00743ca7d9129fcb115aaa6ad808779e1ebeb76619931b2f370e17138"
+      }
+    },
+    {
+      "slug": "book-club-ideas",
+      "baseName": "polaropposites-book-club-ideas",
+      "description": "Create a local list of fictional book-club ideas with optional approval toggles and deletion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ideas",
+          "element": "div"
+        },
+        {
+          "id": "idea",
+          "element": "input",
+          "value": "Read a comic",
+          "maxlength": "50"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-club-ideas/book-club-ideas.js": "d607ebed54d322b039ba406d0861621041fde8154d8c5ca48e0e232fe5afce93",
+        "book-club-ideas/book-club-ideas.css": "fdeaf6b08ebe14159be7fbfbda10626263c8bc6775b676096354dcb161443a68",
+        "book-club-ideas/types/component.d.ts": "defe1dc3e3a09ccb9dd35c8557ff03b74ab75d8ed0922222941a8afd0cf86e1d"
+      }
+    },
+    {
+      "slug": "snack-split",
+      "baseName": "polaropposites-snack-split",
+      "description": "Calculate equal fictional snack portions for a group plus remaining pieces; no dietary advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "portions",
+          "element": "div"
+        },
+        {
+          "id": "remainder",
+          "element": "p"
+        },
+        {
+          "id": "pieces",
+          "element": "input",
+          "type": "range",
+          "value": "17",
+          "min": "0",
+          "max": "40"
+        },
+        {
+          "id": "friends",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "snack-split/snack-split.js": "d4ed1123b4f0285ecd3bc9cd3ebb747f7b66fb6235001b41e553e248620f0951",
+        "snack-split/snack-split.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "snack-split/types/component.d.ts": "5433907854a2eb46612c89a179637379d1a0e847130941b2f2171f760f4c3a8c"
+      }
+    },
+    {
+      "slug": "talk-topic-deck",
+      "baseName": "polaropposites-talk-topic-deck",
+      "description": "Choose, skip or bookmark low-pressure fictional conversation prompts; no preference inference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "prompt",
+          "element": "div"
+        },
+        {
+          "id": "saved",
+          "element": "div"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "talk-topic-deck/talk-topic-deck.js": "25a0c3e0091d40100b01a040a215ec0f9aad9ff9088d003b81ebc32663538ffe",
+        "talk-topic-deck/talk-topic-deck.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "talk-topic-deck/types/component.d.ts": "fbc262bb1163012e1daecbc3af2360a290d060dd59fcbbef4e64a01004f32cf1"
+      }
+    },
+    {
+      "slug": "friend-invitation",
+      "baseName": "polaropposites-friend-invitation",
+      "description": "Draft a fictional friendly invitation, choose activity and time, and export text locally without sending.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "invite",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "input",
+          "value": "Bookshop visit",
+          "maxlength": "40"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "16:00"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Would you like to join? No worries if not."
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "friend-invitation/friend-invitation.js": "f8e0554f9a4b6d3d7766518880a81a823a1c32d44c7381e0bccb2100c9724aef",
+        "friend-invitation/friend-invitation.css": "025e44eebe97554b771cba36025171c7b60a6c1e52bc020f5d10b1c71f870e81",
+        "friend-invitation/types/component.d.ts": "1970b8034e17ad54435a974f8a09f2e937117649dbdc8a16f771736477a93cb1"
+      }
+    },
+    {
+      "slug": "festival-timetable",
+      "baseName": "polaropposites-festival-timetable",
+      "description": "Add fictional school festival events and display them chronologically; remove or update event times.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "events",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Art display",
+          "maxlength": "40"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-timetable/festival-timetable.js": "9fe059043dd09a42607750f6aec25e049d7e25ea637afbd4ee90cb964770bd05",
+        "festival-timetable/festival-timetable.css": "07bc257ae3c77d209df51699d000b5811c32012474d92278a49fb00a0823635c",
+        "festival-timetable/types/component.d.ts": "f7fce6a40164a753e94dcf26f1476a16dbf7a59f3bb5846a5a53034f9d1b299b"
+      }
+    },
+    {
+      "slug": "study-session-mix",
+      "baseName": "polaropposites-study-session-mix",
+      "description": "Allocate sample study-session minutes across three subjects and show remaining or excess time.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sessions",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-session-mix/study-session-mix.js": "21316365ee145cf3c8372f7f466bcf6549545fa52ef50abc4fe84b4fa434ee65",
+        "study-session-mix/study-session-mix.css": "fdeaf6b08ebe14159be7fbfbda10626263c8bc6775b676096354dcb161443a68",
+        "study-session-mix/types/component.d.ts": "012b4e579244a97158e6970030111c0ba94f56e5fa4a0500cfa49d07a477f93a"
+      }
+    },
+    {
+      "slug": "stationery-checklist",
+      "baseName": "polaropposites-stationery-checklist",
+      "description": "Tick, add and clear sample school stationery checklist entries, with live completion progress.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "value": "0",
+          "max": "1"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Notebook",
+          "maxlength": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-checklist/stationery-checklist.js": "1be70a4ec992b9b6671ae3108fa018f964aab922f5311ff17cd951d2a95ef74d",
+        "stationery-checklist/stationery-checklist.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "stationery-checklist/types/component.d.ts": "9aeaf07755c2d7ae9f78b39eb07ac3fea7b5fea8a4647b475ceb15ef24f92234"
+      }
+    },
+    {
+      "slug": "supply-points",
+      "baseName": "polaropposites-supply-points",
+      "description": "Calculate fictional shared craft supply points with quantity limits and a budget comparison.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "number",
+          "value": "3",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "budget",
+          "element": "input",
+          "type": "number",
+          "value": "30",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "supply-points/supply-points.js": "80f657a738c138fd0ba597072dd7b7c1af6f508100fca7fae18b9c53845a2c57",
+        "supply-points/supply-points.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "supply-points/types/component.d.ts": "c02d0ebbbdcdfcb0e789466a569736905d6c63c485a624a61603a83c0cda949f"
+      }
+    },
+    {
+      "slug": "friendly-seat-map",
+      "baseName": "polaropposites-friendly-seat-map",
+      "description": "Toggle fictional event seat availability without collecting names or personal data.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "rows",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "friendly-seat-map/friendly-seat-map.js": "9dac43606e8263ec5b18a967cee39e7733bb2dd9e33db36a38c624525c53e102",
+        "friendly-seat-map/friendly-seat-map.css": "49aee52e7a7a2e4d3cd4feceba43f0c645c10618e26254fd31d16e680a05ba33",
+        "friendly-seat-map/types/component.d.ts": "5ce666e0af881c508b9e99e8f94a9c996464cfcfa91db6b220caa9ef20d378f7"
+      }
+    },
+    {
+      "slug": "library-return-slip",
+      "baseName": "polaropposites-library-return-slip",
+      "description": "Calculate a fictional library return date from a selected starting date and sample duration.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "due",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-07-10"
+        },
+        {
+          "id": "days",
+          "element": "input",
+          "type": "number",
+          "value": "14",
+          "min": "1",
+          "max": "60"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-return-slip/library-return-slip.js": "c8b332fac2c2916bacddd34017568fa73bc5c2fc5447de0f40aba9257177bda9",
+        "library-return-slip/library-return-slip.css": "07bc257ae3c77d209df51699d000b5811c32012474d92278a49fb00a0823635c",
+        "library-return-slip/types/component.d.ts": "58accdf59b4a69af2dcd034d5002b0b1b913f480be0f23f63285cc1f03fad0d4"
+      }
+    },
+    {
+      "slug": "sticker-album",
+      "baseName": "polaropposites-sticker-album",
+      "description": "Stamp decorative comic stickers onto album cells, erase or undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "album",
+          "element": "div"
+        },
+        {
+          "id": "sticker",
+          "element": "select",
+          "options": [
+            {
+              "value": "Star"
+            },
+            {
+              "value": "Flower"
+            },
+            {
+              "value": "Smile"
+            },
+            {
+              "value": "Erase"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sticker-album/sticker-album.js": "4ae8c396218f22594b2a74f3e25ef046e0e3d36487a664c1a05d6ff51ace552e",
+        "sticker-album/sticker-album.css": "664dd3c7c5743ff49d199a53b0974087f995ce36b143c885853ce93bb992368b",
+        "sticker-album/types/component.d.ts": "1da3b69cb2c14ef1714ddd23af7315380ab36b48149e2283a914492bdb9d1208"
+      }
+    },
+    {
+      "slug": "scrapbook-margin",
+      "baseName": "polaropposites-scrapbook-margin",
+      "description": "Preview actual printed scrapbook page margins with adjustable horizontal and vertical padding.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sheet",
+          "element": "div"
+        },
+        {
+          "id": "inside",
+          "element": "div"
+        },
+        {
+          "id": "x",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "0",
+          "max": "40"
+        },
+        {
+          "id": "y",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "0",
+          "max": "40"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scrapbook-margin/scrapbook-margin.js": "360c9879e340f250f93b67c1c76093e25b07ba05276251129a0f579ad22448bc",
+        "scrapbook-margin/scrapbook-margin.css": "fae3d449e5955e29226865973d0a37bda6ede3a44df13ca32efbb1061a8c9f1b",
+        "scrapbook-margin/types/component.d.ts": "84f216961d811f4e6627d356b3f5bb18d9a69d633e759661b8f659e152548abd"
+      }
+    },
+    {
+      "slug": "comic-bubble",
+      "baseName": "polaropposites-comic-bubble",
+      "description": "Compose an original fictional comic speech bubble, change rounded or square shape and ink.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bubble",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "Want to read together?"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rounded"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#263f46"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "comic-bubble/comic-bubble.js": "e5fa634997b0137036b3933ebacbf4d9c6a669f5b9884fd868bbe07948f24a1a",
+        "comic-bubble/comic-bubble.css": "c20f639fec6d96943d12cf5a69722b7c94d07530c87bc3f2b821c5b29682cbc2",
+        "comic-bubble/types/component.d.ts": "c9e03dea9b678dd98f9dbeaf65c1b3464de9a8abd2ce2250678f412ddae6c99f"
+      }
+    },
+    {
+      "slug": "collage-tiles",
+      "baseName": "polaropposites-collage-tiles",
+      "description": "Arrange colorful comic collage tiles on a small grid, count colors and clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "Coral"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Orange"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "collage-tiles/collage-tiles.js": "5195a2a9d47af8cf3a086b13b873e312dccc9ffdd936a3de5e8e6ea552ea23a9",
+        "collage-tiles/collage-tiles.css": "338a2f50f8a544fa5e88a18d677f93552b3dabafa4ed7c3d3bcad0a75674eea6",
+        "collage-tiles/types/component.d.ts": "8e9dca3020e7d0ca698a09356588b3e834ccbed1cc986a6885111070897c68c6"
+      }
+    },
+    {
+      "slug": "photo-frame-proof",
+      "baseName": "polaropposites-photo-frame-proof",
+      "description": "Preview a fictional geometric scrapbook photo frame with adjustable border width and frame color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "frame",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "2",
+          "max": "20"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#c55361"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-frame-proof/photo-frame-proof.js": "e2124397babf66f3c37a14f5c9fce72849e09d5ca4bd6c3f9c4192ae73630407",
+        "photo-frame-proof/photo-frame-proof.css": "8710475c8b49ee10bbb1d4713e169a572e8c5ad05cdf69237cb934693108b959",
+        "photo-frame-proof/types/component.d.ts": "0f7e10e68a1b592683a75c2f5ea5a393d3b07d3f7fdc3ab70ef35030f39e5a74"
+      }
+    },
+    {
+      "slug": "memory-index",
+      "baseName": "polaropposites-memory-index",
+      "description": "Add fictional scrapbook memories with dates, sort chronologically, and remove entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "memories",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "School fair",
+          "maxlength": "40"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-07-15"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "memory-index/memory-index.js": "aa36b123bab92510a7ada09041b6197bb14c806f35eb4fc12a44f6dc6ff7fb22",
+        "memory-index/memory-index.css": "fdeaf6b08ebe14159be7fbfbda10626263c8bc6775b676096354dcb161443a68",
+        "memory-index/types/component.d.ts": "ea1c0e05e21ae0c0da63124f65b02bc56369be3becc593ec02f4e0d54bc9f9d6"
+      }
+    },
+    {
+      "slug": "friend-card-pairs",
+      "baseName": "polaropposites-friend-card-pairs",
+      "description": "Match four pairs of abstract comic sticker motifs in a keyboard-operable memory puzzle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "friend-card-pairs/friend-card-pairs.js": "b8cabba6576e8d0ed5e19460b72463ea718fdf8d9b2f302a241bad88b59144de",
+        "friend-card-pairs/friend-card-pairs.css": "271deb39620a0d79af51681aaba2d01cbf0bac9a17180644b2bcb41a29f4bdb2",
+        "friend-card-pairs/types/component.d.ts": "a5a3ca80cd90e5e306798aedf359a41e32e1284d348961f82de8572e4bb2579f"
+      }
+    },
+    {
+      "slug": "comic-sequence",
+      "baseName": "polaropposites-comic-sequence",
+      "description": "Reorder four harmless sample comic caption cards and check sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "comic-sequence/comic-sequence.js": "cf42d0688954745479479c313b90b937a5515b545622bbde698c07b517c6b033",
+        "comic-sequence/comic-sequence.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "comic-sequence/types/component.d.ts": "ec04e95b2d0d5355a82fd638fbb171a33bfdf85281b270c5768d110397bb333c"
+      }
+    },
+    {
+      "slug": "postcard-type",
+      "baseName": "polaropposites-postcard-type",
+      "description": "Compose sample postcard typography and adjust size, alignment and sample text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "postcard",
+          "element": "p"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "Hello, friend!",
+          "maxlength": "80"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "22",
+          "min": "14",
+          "max": "36"
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "left"
+            },
+            {
+              "value": "center"
+            },
+            {
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "postcard-type/postcard-type.js": "6f7b603eb67ac3f61beb0c7345635a6ec3bc01960f64a03677d0f56859e6af9f",
+        "postcard-type/postcard-type.css": "c8cb79f234c12b321d7db2d5e95a3e8791576b2d73cee42dc5526aada6b9f895",
+        "postcard-type/types/component.d.ts": "73133ab772b5593f86ba6176b8871ae85873761a72ae8c511f9642dd6d1a5bd2"
+      }
+    },
+    {
+      "slug": "two-tone-print",
+      "baseName": "polaropposites-two-tone-print",
+      "description": "Create a decorative comic print gradient with adjustable colors and angle; view the generated CSS text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatch",
+          "element": "div"
+        },
+        {
+          "id": "code",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#ee988e"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#7fc7bc"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "two-tone-print/two-tone-print.js": "cbd9e555b7de66d1500fefbd43e9e60633369da98932e35eef7c207582f17cba",
+        "two-tone-print/two-tone-print.css": "07bc257ae3c77d209df51699d000b5811c32012474d92278a49fb00a0823635c",
+        "two-tone-print/types/component.d.ts": "abde0eb38a764943dc14953acfedb4028f9d4df827124b614ba2b267d411d83c"
+      }
+    },
+    {
+      "slug": "club-badge-maker",
+      "baseName": "polaropposites-club-badge-maker",
+      "description": "Design a fictional club badge using sample initials, abstract geometry and a color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "badge",
+          "element": "svg",
+          "viewbox": "0 0 220 200",
+          "aria-label": "Custom decorative club badge"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Square"
+            },
+            {
+              "value": "Diamond"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#25817f"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "BC",
+          "maxlength": "3"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-badge-maker/club-badge-maker.js": "528d6a04663bc50e70b3658d56c03bfcf05d1ee2842a8f94dd90b6bebfe577a4",
+        "club-badge-maker/club-badge-maker.css": "fdeaf6b08ebe14159be7fbfbda10626263c8bc6775b676096354dcb161443a68",
+        "club-badge-maker/types/component.d.ts": "c8d7a9d05c84a67cf33e4de4476ae450ba5708aba9bf4c9399d589055aca7368"
+      }
+    },
+    {
+      "slug": "scrapbook-chapter-tabs",
+      "baseName": "polaropposites-scrapbook-chapter-tabs",
+      "description": "Manage ordered local chapter tabs with adding, active selection and individual removal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tabs",
+          "element": "div"
+        },
+        {
+          "id": "active",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Festival",
+          "maxlength": "30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scrapbook-chapter-tabs/scrapbook-chapter-tabs.js": "e7dac1a129e84e0cf075bbdb580101acaa9de83faaefb5b900706abb7d89d946",
+        "scrapbook-chapter-tabs/scrapbook-chapter-tabs.css": "53e048cad8fbcfa35c6c82880ee16df44cdf7cf22ebed4ccb0620ba543492baf",
+        "scrapbook-chapter-tabs/types/component.d.ts": "f67cdfe9faa574e92b7a509df847b364f9c71c2cad2e1549d5c810828958736e"
+      }
+    },
+    {
+      "slug": "booklet-folio-pairs",
+      "baseName": "polaropposites-booklet-folio-pairs",
+      "description": "Calculate symbolic folded scrapbook booklet page pairs for chosen multiples of four.",
+      "requiredDOM": [
+        {
+          "id": "sheets",
+          "element": "div",
+          "aria-label": "Symbolic booklet page pairs"
+        },
+        {
+          "id": "summary",
+          "element": "p",
+          "role": "status"
+        },
+        {
+          "id": "pages",
+          "element": "select",
+          "options": [
+            {
+              "value": "4"
+            },
+            {
+              "value": "8",
+              "selected": true
+            },
+            {
+              "value": "12"
+            },
+            {
+              "value": "16"
+            },
+            {
+              "value": "20"
+            },
+            {
+              "value": "24"
+            },
+            {
+              "value": "28"
+            },
+            {
+              "value": "32"
+            }
+          ]
+        }
+      ],
+      "sourceFiles": {
+        "booklet-folio-pairs/booklet-folio-pairs.js": "fcaf46a9f95937be25b4431de08559cfef40c08bd1eab6c4759970a244beb3ac",
+        "booklet-folio-pairs/booklet-folio-pairs.css": "a6a00e2b828e7cea0430dbdc80e5fb51b93558f4049fad0c3e384320ca7ef8c9",
+        "booklet-folio-pairs/types/component.d.ts": "d95da582ac50c07dcb254653df9111b091c29bdfea01a0cc45e2a211bc86c872",
+        "booklet-folio-pairs/model.js": "f07ddad8e53599f330dea1b1f0ff2c376ef1ffeae06f8b6e018b48ee6733eb6f"
+      }
+    },
+    {
+      "slug": "reading-column-balance",
+      "baseName": "polaropposites-reading-column-balance",
+      "description": "Allocate numbered fictional reading-card slips across one to four columns, preserving each identity and balancing counts.",
+      "requiredDOM": [
+        {
+          "id": "columns-view",
+          "element": "div",
+          "aria-label": "Numbered fictional reading card columns"
+        },
+        {
+          "id": "summary",
+          "element": "p",
+          "role": "status"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "0",
+          "max": "24"
+        },
+        {
+          "id": "columns",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "4"
+        }
+      ],
+      "sourceFiles": {
+        "reading-column-balance/reading-column-balance.js": "ae45ae1b3cc445d97c6774e4d4fc22e3c1a641932c919887583d5bdb595572dd",
+        "reading-column-balance/reading-column-balance.css": "74dc5cc9538aeeb98e2b2606493ad9d121aa7f73c12804a458f7a4a159558d37",
+        "reading-column-balance/types/component.d.ts": "6140fd8f0785cbfd6ef8bddc7d3e4abedd7240f3473533b5549bddb8c5116589",
+        "reading-column-balance/model.js": "4bb44ca306db998951855bc592258d879dbc78f1c24437b1c5498bb6534df822"
+      }
+    },
+    {
+      "slug": "scrapbook-revision-proof",
+      "baseName": "polaropposites-scrapbook-revision-proof",
+      "description": "Compare two fictional school scrapbooking headings by a longest common word subsequence and show added, removed and kept words.",
+      "requiredDOM": [
+        {
+          "id": "diff",
+          "element": "div",
+          "aria-label": "Word-level revision comparison"
+        },
+        {
+          "id": "summary",
+          "element": "p",
+          "role": "status"
+        },
+        {
+          "id": "before",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "120",
+          "value": "Paper club reading day"
+        },
+        {
+          "id": "after",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "120",
+          "value": "Paper club cheerful craft day"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        }
+      ],
+      "sourceFiles": {
+        "scrapbook-revision-proof/scrapbook-revision-proof.js": "d6d3e5a8a24bd2a6ef2ba0d11d3ec7f61f445763ab63da5d3b04bc798b3dad96",
+        "scrapbook-revision-proof/scrapbook-revision-proof.css": "cdfd3173fc01e86333e5d23532c39fa9ef148c94d2d4b61afe065e3f984203a1",
+        "scrapbook-revision-proof/types/component.d.ts": "e7a3703815402c22ddc339fc8371dde9202e9f20c840710950fe1e7adcca580b",
+        "scrapbook-revision-proof/model.js": "50f9c21b01777ae5f400b6259c2ed344c0ee62e1ffb76b2047dd22f547f82d46"
+      }
+    },
+    {
+      "slug": "paper-contrast-proof",
+      "baseName": "polaropposites-paper-contrast-proof",
+      "description": "Compare encoded digital ink and paper RGB colors with numeric relative-luminance contrast and a text sample.",
+      "requiredDOM": [
+        {
+          "id": "sample",
+          "element": "div"
+        },
+        {
+          "id": "summary",
+          "element": "p",
+          "role": "status"
+        },
+        {
+          "id": "detail",
+          "element": "p"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#263f46"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "color",
+          "value": "#fff5e1"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        }
+      ],
+      "sourceFiles": {
+        "paper-contrast-proof/paper-contrast-proof.js": "a2c81c4c71db7e6db47dd49dcb5cf3dfce905d2169f8e46dd505fa10546d521f",
+        "paper-contrast-proof/paper-contrast-proof.css": "61cee7b1bf17fcdd719d4237bb3d6e86bf19ca74a20a1b7d6ffe38b912d48d48",
+        "paper-contrast-proof/types/component.d.ts": "7657d38ea0f33b996896d31ca79be3fb27ccde73cdde23e657d1945b6b164351",
+        "paper-contrast-proof/model.js": "4d56e22854713a74d48de1d83b2910dca7c34c19c30431c0fb443ff46151ab17"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. No named host options in eligible source. Four classic panels require their audited original model.js loaded before the browser UI, one isolated panel per document. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed.",
+  "modelDependencies": [
+    "booklet-folio-pairs",
+    "paper-contrast-proof",
+    "reading-column-balance",
+    "scrapbook-revision-proof"
+  ]
+}
