@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "book-club-ideas",
+  "sourceSha256": "d607ebed54d322b039ba406d0861621041fde8154d8c5ca48e0e232fe5afce93",
+  "scenario": "Trim nonempty name, append incomplete-like record; duplicates allowed (same idea text has separate objects). Like toggles selected record, Remove splices index, no input clearing. Blank does nothing. No actual club vote, external communication or records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/0 LIKED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 LIKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Like Read a comic"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 LIKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/2 LIKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ideas .card:first-child button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 LIKED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
