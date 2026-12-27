@@ -6,6 +6,10 @@ The expected independent fixture result is 1 STICKERS; inspect `#summary` after 
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Native buttons name cell and current motif, focus follows update, count and disabled undo provide clear state. Glyph appearance is secondary.
+**Visual issue:** verify decode of the component WebP in source or neutral SVG replacement in historical edition and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Native buttons name cell and current motif, focus follows update, count and disabled undo provide clear state. Glyph appearance is secondary.
 
 **Local export limit:** Decorative digital scrapbook only, no real images, official logo or personal data. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
+
+### Additional native edge diagnosis
+
+Twelve decorative sticker cells, every click snapshots including same-value write or Erase empty. Selected motif/Erase sets cell only. Undo restores previous snapshot, disabled empty. No official stickers, exported art or physical production. Generated named buttons include cell and motif/blank, click redraw restores focus. Text count independent icon. [Independent fixture](../tests/fixtures/edge-state.json). Proposed strict v0.2.0 exact original JS/CSS and audited existing type-only declarations with license/metadata. Excludes HTML, source/neutral artwork, examples, fixtures and media. Historical v0.1.0 unchanged; compatible authorized host markup required, actual new publication unverified and public npm deferred.
