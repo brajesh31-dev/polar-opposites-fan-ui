@@ -27,3 +27,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional after-school scheduling math only, not a real meeting or coordination service. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Four native times same-day; invalid blank or reversed end sets Check time windows before updating duration cards, so old cards can remain stale. Equal endpoints valid zero-duration, touching intervals no overlap. No actual meeting/timezone/calendar or coordination. Read overlap validity before interpreting duration cards; do not treat stale cards as active windows. Native input events trigger model. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
