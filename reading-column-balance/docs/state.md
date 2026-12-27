@@ -12,6 +12,12 @@ Set number of reading cards to 12 while columns stay three; inspect 4 · 4 · 4 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exact helper model.js validates whole n0–24 and columns1–4; first remainder columns receive one extra sequential numbered card, preserving contiguous identity order and creating requested number even if empty. This is a fictional distribution, not real reading data. Loading this helper before UI script in own document is required; no file export or runtime selector method.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#count` — input range; declared attributes {"type": "range", "min": "0", "max": "24", "value": "10"}
