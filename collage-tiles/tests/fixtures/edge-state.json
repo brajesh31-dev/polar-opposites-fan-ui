@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "collage-tiles",
+  "scenario": "Repainting replaces color instead of adding count.",
+  "sourceSha256": "5195a2a9d47af8cf3a086b13b873e312dccc9ffdd936a3de5e8e6ea552ea23a9",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Coral: 0 / Teal: 0 / Orange: 0"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles button",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Coral: 1 / Teal: 0 / Orange: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Teal"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Coral: 1 / Teal: 0 / Orange: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Coral: 0 / Teal: 1 / Orange: 0"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:first-child",
+          "name": "aria-label",
+          "expected": "Tile 1 Teal"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Coral: 0 / Teal: 0 / Orange: 0"
+        },
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "Teal"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
