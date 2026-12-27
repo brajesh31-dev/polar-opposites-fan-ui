@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "component": "reading-column-balance",
+  "scenario": "Empty columns and remainder allocation of synthetic numbered cards.",
+  "sourceSha256": "ae45ae1b3cc445d97c6774e4d4fc22e3c1a641932c919887583d5bdb595572dd",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 · 3 · 3 CARDS"
+    },
+    {
+      "kind": "count",
+      "selector": "#columns-view .reading-column",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 · 0 · 0 CARDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#columns-view span",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#columns",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 · 0 · 0 · 0 CARDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#columns-view .reading-column",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 · 1 · 0 · 0 CARDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#columns-view span",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#columns",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 CARDS"
+        },
+        {
+          "kind": "count",
+          "selector": "#columns-view .reading-column",
+          "expected": 1
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged",
+  "modelSha256": "4bb44ca306db998951855bc592258d879dbc78f1c24437b1c5498bb6534df822"
+}
