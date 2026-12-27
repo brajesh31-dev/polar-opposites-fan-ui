@@ -28,4 +28,4 @@ Pure fictional arithmetic, not real food, dietary or nutritional advice. The bro
 
 ### Additional native edge-state boundary
 
-Native pieces 0–40 and friends2–8; whole quotient floor, remainder modulo. Cards one per fictional place, not actual servings, dietary guidance, food preparation or distribution. Zero valid. Text count and remainder supplement repeated cards; native range prevents invalid denominator in supported markup. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
+Native pieces 0–40 and friends2–8; whole quotient floor, remainder modulo. Cards one per fictional place, not actual servings, dietary guidance, food preparation or distribution. Zero valid. Text count and remainder supplement repeated cards; native range prevents invalid denominator in supported markup. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; hosted source edge verification passed at all three widths.
