@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "study-session-mix",
+  "sourceSha256": "21316365ee145cf3c8372f7f466bcf6549545fa52ef50abc4fe84b4fa434ee65",
+  "scenario": "Three independent 0–90 sliders with step15; sum compared to fixed 90-minute fictional model budget, 0 MIN LEFT at exactly 90. All values may sum above budget; no automatic rebalance. Progress each max90 and per-category text. No real study plan, medical advice or scheduling.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "15 MIN LEFT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MIN LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "45"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15 MIN OVER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15 MIN LEFT"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
