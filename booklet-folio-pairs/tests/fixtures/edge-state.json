@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "component": "booklet-folio-pairs",
+  "scenario": "Symbolic page count discrete choices with exact paired model, no production or fabrication.",
+  "sourceSha256": "fcaf46a9f95937be25b4431de08559cfef40c08bd1eab6c4759970a244beb3ac",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 SHEETS · 8 PAGES"
+    },
+    {
+      "kind": "count",
+      "selector": "#sheets .sheet-card",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pages",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHEETS · 4 PAGES"
+        },
+        {
+          "kind": "count",
+          "selector": "#sheets .sheet-card",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pages",
+        "value": "32"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SHEETS · 32 PAGES"
+        },
+        {
+          "kind": "count",
+          "selector": "#sheets .sheet-card",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pages",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SHEETS · 8 PAGES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged",
+  "modelSha256": "f07ddad8e53599f330dea1b1f0ff2c376ef1ffeae06f8b6e018b48ee6733eb6f"
+}
