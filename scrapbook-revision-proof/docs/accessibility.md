@@ -15,3 +15,10 @@ Actual practice: Replace revised heading with the original Paper club reading da
 ### Output feedback
 
 The fixture expects 0 ADDED · 0 REMOVED · 4 KEPT at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Persistent native textareas, each token category written in text and style; use readout rather than color alone, inspect actual word-level changes and resets.
+
+Static review is not proof of current browser or assistive-technology behavior.
