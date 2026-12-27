@@ -12,6 +12,12 @@ Replace revised heading with the original Paper club reading day to inspect 0 AD
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exact helper model.js tokenizes trimmed whitespace, compares tokens literally (case and punctuation sensitive), computes longest common subsequence. On a tie it prefers removing the next before-token over adding next after-token. Word repeats remain distinct positions; whitespace-only gives empty list. No semantic grammar, protected excerpt comparison, publishing, personal notes or export. Helper classic script precedes UI.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#before` — textarea ; declared attributes {"maxlength": "120"}
