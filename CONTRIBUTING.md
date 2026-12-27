@@ -9,3 +9,6 @@ The collection welcomes independently useful improvements to controls, accessibi
 5. Provide exact reproduction and verification results in the pull request. Independent review is required where applicable; do not self-approve or bypass protections.
 
 See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [release process](docs/RELEASE.md). For security findings, follow [private reporting](SECURITY.md).
+
+
+For a distribution change, report intended source/legacy/strict edition and exact identity, package inventory digest, retained model loading order and native fixture proof. Keep original rights notice; no HTML/art/neutral replacements/new declarations/examples in strict payload, no changes to held runtime merely to package it. Keep actual public npm staging deferred. Test keyboard focus after rebuilt rows, no live personal data, actual communications or booking.
