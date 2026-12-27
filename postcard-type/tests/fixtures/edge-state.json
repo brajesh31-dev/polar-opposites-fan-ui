@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "postcard-type",
+  "scenario": "Empty text allowed; CSS styling selection remains independent of readiness.",
+  "sourceSha256": "6f7b603eb67ac3f61beb0c7345635a6ec3bc01960f64a03677d0f56859e6af9f",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "22 PX · LEFT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#postcard",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "22 PX · LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "center"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "22 PX · CENTER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "36"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "36 PX · CENTER"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
