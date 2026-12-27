@@ -12,6 +12,12 @@ Type Hello there (eleven chars) and choose Square. Text unchanged, summary 11 CH
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The counter is JavaScript string length (UTF-16 code units), not displayed grapheme clusters or words. The textarea content is copied verbatim through textContent, including blank or literal angle brackets. Shape controls radius only (Rounded 25px, Square 0); color changes CSS foreground only. No actual speech, message delivery, media or export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#text` — textarea ; declared attributes {"maxlength": "100"}
