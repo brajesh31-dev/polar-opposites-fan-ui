@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Artificial school-day schedule, not actual student data, events or reservations. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Add trims name and requires time; existing exact-case name removed and replacement appended, duplicate exact title becomes update rather than extra event. Distinct titles may share time, no conflict validation. Display sorted by time string, Remove object identity. No actual event scheduling/reservation/reminder. Native labels and named Remove buttons; same-title overwrite differs from adding a new record. Redraw may lose focus. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
