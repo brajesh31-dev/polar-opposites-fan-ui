@@ -12,6 +12,12 @@ Set angle180, first #112233, leaving second #7fc7bc: generated CSS linear-gradie
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exact literal linear-gradient(angledeg, colorA, colorB) assigned as CSS background and displayed at #code. Computed style may normalize syntax, so compare text value instead. 360° is native endpoint and visually equivalent to 0° but remains distinct readout string. No real print production, color science, material or export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#a` — input color; declared attributes {"type": "color", "value": "#ee988e"}
