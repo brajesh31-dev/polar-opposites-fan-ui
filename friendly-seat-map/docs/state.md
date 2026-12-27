@@ -24,3 +24,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local anonymous toy seat availability, not actual venue booking, reservations or occupancy policy. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Rows selector gives 3×rows slots; toggles boolean held/open local sample. Shrinking truncates array, expanding creates new empty slots, so removed holds are lost. Reset clears all while row selection preserved. No actual seating, booking, access or school roster. Generated named buttons expose held/open + aria-pressed, click redraw restores focus. Resize redraw no explicit focus restore. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
