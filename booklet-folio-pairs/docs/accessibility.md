@@ -13,3 +13,10 @@ Actual practice: Choose 12 pages to inspect 3 SHEETS · 12 PAGES.
 ### Output feedback
 
 The fixture expects 3 SHEETS · 12 PAGES at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Discrete labeled select, headings/front-back page labels and sheet count; rows static. Native change after selection updates, no focus shift by generated cards.
+
+Static review is not proof of current browser or assistive-technology behavior.
