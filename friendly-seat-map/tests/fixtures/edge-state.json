@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "friendly-seat-map",
+  "sourceSha256": "9dac43606e8263ec5b18a967cee39e7733bb2dd9e33db36a38c624525c53e102",
+  "scenario": "Rows selector gives 3×rows slots; toggles boolean held/open local sample. Shrinking truncates array, expanding creates new empty slots, so removed holds are lost. Reset clears all while row selection preserved. No actual seating, booking, access or school roster.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 OPEN"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Seat 12 open"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 OPEN"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
