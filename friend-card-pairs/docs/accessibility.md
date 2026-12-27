@@ -14,3 +14,10 @@ Actual practice: Reveal Card1 and Card6 to match stars, one of four. Reveal diff
 ### Output feedback
 
 The fixture expects 1/4 MATCHED at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Matched/open cards disabled, mismatch disables all eight. Native Hide/Reset provide recovery; redraw replaces buttons with no explicit focus restoration, inspect next keyboard target.
+
+Static review is not proof of current browser or assistive-technology behavior.
