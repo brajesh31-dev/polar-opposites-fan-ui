@@ -15,3 +15,10 @@ Actual practice: Type Hello there (eleven chars) and choose Square. Text unchang
 ### Output feedback
 
 The fixture expects 11 CHARS at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Text area, shape select and native color input persist while preview updates. Read raw count and text; chosen ink may reduce contrast so review manually.
+
+Static review is not proof of current browser or assistive-technology behavior.
