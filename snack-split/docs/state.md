@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Pure fictional arithmetic, not real food, dietary or nutritional advice. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Native pieces 0–40 and friends2–8; whole quotient floor, remainder modulo. Cards one per fictional place, not actual servings, dietary guidance, food preparation or distribution. Zero valid. Text count and remainder supplement repeated cards; native range prevents invalid denominator in supported markup. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
