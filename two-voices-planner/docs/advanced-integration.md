@@ -21,7 +21,7 @@ Begin from fresh source:
 7. `click #undo` → `#summary` text = `1 SHARED IDEAS`.
 8. `click #voices .voice:first-child button:first-of-type` → `#confirm` disabled = `True`.
 
-[Edge-state fixture](../tests/fixtures/edge-state.json) pins the original runtime SHA256 and records source-derived expectations independent of the original [example](../examples/index.html). Actual browser verification at 930/390/320 CSS pixels and reduced motion remains pending. Fixture never executes downloads, external communications or real-world actions.
+[Edge-state fixture](../tests/fixtures/edge-state.json) pins the original runtime SHA256 and records source-derived expectations independent of the original [example](../examples/index.html). Hosted source verification passed at 930/390/320 CSS pixels and reduced-motion setting. Fixture never executes downloads, external communications or real-world actions.
 
 ## Distribution and diagnosis
 
