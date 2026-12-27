@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "comic-bubble",
+  "scenario": "Raw UTF16 count and independent decorative shape/color, no messaging or voice.",
+  "sourceSha256": "e5fa634997b0137036b3933ebacbf4d9c6a669f5b9884fd868bbe07948f24a1a",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#bubble",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#bubble",
+          "expected": "Paper card"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Square"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#bubble",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Rounded"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
