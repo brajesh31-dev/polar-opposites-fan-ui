@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local numerical exercise only, not personalized study advice or school record. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state boundary
+
+Three independent 0–90 sliders with step15; sum compared to fixed 90-minute fictional model budget, 0 MIN LEFT at exactly 90. All values may sum above budget; no automatic rebalance. Progress each max90 and per-category text. No real study plan, medical advice or scheduling. Native labels/text and progress values; summary remaining vs over is explicit. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
