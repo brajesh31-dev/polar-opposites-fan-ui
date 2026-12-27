@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "friend-invitation",
+  "sourceSha256": "f8e0554f9a4b6d3d7766518880a81a823a1c32d44c7381e0bccb2100c9724aef",
+  "scenario": "Native activity/time/message mirrored literally as activity · time newline message. Summary JS string length of message only (including spaces/code units), not all preview text. Empty fields allowed, no validation/readiness or actually sending. Export explicit local invitation.txt handler exists but fixture never invokes it. No real invitation, booking, delivery or contacts.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "42 CHARS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#activity",
+        "value": "Sample activity"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "42 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Sample note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
