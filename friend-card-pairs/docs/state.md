@@ -12,6 +12,12 @@ Reveal Card1 and Card6 to match stars, one of four. Reveal different symbols the
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Eight fixed symbols, open/done indices. First card native disabled once revealed; a mismatch reveals two and disables every card until Hide unmatched. Hide is also available after a single reveal. Correct match retains both disabled, summary matched pairs. Reset restores same deck, no shuffle or timing. No actual personality or friendship inference.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#hide` — button ; declared attributes {}
