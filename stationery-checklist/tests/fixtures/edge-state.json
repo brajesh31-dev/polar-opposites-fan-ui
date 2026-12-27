@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "stationery-checklist",
+  "sourceSha256": "1be70a4ec992b9b6671ae3108fa018f964aab922f5311ff17cd951d2a95ef74d",
+  "scenario": "Initial three items incomplete; Add trimmed title, duplicates permitted, fields retained. Checkbox toggles record and updates progress/summary without reconstructing list on toggle. Reset clears completion flags but retains added items. No purchase, inventory or actual school records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/3 READY"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#list .check:first-child input",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 READY"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
