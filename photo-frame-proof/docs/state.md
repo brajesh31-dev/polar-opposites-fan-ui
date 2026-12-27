@@ -12,6 +12,12 @@ Set border fifteen for 15 PX BORDER and CSS width 15px. Change color independent
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Requested width CSS pixels and color compose a solid border shorthand on existing decorative frame. Changing color leaves width summary constant; actual bitmap is not modified. Any existing original illustration is from excluded host markup, not a new image supplied by exact runtime. No actual photo processing, frame manufacturing, physical dimensions or download.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#width` — input range; declared attributes {"type": "range", "min": "2", "max": "20", "value": "8"}
