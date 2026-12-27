@@ -29,4 +29,4 @@ Low-pressure fictional prompts only, not real advice on persuading, contacting o
 
 ### Additional native edge-state boundary
 
-Four fixed benign prompt cards, Next wraps. Bookmark adds current index to Set, repeat no duplicate. Clear empties Set but current prompt unchanged; bookmark rows insertion order. No responses recorded or sent, no personal conversation or audio. Native buttons and prompt/count text; Clear is not reset of current topic. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; browser verification pending.
+Four fixed benign prompt cards, Next wraps. Bookmark adds current index to Set, repeat no duplicate. Clear empties Set but current prompt unchanged; bookmark rows insertion order. No responses recorded or sent, no personal conversation or audio. Native buttons and prompt/count text; Clear is not reset of current topic. [Independent source-derived fixture](../tests/fixtures/edge-state.json) records additional source expectations from fresh load; hosted source edge verification passed at all three widths.
