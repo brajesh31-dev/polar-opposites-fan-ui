@@ -6,7 +6,7 @@ Operate native inputs with standard keyboard behavior and read visible state tex
 
 Two distinct fictional preference arrays hold optional ideas. Intersection alone populates a local choice selector; selecting any idea or changing either preference clears both approvals and confirmation. Both independently controlled checkboxes must be checked before confirming shared idea. History snapshots preferences, selected idea and approvals on relevant operations; undo restores prior model state, not real consent.
 
-**Practice:** Activate Suzuki prefers Bookshop: zero shared. Activate Tani prefers Bookshop: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals.
+**Practice:** Activate first fictional participant’s Bookshop option: zero shared. Activate second fictional participant’s Bookshop option: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals.
 
 **Accessibility:** Named buttons identify participant and idea with aria-pressed and restore focus; both native separately labeled checkboxes must remain explicit and unchecked by default. Text shared/confirmed summary communicates actual model only.
 
@@ -91,3 +91,8 @@ Ordered array of chapter names starts School,Books,Park and active index zero. A
 **Accessibility:** Native named buttons, aria-pressed and active text show selected chapter, focus restored on selection. Disabled remove when empty.
 
 **Boundary:** Local chapter ordering, not persistent scrapbook account, social data or actual website navigation. Review [source guide](../scrapbook-chapter-tabs/README.md), [fixture](../scrapbook-chapter-tabs/examples/scenario.json) and [actual selector contract](../scrapbook-chapter-tabs/API.md).
+
+
+## Consumer accessibility for strict archives
+
+Supply labels, native focus affordances, named actions and clear status with compatible DOM; no source illustration or HTML comes with strict archives. Both model approval checkboxes in the held planner remain independently explicit; no actual consent inference. For the four paper studies, verify readable list/column and token labels while the original model drives the adapter, and numeric contrast plus actual text and focus review; ratio alone does not establish conformance. Test source and installed consumer separately at 930, 390 and 320 CSS pixels and reduced motion. No certification is asserted.
