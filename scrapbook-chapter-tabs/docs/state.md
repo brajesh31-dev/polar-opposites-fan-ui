@@ -12,6 +12,12 @@ Add default Festival to create fourth chapter and active Festival. Remove return
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Starts three labels and active index0. Add trims nonempty, exact case-sensitive duplicate rejected silently; successful Add appends then activates new index, input remains. Remove deletes active and clamps index into remaining bounds (0 for empty), disabled when no chapters. Removing last yields No chapters; later Add restores. Native buttons are aria-pressed selections, not ARIA tab-role widget. No personal data or publication/export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#name` — input ; declared attributes {"maxlength": "30", "value": "Festival"}
