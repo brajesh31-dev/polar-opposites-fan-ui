@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-index",
+  "scenario": "Duplicate toy memory labels permitted; earlier date sorted and identity removal, no personal content.",
+  "sourceSha256": "aa36b123bab92510a7ada09041b6197bb14c806f35eb4fc12a44f6dc6ff7fb22",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 MEMORIES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": "2026-07-20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": "2026-07-10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#memories .card:first-child strong",
+          "expected": "2026-07-10 · Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#memories .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MEMORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#memories .card strong",
+          "expected": "2026-07-20 · Paper note"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
