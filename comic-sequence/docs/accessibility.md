@@ -14,3 +14,10 @@ Actual practice: Check baseline: TRY AGAIN. Move Hello up and Read up, then Chec
 ### Output feedback
 
 The fixture expects CORRECT at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard review
+
+Generated Up buttons native disabled first row; redraw does not restore row focus. Persistent Check verifies current exact order, not stale earlier verdict.
+
+Static review is not proof of current browser or assistive-technology behavior.
