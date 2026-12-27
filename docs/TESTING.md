@@ -1,12 +1,12 @@
 # Verification methods and honest evidence
 
-Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, neutral staged and built examples run real browser actions. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, historical neutral staged and built examples run real browser actions. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
 
 ## Two Voices Planner
 
 Two distinct fictional preference arrays hold optional ideas. Intersection alone populates a local choice selector; selecting any idea or changing either preference clears both approvals and confirmation. Both independently controlled checkboxes must be checked before confirming shared idea. History snapshots preferences, selected idea and approvals on relevant operations; undo restores prior model state, not real consent.
 
-**Practice:** Activate Suzuki prefers Bookshop: zero shared. Activate Tani prefers Bookshop: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals.
+**Practice:** Activate first fictional participant’s Bookshop option: zero shared. Activate second fictional participant’s Bookshop option: one shared. Choose Bookshop and check only first approval: Confirm remains disabled. Check second independently, then confirm to read CONFIRMED · Bookshop. Undo returns preceding shared model without removing either preference. Changing preferences resets approvals.
 
 **Accessibility:** Named buttons identify participant and idea with aria-pressed and restore focus; both native separately labeled checkboxes must remain explicit and unchecked by default. Text shared/confirmed summary communicates actual model only.
 
@@ -71,3 +71,8 @@ Ordered array of chapter names starts School,Books,Park and active index zero. A
 **Accessibility:** Native named buttons, aria-pressed and active text show selected chapter, focus restored on selection. Disabled remove when empty.
 
 **Boundary:** Local chapter ordering, not persistent scrapbook account, social data or actual website navigation. Review [source guide](../scrapbook-chapter-tabs/README.md), [fixture](../scrapbook-chapter-tabs/examples/scenario.json) and [actual selector contract](../scrapbook-chapter-tabs/API.md).
+
+
+## Strict test evidence
+
+Keep source browser fixtures, installed individual and umbrella response paths, model.js loading order, byte equality and archive allowlists independent. Do not use host source fallback. Evidence should name exact SHA, archive digest, assertions, viewport, browser/runtime version and skipped tests. No actual exported file, real communication, booking or sound playback required for this documentation audit. Source legacy checks are not new registry evidence.
