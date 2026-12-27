@@ -1,6 +1,6 @@
 # Threat model and scope
 
-Important boundaries are public static source, local data, browser origin, neutral archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
+Important boundaries are public static source, local data, browser origin, historical neutral archive, strict code-only archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
 
 ## Two Voices Planner
 
@@ -71,3 +71,5 @@ Ordered array of chapter names starts School,Books,Park and active index zero. A
 **Accessibility:** Native named buttons, aria-pressed and active text show selected chapter, focus restored on selection. Disabled remove when empty.
 
 **Boundary:** Local chapter ordering, not persistent scrapbook account, social data or actual website navigation. Review [source guide](../scrapbook-chapter-tabs/README.md), [fixture](../scrapbook-chapter-tabs/examples/scenario.json) and [actual selector contract](../scrapbook-chapter-tabs/API.md).
+
+Strict archives must exclude all source and replacement art and markup. Verify archive path allowlist, model/adapter version and identity, exact original code, permitted declarations and hash evidence before separate authenticated publication. Never treat host-supplied markup or values as permission to send invitations or store personal data.
