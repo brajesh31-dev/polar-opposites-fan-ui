@@ -48,10 +48,16 @@ npm pack ./two-voices-planner --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-polaropposites-two-voices-planner-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+Preserved historical v0.1.0 GitHub Packages coordinate, subject to actual availability and authenticated access:
 
 ```sh
 npm install @brajesh31-dev/polaropposites-two-voices-planner@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Historical command is distinct from the new strict candidate. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical v0.1.0 neutral decoration remains separate from original source. Held source-only in strict v0.2.0: fixed named franchise runtime and CSS portrait WebP coupling. Historical v0.1.0 artifacts and source remain preserved; no new package coordinate or public npm submission.
+
+## New strict distribution and native edge behavior
+
+Held source-only in strict v0.2.0: fixed named franchise runtime and CSS portrait WebP coupling. Historical v0.1.0 artifacts and source remain preserved; no new package coordinate or public npm submission.
+
+[Advanced source integration](docs/advanced-integration.md) and [edge fixture](tests/fixtures/edge-state.json) add independently reproducible checks without changing existing runtime.
