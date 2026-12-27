@@ -1,6 +1,6 @@
 # Jade and vermilion school scrapbook visual handbook
 
-Warm ivory #fff5e1, charcoal #263f46, coral #c55361, teal #7fc7bc and peach backdrop #f1d5bc support the original peaceful illustrations. The gallery and each independent model use visual context without relying on it for behavior. Preserve responsive stacked layout, native control focus, valid state text and rights notices. Keep source illustration and neutral code-only edition separate.
+Warm ivory #fff5e1, charcoal #263f46, coral #c55361, teal #7fc7bc and peach backdrop #f1d5bc support the original peaceful illustrations. The gallery and each independent model use visual context without relying on it for behavior. Preserve responsive stacked layout, native control focus, valid state text and rights notices. Keep source illustration and historical neutral and separate strict code-only editions separate.
 
 ## Two Voices Planner
 
@@ -71,3 +71,6 @@ Ordered array of chapter names starts School,Books,Park and active index zero. A
 **Accessibility:** Native named buttons, aria-pressed and active text show selected chapter, focus restored on selection. Disabled remove when empty.
 
 **Boundary:** Local chapter ordering, not persistent scrapbook account, social data or actual website navigation. Review [source guide](scrapbook-chapter-tabs/README.md), [fixture](scrapbook-chapter-tabs/examples/scenario.json) and [actual selector contract](scrapbook-chapter-tabs/API.md).
+
+
+Strict consumers own their labeled markup and cleared decorative presentation. Preserve source dimensions, readable projected state and native focus styling. Paper studies load matching pure model before UI adapter in separate documents; CSS palette varies independently of model arithmetic. No art or replacement SVG belongs in strict payload.
