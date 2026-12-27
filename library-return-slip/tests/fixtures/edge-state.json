@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "library-return-slip",
+  "sourceSha256": "c8b332fac2c2916bacddd34017568fa73bc5c2fc5447de0f40aba9257177bda9",
+  "scenario": "UTC midnight start + integer 1–60 days; blank date/invalid days shows Check date and days, no persistent loan record. Fictional date math only, not actual library due notice, reminder or booking.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#due",
+      "expected": "2026-07-24"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#days",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#due",
+          "expected": "Check date and days"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#days",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#due",
+          "expected": "2026-07-11"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#due",
+          "expected": "Check date and days"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
