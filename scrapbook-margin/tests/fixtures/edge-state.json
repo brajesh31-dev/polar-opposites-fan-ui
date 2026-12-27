@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "scrapbook-margin",
+  "sourceSha256": "360c9879e340f250f93b67c1c76093e25b07ba05276251129a0f579ad22448bc",
+  "scenario": "Horizontal/vertical ranges independently set CSS padding shorthand vertical first horizontal second. Summary displays horizontal × vertical in px; zero allowed. No real print dimensions, layout export or manufacturing.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 × 18 PX"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#x",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 × 18 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#y",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 × 40 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#x",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 × 40 PX"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; browser verification pending; original source tests unchanged"
+}
