@@ -70,6 +70,10 @@
     "test:browser": "node tools/verify-all.cjs",
     "test:examples": "node tools/test-premium-examples.cjs",
     "test:pack": "bash tools/verify-pack.sh",
-    "pack:code-only": "node tools/stage-code-packages.cjs"
+    "pack:code-only": "node tools/stage-code-packages.cjs",
+    "test:edge-static": "node tools/verify-edge-static.cjs",
+    "test:edge": "node tools/verify-edge-fixtures.cjs",
+    "pack:strict-code-only": "node tools/build-polar-code-packages.mjs",
+    "verify:strict-code-only": "node tools/verify-polar-code-packages.mjs"
   }
 }
