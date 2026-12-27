@@ -12,6 +12,12 @@ Set ink black and paper white, then inspect 21.00:1 CONTRAST.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Exact helper model.js validates six-digit encoded RGB, converts channels to relative luminance, computes symmetric contrast ratio; display rounds two decimals, no pass/fail classification. Swapping colors leaves numeric ratio unchanged but specimen colors and detail reverse. Equal colors give1.00:1. Model is digital sample only, no physical pigment or accessibility certification. No export.
+
+The separate [native edge fixture](../tests/fixtures/edge-state.json) records extra source-derived expectations; browser execution remains separate.
+
 ### Input targets
 
 - `#ink` — input color; declared attributes {"type": "color", "value": "#263f46"}
